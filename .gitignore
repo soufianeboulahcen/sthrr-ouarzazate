@@ -1,0 +1,12 @@
+# Operating system
+.DS_Store
+
+# Local environments
+.venv/
+venv/
+__pycache__/
+
+# Editor and deployment
+.vscode/
+.vercel/
+*.log
