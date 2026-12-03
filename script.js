@@ -67,27 +67,54 @@ document.querySelectorAll('.program-details[data-program]').forEach(button => bu
   document.body.classList.add('modal-open');
 }));
 
+const formations = [
+  {name:'Gestion et Ingénierie de la Restauration',slug:'gestion-ingenierie-restauration',category:'specialise',level:'Technicien Spécialisé',duration:'À confirmer',description:'Organisation des opérations, gestion des équipes et maîtrise du service de restauration.',image:'img/restaurant-dining.jpeg'},
+  {name:'Cuisine Marocaine Traditionnelle',slug:'cuisine-marocaine-traditionnelle',category:'specialise',level:'Technicien Spécialisé',duration:'À confirmer',description:'Techniques culinaires marocaines, valorisation des produits et organisation professionnelle.',image:'img/moroccan-kitchen.jpeg'},
+  {name:'Promotion et Commercialisation des Produits du Terroir',slug:'produits-terroir',category:'specialise',level:'Technicien Spécialisé',duration:'À confirmer',description:'Valorisation, présentation et commercialisation des produits issus des territoires marocains.',image:'img/identity-heritage.jpeg'},
+  {name:'Cuisine',slug:'cuisine',category:'technicien',level:'Technicien',duration:'À confirmer',description:'Préparation des mets, organisation des postes et respect des techniques professionnelles.',image:'img/cooking-presentation.jpeg'},
+  {name:'Service de la Restauration',slug:'service-restauration',category:'technicien',level:'Technicien',duration:'À confirmer',description:'Accueil, dressage, prise en charge de la clientèle et qualité du service en salle.',image:'img/restaurant-service.jpeg'},
+  {name:'Agent de Restauration',slug:'agent-restauration',category:'apprentissage',level:'Formation par apprentissage',duration:'À confirmer',description:'Préparation, distribution des repas, hygiène et soutien aux opérations de restauration.',image:'img/cuisine-training.jpeg'},
+  {name:'Pâtissier-Boulanger',slug:'patissier-boulanger',category:'apprentissage',level:'Formation par apprentissage',duration:'À confirmer',description:'Préparation des pains, viennoiseries et pâtisseries selon les techniques professionnelles.',image:'img/cooking-presentation.jpeg'},
+  {name:'Commis de Cuisine',slug:'commis-cuisine',category:'apprentissage',level:'Formation par apprentissage',duration:'À confirmer',description:'Préparation des ingrédients, assistance des postes et entretien des espaces culinaires.',image:'img/practical-learning.jpeg'}
+];
+
+const formationCatalog = document.querySelector('#formationCatalog');
+
+const normalizeText = value => (value || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+
+function renderFormations(filter = 'all', search = '') {
+  if (!formationCatalog) return;
+  const query = normalizeText(search);
+  const visible = formations.filter(item =>
+    (filter === 'all' || item.category === filter) &&
+    (!query || normalizeText(`${item.name} ${item.level} ${item.description}`).includes(query))
+  );
+
+  formationCatalog.innerHTML = visible.map(item => `
+    <article class="program-card reveal visible" data-category="${item.category}" data-name="${normalizeText(item.name)}">
+      <img src="${item.image}" alt="${item.name}" loading="lazy">
+      <div class="program-body">
+        <p class="program-type">${item.level}</p>
+        <h3>${item.name}</h3>
+        <dl><div><dt>Niveau</dt><dd>${item.level}</dd></div><div><dt>Durée</dt><dd>${item.duration}</dd></div></dl>
+        <p>${item.description}</p>
+        <a class="program-details" href="formations/${item.slug}/">Découvrir la formation <span>→</span></a>
+      </div>
+    </article>`).join('') || '<p class="catalog-empty">Aucune formation ne correspond à votre recherche.</p>';
+}
+
+renderFormations();
+
 const formationSearch = document.querySelector('#formationSearch');
 const catalogFilterButtons = [...document.querySelectorAll('.catalog-filter button')];
-const formationCards = [...document.querySelectorAll('.formation-catalog .program-card')];
 let activeFormationFilter = 'all';
 
-const filterFormationCatalog = () => {
-  const query = (formationSearch?.value || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
-  formationCards.forEach(card => {
-    const name = (card.dataset.name || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
-    const categoryMatches = activeFormationFilter === 'all' || card.dataset.category === activeFormationFilter;
-    const searchMatches = !query || name.includes(query);
-    card.classList.toggle('hidden', !(categoryMatches && searchMatches));
-  });
-};
-
-formationSearch?.addEventListener('input', filterFormationCatalog);
+formationSearch?.addEventListener('input', event => renderFormations(activeFormationFilter, event.target.value));
 catalogFilterButtons.forEach(button => button.addEventListener('click', () => {
   catalogFilterButtons.forEach(item => item.classList.remove('active'));
   button.classList.add('active');
   activeFormationFilter = button.dataset.filter;
-  filterFormationCatalog();
+  renderFormations(activeFormationFilter, formationSearch?.value || '');
 }));
 
 const translations = {
@@ -110,3 +137,27 @@ document.querySelectorAll('.language-switcher button').forEach(button => button.
   document.querySelector('#programs-label').textContent = t.programs;
   document.querySelector('#video-label').textContent = t.video;
 }));
+
+const inscriptionCampaign = {
+  status: 'dates_pending',
+  statusLabel: 'Dates de candidature à confirmer',
+  title: 'Inscription aux concours',
+  text: "Consultez les conditions d'accès et déposez votre candidature sur la plateforme officielle du concours.",
+  url: 'https://concours-formation.tourisme.gov.ma'
+};
+
+const campaignStatus = document.querySelector('.campaign-status');
+const inscriptionBanner = document.querySelector('.inscription-banner');
+
+if (campaignStatus && inscriptionBanner) {
+  campaignStatus.textContent = inscriptionCampaign.statusLabel;
+  campaignStatus.dataset.status = inscriptionCampaign.status;
+  inscriptionBanner.querySelector('h3').textContent = inscriptionCampaign.title;
+  inscriptionBanner.querySelector('p').textContent = inscriptionCampaign.text;
+  inscriptionBanner.querySelector('a').href = inscriptionCampaign.url;
+}
+
+const contactCampaignCopy = document.querySelector('.campaign-copy');
+if (contactCampaignCopy) {
+  contactCampaignCopy.textContent = `${inscriptionCampaign.text} ${inscriptionCampaign.statusLabel}.`;
+}
