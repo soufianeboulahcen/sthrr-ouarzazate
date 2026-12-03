@@ -60,35 +60,35 @@ document.querySelectorAll('[data-full]').forEach(item => item.addEventListener('
 document.querySelectorAll('[data-video]').forEach(item => item.addEventListener('click', () => openMedia(item.dataset.video, 'video')));
 
 const programNotes = 'Informations à confirmer : intitulé officiel, niveau, durée, conditions d’admission, documents requis, procédure d’inscription et débouchés professionnels.';
-document.querySelectorAll('.program-details').forEach(button => button.addEventListener('click', () => {
+document.querySelectorAll('.program-details[data-program]').forEach(button => button.addEventListener('click', () => {
   modalContent.innerHTML = `<article><p class="eyebrow">Fiche pédagogique</p><h2>Document officiel requis</h2><p>${programNotes}</p><a class="button button-light" href="#contact">Demander les informations <span>→</span></a></article>`;
   modal.classList.add('open');
   modal.setAttribute('aria-hidden', 'false');
   document.body.classList.add('modal-open');
 }));
 
-const filterButtons = document.querySelectorAll('.gallery-filter button');
-filterButtons.forEach(button => button.addEventListener('click', () => {
-  filterButtons.forEach(other => other.classList.remove('active'));
-  button.classList.add('active');
-  const filter = button.dataset.filter;
-  document.querySelectorAll('.gallery-item').forEach(item => {
-    item.classList.toggle('hidden', filter !== 'all' && !item.classList.contains(filter));
-  });
-}));
+const formationSearch = document.querySelector('#formationSearch');
+const catalogFilterButtons = [...document.querySelectorAll('.catalog-filter button')];
+const formationCards = [...document.querySelectorAll('.formation-catalog .program-card')];
+let activeFormationFilter = 'all';
 
-const contactForm = document.querySelector('#contactForm');
-contactForm.addEventListener('submit', event => {
-  event.preventDefault();
-  const button = contactForm.querySelector('button');
-  const status = contactForm.querySelector('.form-status');
-  const original = button.innerHTML;
-  button.disabled = true;
-  button.innerHTML = 'Demande enregistrée <span>✓</span>';
-  status.textContent = 'La transmission en ligne doit être connectée aux services officiels de l’Institut.';
-  contactForm.reset();
-  setTimeout(() => { button.disabled = false; button.innerHTML = original; }, 3500);
-});
+const filterFormationCatalog = () => {
+  const query = (formationSearch?.value || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  formationCards.forEach(card => {
+    const name = (card.dataset.name || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    const categoryMatches = activeFormationFilter === 'all' || card.dataset.category === activeFormationFilter;
+    const searchMatches = !query || name.includes(query);
+    card.classList.toggle('hidden', !(categoryMatches && searchMatches));
+  });
+};
+
+formationSearch?.addEventListener('input', filterFormationCatalog);
+catalogFilterButtons.forEach(button => button.addEventListener('click', () => {
+  catalogFilterButtons.forEach(item => item.classList.remove('active'));
+  button.classList.add('active');
+  activeFormationFilter = button.dataset.filter;
+  filterFormationCatalog();
+}));
 
 const translations = {
   ar:{nav:['الرئيسية','المعهد','التكوينات','الحياة في المعهد','ورزازات','الأخبار','اتصل بنا'],eyebrow:'معهد متخصص · ورزازات',title:'تكوين محترفين في<br><em>قطاع الضيافة</em>',lead:'تكوين عملي في مهن الفندقة والمطعم والسياحة، في قلب جهة ورزازات.',programs:'اكتشف التكوينات',video:'عرض تقديمي بالفيديو'},
