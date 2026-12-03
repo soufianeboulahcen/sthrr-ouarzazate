@@ -17,3 +17,11 @@ python3 -m http.server 8080
 ```
 
 Puis ouvrir http://localhost:8080.
+
+## Déploiement continu
+
+Les modifications validées sur la branche `main` sont déployées automatiquement sur Vercel.
+
+- GitHub : https://github.com/soufianeboulahcen/sthrr-ouarzazate
+- Production : https://sthrr-ouarzazate.vercel.app
+- Publication locale : `./publish.sh "Description du changement"`
