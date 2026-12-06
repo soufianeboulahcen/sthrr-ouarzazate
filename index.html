@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#12344a">
+  <meta name="theme-color" content="#403b31">
+  <link rel="icon" href="/img/Log.jpeg" type="image/jpeg">
   <meta name="description" content="Institut spécialisé ISTAHT Ouarzazate : présentation, formations, vie professionnelle, tourisme et galerie institutionnelle.">
   <meta name="robots" content="index, follow">
   <meta property="og:type" content="website">
@@ -15,6 +16,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="design.css">
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"EducationalOrganization","name":"ISTAHT Ouarzazate","address":{"@type":"PostalAddress","addressLocality":"Ouarzazate","addressCountry":"MA"},"sameAs":["https://www.instagram.com/reel/Dex9JGkIWmN/","https://www.linkedin.com/company/istaht-ouarzazate/home/"]}
   </script>
@@ -35,7 +37,7 @@
       <nav class="main-nav" id="main-nav" aria-label="Navigation principale">
         <a class="active" href="#accueil">Accueil</a>
         <a href="#institut">L’Institut</a>
-        <a href="#formations">Formations</a>
+        <a href="#formations">Explorer les formations</a>
         <a href="#vie">Vie à l’Institut</a>
         <a href="#tourisme">Ouarzazate</a>
         <a href="#actualites">Actualités</a>
@@ -54,15 +56,18 @@
 
   <main id="main-content">
     <section class="hero" id="accueil" aria-labelledby="hero-title">
-      <div class="hero-media" aria-hidden="true"></div>
+      <div class="hero-media" role="img" aria-label="Façade et entrée de l’ISTAHT Ouarzazate"></div>
       <div class="hero-overlay" aria-hidden="true"></div>
       <div class="hero-content">
         <p class="eyebrow light" id="hero-eyebrow">Institut spécialisé · Ouarzazate</p>
         <h1 id="hero-title">Former les professionnels<br><em>de l’hospitalité</em></h1>
         <p class="hero-lead" id="hero-lead">Une formation pratique aux métiers de l’hôtellerie, de la restauration et du tourisme, au cœur de la région de Ouarzazate.</p>
         <div class="hero-actions">
-          <a class="button button-light" href="#formations"><span id="programs-label">Découvrir les formations</span><b>→</b></a>
-          <a class="button button-inscription" href="https://concours-formation.tourisme.gov.ma" target="_blank" rel="noopener noreferrer" aria-label="INSCRIPTION EN LIGNE — plateforme officielle">INSCRIPTION EN LIGNE <b>↗</b></a>
+          <a class="button button-light" href="#formations"><span id="programs-label">Découvrir les formations</span><b>↗</b></a>
+          <a class="button button-ghost" href="#institut"><span>Explorer l’Institut</span><b>↘</b></a>
+        </div>
+        <div class="hero-secondary-actions">
+          <a class="hero-enroll" href="https://concours-formation.tourisme.gov.ma" target="_blank" rel="noopener noreferrer">INSCRIPTION EN LIGNE <span>↗</span></a>
           <button class="video-trigger" type="button" data-video="Video/في إطار انفتاح المعهد المتخصص للتكنولوجيا التطبيقية الفندقية والسياحية بورزازات على محيطه الاجتم.mp4"><span class="play">▶</span><span id="video-label">Présentation en vidéo</span></button>
         </div>
       </div>
@@ -78,7 +83,7 @@
           <div class="intro-actions"><a class="text-link" href="#formations">Consulter les formations <span>→</span></a><a class="text-link muted-link" href="#vie">Découvrir la vie à l’Institut <span>→</span></a></div>
         </div>
         <figure class="intro-figure reveal">
-          <img src="img/logo-banner.jpeg" alt="Bannière professionnelle ISTAHT Ouarzazate">
+          <img src="img/cooking-presentation.jpeg" alt="Étudiants en tenue de cuisine lors d’un atelier de présentation">
           <figcaption><span>Ouarzazate</span><small>Région Drâa-Tafilalet</small></figcaption>
         </figure>
       </div>
@@ -92,9 +97,9 @@
 
     <section class="formations section" id="formations" aria-labelledby="formations-title">
       <div class="section-shell">
-        <div class="section-heading reveal">
-          <div><p class="eyebrow">Offre de formation</p><h2 id="formations-title">Domaines professionnels</h2></div>
-          <p>Les informations détaillées doivent être confirmées auprès de l’administration avant publication définitive.</p>
+        <div class="section-heading formation-heading reveal">
+          <div><p class="eyebrow">Portail professionnel des formations</p><h2 id="formations-title">Découvrez nos formations</h2></div>
+          <p>Explorez les spécialités proposées et consultez les informations actuellement disponibles. Chaque filière ouvre une fiche dédiée.</p>
         </div>
 
         <div class="catalog-tools reveal" role="search">
@@ -107,6 +112,8 @@
             <button type="button" data-filter="apprentissage">Apprentissage</button>
           </div>
         </div>
+
+        <div class="catalog-summary"><span id="formationCount">8 formations</span><span id="formationCategoryLabel">Toutes les spécialités</span></div>
 
         <div class="program-grid formation-catalog" id="formationCatalog" aria-live="polite"></div>
       </div>
@@ -131,15 +138,16 @@
     <section class="life section" id="vie" aria-labelledby="life-title">
       <div class="section-shell"><div class="section-heading reveal"><div><p class="eyebrow">Vie à l’Institut</p><h2 id="life-title">La formation en images</h2></div><p>Photographies authentiques fournies par l’établissement et ses étudiants.</p></div></div>
       <div class="life-grid">
-        <figure class="life-card reveal"><img src="img/practical-learning.jpeg" alt="Apprentissage pratique dans les ateliers ISTAHT" loading="lazy"><figcaption><span>Apprentissage pratique</span></figcaption></figure>
-        <figure class="life-card reveal"><img src="img/cooking-presentation.jpeg" alt="Atelier de cuisine et présentation de plats" loading="lazy"><figcaption><span>Cuisine professionnelle</span></figcaption></figure>
-        <figure class="life-card reveal"><img src="img/moroccan-kitchen.jpeg" alt="Étudiants travaillant dans un atelier de cuisine" loading="lazy"><figcaption><span>Travail en équipe</span></figcaption></figure>
+        <figure class="life-card reveal"><img src="img/cooking-presentation.jpeg" alt="Étudiants présentant des préparations en cuisine" loading="lazy"><figcaption><span>Cuisine professionnelle</span><small>Gestes & présentation</small></figcaption></figure>
+        <figure class="life-card reveal"><img src="img/cuisine-training.jpeg" alt="Apprentissage des métiers de cuisine" loading="lazy"><figcaption><span>Ateliers métiers</span><small>Apprentissage pratique</small></figcaption></figure>
+        <figure class="life-card reveal"><img src="img/restaurant-service.jpeg" alt="Préparation d’une salle de restaurant" loading="lazy"><figcaption><span>Service en salle</span><small>Accueil & service client</small></figcaption></figure>
+        <figure class="life-card reveal"><img src="img/practical-learning.jpeg" alt="Préparation collective d’un plat" loading="lazy"><figcaption><span>Travail en équipe</span><small>Pratique collective</small></figcaption></figure>
       </div>
     </section>
 
     <section class="tourism section" id="tourisme" aria-labelledby="tourism-title">
-      <div class="tourism-image"><img src="img/As tour guides, our job is to show the beauty Morocco, but also to teach tourists how we resp.jpg" alt="Découverte touristique de la région de Ouarzazate" loading="lazy"></div>
-      <div class="tourism-copy reveal"><p class="eyebrow light">Cadre régional</p><h2 id="tourism-title">Étudier au cœur du patrimoine de Ouarzazate</h2><p>Ouarzazate se trouve dans une région riche en paysages, traditions et activités touristiques. Ce environnement constitue un contexte pertinent pour découvrir les métiers du tourisme et de l’accueil.</p><a class="button button-outline" href="#galerie">Voir les images et vidéos <span>→</span></a></div>
+      <div class="tourism-image"><img src="img/identity-heritage.jpeg" alt="Savoir-faire traditionnel et patrimoine marocain" loading="lazy"></div>
+        <div class="tourism-copy reveal"><p class="eyebrow light">Cadre régional</p><h2 id="tourism-title">Étudier au cœur du patrimoine de Ouarzazate</h2><p>Ouarzazate se trouve dans une région riche en paysages, traditions et activités touristiques. Cet environnement constitue un contexte pertinent pour découvrir les métiers du tourisme et de l’accueil.</p><a class="button button-outline" href="#galerie">Voir les images et vidéos <span>→</span></a></div>
     </section>
 
     <section class="news section" id="actualites" aria-labelledby="news-title">
@@ -155,7 +163,7 @@
 
     <section class="media section" id="galerie" aria-labelledby="media-title">
       <div class="section-shell">
-        <div class="section-heading reveal"><div><p class="eyebrow">Médiathèque</p><h2 id="media-title">Galerie ISTAHT</h2></div><div class="gallery-filter" role="group" aria-label="Filtrer les médias"><button class="active" type="button" data-filter="all">Tout</button><button type="button" data-filter="photo">Photos</button><button type="button" data-filter="video">Vidéos</button></div></div>
+        <div class="section-heading reveal"><div><p class="eyebrow">Médiathèque</p><h2 id="media-title">Galerie ISTAHT</h2></div><div class="gallery-filter" role="group" aria-label="Filtrer les médias"><button class="active" type="button" data-filter="all" aria-pressed="true">Tout</button><button type="button" data-filter="photo" aria-pressed="false">Photos</button><button type="button" data-filter="video" aria-pressed="false">Vidéos</button></div></div>
         <div class="gallery-grid">
           <button class="gallery-item photo reveal" type="button" data-full="img/As tour guides, our job is to show the beauty of Morocco, but also to teach tourists how we resp (1).jpg"><img src="img/As tour guides, our job is to show the beauty of Morocco, but also to teach tourists how we resp (1).jpg" alt="Activité professionnelle ISTAHT" loading="lazy"><span>Voir l’image</span></button>
           <button class="gallery-item photo reveal" type="button" data-full="img/Fin de chapitre🎓الح3 تتم الصالحات. 💐After two years of intensive practical tr.jpg"><img src="img/Fin de chapitre🎓الح3 تتم الصالحات. 💐After two years of intensive practical tr.jpg" alt="Cérémonie de fin de formation" loading="lazy"><span>Voir l’image</span></button>
@@ -165,7 +173,7 @@
           <button class="gallery-item video reveal" type="button" data-video="Video/Conférence de presse - Lancement officiel de la 14ème édition du Festival National des Arts d’Ah (1).mp4"><img src="img/IMG1.jpeg" alt="Conférence de presse" loading="lazy"><span class="gallery-play">▶</span><b>Conférence de presse</b></button>
           <button class="gallery-item video reveal" type="button" data-video="Video/Lart dAhwach au service du rayonnement touristique ! _Le Festival National des Arts dAhwach à.mp4"><img src="img/As tour guides, our job is to show the beauty of Morocco, but also to teach tourists how we resp.jpg" alt="Arts d’Ahwach" loading="lazy"><span class="gallery-play">▶</span><b>Arts d’Ahwach</b></button>
           <button class="gallery-item video reveal" type="button" data-video="Video/Les guides des espaces naturels ,toujours a lavant garde du tourisme durable.Engagez vous dans .mp4"><img src="img/As tour guides, our job is to show the 45 of Morocco, but also to teach tourists how we resp.jpg" alt="Guides des espaces naturels" loading="lazy"><span class="gallery-play">▶</span><b>Guides des espaces naturels</b></button>
-          <button class="gallery-item video reveal" type="button" data-video="Video/Soyons toujours - A l’avant-garde du tourisme durable.#visitmorocco🇲🇦 #yallahmorocco #tourisme.mp4"><img src="img/As tour guides, the beauty of Morocco, but also to teach tourists how we resp.jpg" alt="Tourisme durable" loading="lazy"><span class="gallery-play">▶</span><b>Tourisme durable</b></button>
+          <button class="gallery-item video reveal" type="button" data-video="Video/Soyons toujours - A l’avant-garde du tourisme durable.%23visitmorocco🇲🇦 %23yallahmorocco %23tourisme.mp4"><img src="img/As tour guides, the beauty of Morocco, but also to teach tourists how we resp.jpg" alt="Tourisme durable" loading="lazy"><span class="gallery-play">▶</span><b>Tourisme durable</b></button>
           <button class="gallery-item video reveal" type="button" data-video="Video/🌟 Abla OUMIDOUCH ; Trainee Female Tour Guide! Let’s Discover in my video how women are shaping .mp4"><img src="img/As tour guides, our job is to show the beauty Morocco, but also to teach tourists how we resp.jpg" alt="Portrait de guide touristique" loading="lazy"><span class="gallery-play">▶</span><b>Portrait de guide</b></button>
           <button class="gallery-item video reveal" type="button" data-video="Video/كنز مغربي يجب إستثماره و المحافظة عليه .Une richesses 100% marocaine....By - @morocco_plants ....mp4"><img src="img/Fin de chapitre🎓الحمد لله الذي بنعمته تتم الصالحات. 💐After two years of intensive practical tr.jpg" alt="Patrimoine naturel" loading="lazy"><span class="gallery-play">▶</span><b>Patrimoine naturel</b></button>
           <button class="gallery-item photo reveal" type="button" data-full="img/Fin de chapitre🎓1تتم الصالحات. 💐After two years of intensive practical tr.jpg"><img src="img/Fin de chapitre🎓1تتم الصالحات. 💐After two years of intensive practical tr.jpg" alt="Cérémonie de remise de fin de formation" loading="lazy"><span>Voir l’image</span></button>

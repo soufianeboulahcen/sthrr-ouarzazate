@@ -37,27 +37,43 @@ document.querySelectorAll('.reveal').forEach(element => revealObserver.observe(e
 
 const modal = document.querySelector('#mediaModal');
 const modalContent = modal.querySelector('.modal-content');
+let lastMediaTrigger = null;
 const closeModal = () => {
   modal.classList.remove('open');
   modal.setAttribute('aria-hidden', 'true');
   document.body.classList.remove('modal-open');
   modalContent.innerHTML = '';
+  lastMediaTrigger?.focus();
+  lastMediaTrigger = null;
 };
 modal.querySelector('.modal-close').addEventListener('click', closeModal);
 modal.addEventListener('click', event => { if (event.target === modal) closeModal(); });
 document.addEventListener('keydown', event => { if (event.key === 'Escape') closeModal(); });
 
-const openMedia = (src, type = 'image') => {
-  modalContent.innerHTML = type === 'video'
-    ? `<video controls autoplay playsinline preload="metadata" src="${src}"></video>`
-    : `<img src="${src}" alt="Aperçu du média">`;
+const openMedia = (src, type = 'image', trigger = null) => {
+  lastMediaTrigger = trigger;
+  modalContent.replaceChildren();
+  if (type === 'video') {
+    const video = document.createElement('video');
+    video.controls = true;
+    video.autoplay = true;
+    video.playsInline = true;
+    video.preload = 'metadata';
+    video.src = src;
+    modalContent.append(video);
+  } else {
+    const image = new Image();
+    image.src = src;
+    image.alt = trigger?.querySelector('img')?.alt || 'Aperçu du média';
+    modalContent.append(image);
+  }
   modal.classList.add('open');
   modal.setAttribute('aria-hidden', 'false');
   document.body.classList.add('modal-open');
   modal.querySelector('.modal-close').focus();
 };
-document.querySelectorAll('[data-full]').forEach(item => item.addEventListener('click', () => openMedia(item.dataset.full)));
-document.querySelectorAll('[data-video]').forEach(item => item.addEventListener('click', () => openMedia(item.dataset.video, 'video')));
+document.querySelectorAll('[data-full]').forEach(item => item.addEventListener('click', () => openMedia(item.dataset.full, 'image', item)));
+document.querySelectorAll('[data-video]').forEach(item => item.addEventListener('click', () => openMedia(item.dataset.video, 'video', item)));
 
 const programNotes = 'Informations à confirmer : intitulé officiel, niveau, durée, conditions d’admission, documents requis, procédure d’inscription et débouchés professionnels.';
 document.querySelectorAll('.program-details[data-program]').forEach(button => button.addEventListener('click', () => {
@@ -89,6 +105,12 @@ function renderFormations(filter = 'all', search = '') {
     (filter === 'all' || item.category === filter) &&
     (!query || normalizeText(`${item.name} ${item.level} ${item.description}`).includes(query))
   );
+
+  const countLabel = document.querySelector('#formationCount');
+  const categoryLabel = document.querySelector('#formationCategoryLabel');
+  const categoryNames = { all:'Toutes les spécialités', specialise:'Technicien Spécialisé', technicien:'Technicien', apprentissage:'Apprentissage' };
+  if (countLabel) countLabel.textContent = `${visible.length} formation${visible.length > 1 ? 's' : ''}`;
+  if (categoryLabel) categoryLabel.textContent = categoryNames[filter] || categoryNames.all;
 
   formationCatalog.innerHTML = visible.map(item => `
     <article class="program-card reveal visible" data-category="${item.category}" data-name="${normalizeText(item.name)}">
@@ -130,12 +152,28 @@ document.querySelectorAll('.language-switcher button').forEach(button => button.
   document.documentElement.lang = lang;
   document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
   document.querySelectorAll('.language-switcher button').forEach(item => item.classList.toggle('active', item === button));
-  [...nav.querySelectorAll('a')].forEach((link,index) => link.textContent = t.nav[index]);
+  [...nav.querySelectorAll('a[href^="#"]')].forEach((link,index) => {
+    if (t.nav[index]) link.textContent = t.nav[index];
+  });
   document.querySelector('#hero-eyebrow').textContent = t.eyebrow;
   document.querySelector('#hero-title').innerHTML = t.title;
   document.querySelector('#hero-lead').textContent = t.lead;
   document.querySelector('#programs-label').textContent = t.programs;
   document.querySelector('#video-label').textContent = t.video;
+}));
+
+const galleryItems = [...document.querySelectorAll('.gallery-item')];
+const galleryFilters = [...document.querySelectorAll('.gallery-filter button')];
+galleryFilters.forEach(button => button.addEventListener('click', () => {
+  const filter = button.dataset.filter;
+  galleryFilters.forEach(filterButton => {
+    const selected = filterButton === button;
+    filterButton.classList.toggle('active', selected);
+    filterButton.setAttribute('aria-pressed', String(selected));
+  });
+  galleryItems.forEach(item => {
+    item.classList.toggle('hidden', filter !== 'all' && !item.classList.contains(filter));
+  });
 }));
 
 const inscriptionCampaign = {
