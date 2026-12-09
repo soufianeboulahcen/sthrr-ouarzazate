@@ -171,22 +171,27 @@ Inventaire local généré le 9 décembre 2026 · 145 fichiers image et 12 vidé
 | `آيت بن حدو/VID_20261208_060632_734_bsl.mp4` | hevc | 720 × 1280 | 15 | Galerie vidéo, après validation du contenu, des personnes filmées et des droits. |
 | `آيت بن حدو/VID_20261208_060726_735_bsl.mp4` | hevc | 720 × 1280 | 9 | Galerie vidéo, après validation du contenu, des personnes filmées et des droits. |
 
-## Variantes WebP créées pour le circuit
+## Images du circuit publiées et crédits
 
-| Fichier du site | Dimensions | Source fournie | Usage |
-|---|---:|---|---|
-| `img/destinations/ait-ben-haddou.webp` | 1056 × 1400 | `Dossier آيت بن حدو · photographie locale sélectionnée` | Destination circuit · WebP qualité 84 |
-| `img/destinations/amridil.webp` | 1800 × 1201 | `قصبة أمريديل – سكورة/قصبة أمريديل – سكورة1.jpeg` | Destination circuit · WebP qualité 84 |
-| `img/destinations/atlas.webp` | 512 × 288 | `استوديوهات أطلس/استوديوهات أطلس2.webp` | Destination circuit · WebP qualité 84 |
-| `img/destinations/cinema.webp` | 1200 × 800 | `متحف السينما/متحف السينما1.jpeg` | Destination circuit · WebP qualité 84 |
-| `img/destinations/fint.webp` | 512 × 384 | `واحة فينت/واحة فينت6.webp` | Destination circuit · WebP qualité 84 |
-| `img/destinations/skoura.webp` | 1290 × 860 | `قصبة أمريديل – سكورة/قصبة أمريديل – سكورة2.jpeg` | Destination circuit · WebP qualité 84 |
-| `img/destinations/taourirt.webp` | 1800 × 1200 | `قصبة تاوريرت/img1.jpeg` | Destination circuit · WebP qualité 84 |
+Les dix images ci-dessous proviennent de Wikimedia Commons. Les pages de fichier indiquent l’auteur et la licence; les pages et crédits sont également liés depuis les fiches du site. Toutes les images ont été redimensionnées (largeur maximale 1 800 px), converties en WebP qualité 84 et, selon les cas, recadrées. Les versions issues de licences CC BY-SA sont distribuées sous les mêmes conditions.
+
+| Fichier | Auteur | Œuvre/source | Licence |
+|---|---|---|---|
+| `img/destinations/taourirt.webp` | R Prazeres | [Kasbah Taourirt Ouarzazate DSCF6861.jpg](https://commons.wikimedia.org/wiki/File:Kasbah_Taourirt_Ouarzazate_DSCF6861.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `img/destinations/cinema.webp` | Bjørn Christian Tørrissen | [Pathe Projector Ouarzazate.jpg](https://commons.wikimedia.org/wiki/File:Pathe_Projector_Ouarzazate.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| `img/destinations/atlas.webp` | Benh LIEU SONG | [Atlas Studio columns set](https://commons.wikimedia.org/wiki/File:Atlas_Studio_columns_set_(17690883312).jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) |
+| `img/destinations/tifoultoute.webp` | Vincent van Zeijst | [Kasbah Tifoultoute](https://commons.wikimedia.org/wiki/File:Morocco,_Souss-Massa-Draa_Region,_Ouarzazate_Province,_Kasbah_Tifoultoute.JPG) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| `img/destinations/ait-ben-haddou.webp` | Elena Tatiana Chis | [Aït Benhaddou view from above](https://commons.wikimedia.org/wiki/File:A%C3%AFt_Benhaddou_view_from_above.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `img/destinations/ounila.webp` | Aegithalia | [Valley Ounila near Ait Ou Mazir](https://commons.wikimedia.org/wiki/File:Valley_Ounila_near_Ait_Ou_Mazir.JPG) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `img/destinations/telouet.webp` | Bzgru (Silverfox common) | [Casbah de Telouet](https://commons.wikimedia.org/wiki/File:Casbah_de_Telouet.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| `img/destinations/fint.webp` | YOUSSEF.AIT.CHAIB | [Oasis de Fint](https://commons.wikimedia.org/wiki/File:Oasis_de_Fint.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| `img/destinations/skoura.webp` | ArnoldBetten | [Skoura, Palmenoase](https://commons.wikimedia.org/wiki/File:Skoura,_Palmenoase.jpg) | Domaine public (auteur) |
+| `img/destinations/amridil.webp` | Baca12 | [Kasbah Amridil](https://commons.wikimedia.org/wiki/File:Kasbah_Amridil.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 
 ## Points de validation
 
-- Les dossiers arabophones de destinations contiennent des images déposées par l’utilisateur; droits, auteur et source d’origine non fournis.
-- Trois destinations du circuit (Tifoultoute, Ounila, Telouet) n’ont pas de photo locale identifiée dans les dossiers disponibles; aucune image illustrative n’est présentée comme photographie du lieu.
-- Pour Atlas Studios et Fint, les photos retenues en WebP proviennent de fichiers 512 × 288 et 512 × 384; elles conviennent mieux à une carte qu’à un grand écran haute densité.
+- Les dossiers arabophones d’origine restent conservés localement et ne sont pas utilisés pour les images du circuit publié; leurs droits et sources restent à confirmer avant tout usage.
+- Les dix fiches du circuit disposent désormais d’une photo publiée avec crédit, source et licence documentés. Cela ne valide pas les droits des autres photos et vidéos du site, dont les sources doivent être vérifiées séparément.
+- Les photos du circuit sont liées à leurs notices Wikimedia Commons et crédits affichés sur le site.
 - Les doublons exacts sont indiqués; les variantes ressemblantes mais réencodées peuvent subsister.
-- Revoir les noms de fichiers issus de publications sociales avant mise en ligne et enregistrer un crédit/licence confirmé dans le CMS ou cette fiche.
+- Les 145 photos et 12 vidéos du projet restent conservées. Leur présence dans l’inventaire ne vaut pas autorisation de publication.
