@@ -205,8 +205,35 @@ phraseRows.push(
   ['Aller au contenu','Skip to content','Zum Inhalt','انتقل إلى المحتوى'],['Choisir la langue','Choose language','Sprache wählen','اختر اللغة'],['Ouvrir le menu','Open menu','Menü öffnen','افتح القائمة'],['INSCRIPTION EN LIGNE — ouvre la plateforme officielle','ONLINE REGISTRATION — opens the official platform','ONLINE-ANMELDUNG — öffnet die offizielle Plattform','التسجيل عبر الإنترنت — يفتح المنصة الرسمية']
 );
 phraseRows.push(['Explorez les fiches destination et le circuit de trois jours dans la province de Ouarzazate. Les crédits et autorisations des photographies fournies restent à vérifier.','Explore the destination guides and the three-day circuit in Ouarzazate Province. Credits and publication permissions for supplied photos still need review.','Entdecken Sie die Zielporträts und die dreitägige Route in der Provinz Ouarzazate. Urheberangaben und Nutzungsrechte der gelieferten Fotos sind noch zu prüfen.','اكتشف صفحات الوجهات والمسار لثلاثة أيام في إقليم ورزازات. يجب التحقق من اعتمادات الصور المقدمة وأذونات نشرها.']);
+phraseRows.push(['Explorez les fiches destination et le circuit de trois jours dans la province de Ouarzazate. Les images du circuit sont créditées et publiées sous licence documentée.','Explore the destination guides and three-day circuit in Ouarzazate Province. Circuit images have documented credits and reuse licenses.','Entdecken Sie die Zielporträts und die dreitägige Route in der Provinz Ouarzazate. Die Circuit-Bilder haben dokumentierte Urheberangaben und Lizenzen.','اكتشف صفحات الوجهات والمسار لثلاثة أيام في إقليم ورزازات. صور المسار موثقة المصدر والترخيص.']);
 const localeMaps = Object.fromEntries(['fr','en','de','ar'].map((lang,index) => [lang, Object.fromEntries(phraseRows.map(row => [row[0], row[index]]))]));
 let currentLanguage = 'fr';
+function renderDestinationCards(lang) {
+  const grid = document.querySelector('.destination-grid');
+  const data = window.CIRCUIT_DATA;
+  if (!grid || !data) return;
+  const labels = {fr:'Lire la fiche ↗',en:'Open destination ↗',de:'Ziel ansehen ↗',ar:'اكتشف الوجهة ↗'};
+  const makeLink = (href, text, external=false) => {
+    const a = document.createElement('a'); a.href = href; a.textContent = text;
+    if (external) { a.target = '_blank'; a.rel = 'noopener noreferrer'; }
+    return a;
+  };
+  grid.replaceChildren(...data.destinations.map((d, index) => {
+    const credit = data.photoCredits[d.id], card = document.createElement('article');
+    card.className = 'destination-card';
+    const imageLink = makeLink(`/destinations/${d.id}/`, ''); imageLink.className = 'destination-card-photo-link'; imageLink.setAttribute('aria-label', d.name[lang]);
+    const img = document.createElement('img'); img.className='destination-photo'; img.src=d.image; img.alt=d.name[lang];
+    if (index < 2) img.fetchPriority='high'; else img.loading='lazy';
+    imageLink.append(img); card.append(imageLink);
+    const byline = document.createElement('small'); byline.className='photo-credit';
+    byline.append(makeLink(credit.source, `© ${credit.author}`, true), document.createTextNode(' · '), makeLink(credit.licenseUrl, credit.license, true)); card.append(byline);
+    const meta=document.createElement('span'); meta.className='destination-meta'; meta.textContent=d.kind[lang]; card.append(meta);
+    const heading=document.createElement('h3'); heading.append(makeLink(`/destinations/${d.id}/`, d.name[lang])); card.append(heading);
+    const paragraph=document.createElement('p'); paragraph.textContent=d.desc[lang].split(/(?<=[.!?])\s+/)[0]; card.append(paragraph);
+    const footer=document.createElement('b'); footer.append(makeLink(`/destinations/${d.id}/`,labels[lang])); card.append(footer);
+    return card;
+  }));
+}
 function applyLanguage(lang) {
   currentLanguage = localeMaps[lang] ? lang : 'fr';
   document.documentElement.lang = currentLanguage;
@@ -260,6 +287,7 @@ function applyLanguage(lang) {
   const ogDescription = document.querySelector('meta[property="og:description"]');
   if (ogTitle) ogTitle.content = pageMetadata[0];
   if (ogDescription) ogDescription.content = pageMetadata[1];
+  renderDestinationCards(currentLanguage);
   try { localStorage.setItem('istaht-language', currentLanguage); } catch {}
 }
 window.applyIstahtLanguage = applyLanguage;

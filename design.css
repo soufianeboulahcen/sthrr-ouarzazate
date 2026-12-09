@@ -103,3 +103,5 @@ html[dir="rtl"] .formation-hero-inner,html[dir="rtl"] .formation-content{text-al
 .destination-card .destination-photo{height:150px;object-fit:cover;object-position:center 35%}.destination-feature-image{margin:0 0 42px}.destination-feature-image img{max-height:530px;object-fit:cover}.destination-feature-image figcaption{margin-top:8px;color:#777568;font-size:10px}
 html[lang="ar"] body{font-family:"Noto Naskh Arabic",var(--sans);line-height:1.9}html[lang="ar"] h1,html[lang="ar"] h2,html[lang="ar"] h3{font-family:"Noto Naskh Arabic",var(--serif);line-height:1.25}html[lang="ar"] .eyebrow,html[lang="ar"] .button,html[lang="ar"] .main-nav a{letter-spacing:0}
 .photo-credit{display:block;margin:.35rem 0 .65rem;color:#6d756d;font-size:9px;line-height:1.5}.photo-credit a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+
+.destination-card-photo-link{display:block;overflow:hidden}.destination-card-photo-link img{width:100%;height:150px;object-fit:cover;object-position:center 35%;transition:transform .35s}.destination-card:hover .destination-card-photo-link img{transform:scale(1.035)}.destination-card h3 a:hover{color:var(--clay)}
