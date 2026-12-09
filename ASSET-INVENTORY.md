@@ -190,8 +190,9 @@ Les dix images ci-dessous proviennent de Wikimedia Commons. Les pages de fichier
 
 ## Points de validation
 
-- Les dossiers arabophones d’origine restent conservés localement et ne sont pas utilisés pour les images du circuit publié; leurs droits et sources restent à confirmer avant tout usage.
-- Les dix fiches du circuit disposent désormais d’une photo publiée avec crédit, source et licence documentés. Cela ne valide pas les droits des autres photos et vidéos du site, dont les sources doivent être vérifiées séparément.
-- Les photos du circuit sont liées à leurs notices Wikimedia Commons et crédits affichés sur le site.
-- Les doublons exacts sont indiqués; les variantes ressemblantes mais réencodées peuvent subsister.
-- Les 145 photos et 12 vidéos du projet restent conservées. Leur présence dans l’inventaire ne vaut pas autorisation de publication.
+- Les six dossiers de destination fournis par l’utilisateur restent intacts localement. Quarante-sept images choisies après inspection ont été exportées en WebP dans `img/destinations/contributed/`; seuls ces dérivés optimisés sont prévus pour Git, pas les dossiers sources.
+- Les cartes d’accueil, les arrêts illustrés du circuit, les bannières et les galeries des six destinations utilisent exclusivement des images issues de leur dossier correspondant. Les photos licenciées répertoriées ci-dessus restent disponibles pour les quatre destinations sans dossier dédié et pour les usages non remplacés.
+- Les crédits et licences des photos fournies ne figuraient pas dans les dossiers. Le site les marque explicitement « photo fournie · auteur et autorisation de publication à confirmer »; aucun auteur ou droit n’a été inventé. Leur publication durable nécessite cette confirmation.
+- Quatre doublons exacts ont été détectés dans les dossiers source; ils ne sont pas répétés dans les galeries. Les images originales restent inchangées.
+- Les droits, sources et éventuels consentements des personnes visibles dans les autres photos et vidéos restent à confirmer séparément. La présence dans l’inventaire ne vaut pas autorisation de publication.
+- Voir [`DESTINATION-PHOTOS-INVENTORY.md`](DESTINATION-PHOTOS-INVENTORY.md) pour les 112 images source (nom, format, dimensions, taille), les sélections par destination et les fichiers WebP dérivés.

@@ -220,14 +220,14 @@ function renderDestinationCards(lang) {
     return a;
   };
   grid.replaceChildren(...data.destinations.map((d, index) => {
-    const credit = data.photoCredits[d.id], card = document.createElement('article');
+    const credit = data.photoCredits[d.id], photoCredit = d.imageCredit?.[lang], card = document.createElement('article');
     card.className = 'destination-card';
     const imageLink = makeLink(`/destinations/${d.id}/`, ''); imageLink.className = 'destination-card-photo-link'; imageLink.setAttribute('aria-label', d.name[lang]);
-    const img = document.createElement('img'); img.className='destination-photo'; img.src=d.image; img.alt=d.name[lang];
+    const img = document.createElement('img'); img.className='destination-photo'; img.src=d.cardImage||d.image; img.alt=d.cardAlt?.[lang]||d.name[lang];
     if (index < 2) img.fetchPriority='high'; else img.loading='lazy';
     imageLink.append(img); card.append(imageLink);
     const byline = document.createElement('small'); byline.className='photo-credit';
-    byline.append(makeLink(credit.source, `© ${credit.author}`, true), document.createTextNode(' · '), makeLink(credit.licenseUrl, credit.license, true)); card.append(byline);
+    if (photoCredit) byline.textContent=photoCredit; else byline.append(makeLink(credit.source, `© ${credit.author}`, true), document.createTextNode(' · '), makeLink(credit.licenseUrl, credit.license, true)); card.append(byline);
     const meta=document.createElement('span'); meta.className='destination-meta'; meta.textContent=d.kind[lang]; card.append(meta);
     const heading=document.createElement('h3'); heading.append(makeLink(`/destinations/${d.id}/`, d.name[lang])); card.append(heading);
     const paragraph=document.createElement('p'); paragraph.textContent=d.desc[lang].split(/(?<=[.!?])\s+/)[0]; card.append(paragraph);
