@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sthrr-ouarzazate.vercel.app/sitemap.xml

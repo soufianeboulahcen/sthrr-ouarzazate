@@ -14,7 +14,7 @@
   <title>ISTAHT Ouarzazate | Formation hôtelière, restauration et tourisme</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="design.css">
   <script type="application/ld+json">
@@ -40,6 +40,8 @@
         <a href="#formations">Explorer les formations</a>
         <a href="#vie">Vie à l’Institut</a>
         <a href="#tourisme">Ouarzazate</a>
+        <a href="/circuit.html" data-i18n="navCircuit">Circuit touristique</a>
+        <a href="#concours">Concours 2026–2027</a>
         <a href="#actualites">Actualités</a>
         <a href="#contact">Contact</a>
         <a class="nav-inscription" href="https://concours-formation.tourisme.gov.ma" target="_blank" rel="noopener noreferrer" aria-label="INSCRIPTION EN LIGNE — ouvre la plateforme officielle">INSCRIPTION EN LIGNE</a>
@@ -65,6 +67,7 @@
         <div class="hero-actions">
           <a class="button button-light" href="#formations"><span id="programs-label">Découvrir les formations</span><b>↗</b></a>
           <a class="button button-ghost" href="#institut"><span>Explorer l’Institut</span><b>↘</b></a>
+          <a class="button button-ghost" href="/circuit.html"><span data-i18n="homeCircuit">Explorer le circuit touristique</span><b>↗</b></a>
         </div>
         <div class="hero-secondary-actions">
           <a class="hero-enroll" href="https://concours-formation.tourisme.gov.ma" target="_blank" rel="noopener noreferrer">INSCRIPTION EN LIGNE <span>↗</span></a>
@@ -106,10 +109,10 @@
           <label for="formationSearch">Rechercher une formation</label>
           <input id="formationSearch" type="search" placeholder="Nom de la filière" autocomplete="off">
           <div class="catalog-filter" role="group" aria-label="Filtrer les formations">
-            <button class="active" type="button" data-filter="all">Toutes</button>
-            <button type="button" data-filter="specialise">Technicien Spécialisé</button>
-            <button type="button" data-filter="technicien">Technicien</button>
-            <button type="button" data-filter="apprentissage">Apprentissage</button>
+            <button class="active" type="button" data-filter="all" aria-pressed="true">Toutes</button>
+            <button type="button" data-filter="cuisine">Cuisine & production</button>
+            <button type="button" data-filter="service">Service & restauration</button>
+            <button type="button" data-filter="terroir">Produits du terroir</button>
           </div>
         </div>
 
@@ -147,7 +150,42 @@
 
     <section class="tourism section" id="tourisme" aria-labelledby="tourism-title">
       <div class="tourism-image"><img src="img/identity-heritage.jpeg" alt="Savoir-faire traditionnel et patrimoine marocain" loading="lazy"></div>
-        <div class="tourism-copy reveal"><p class="eyebrow light">Cadre régional</p><h2 id="tourism-title">Étudier au cœur du patrimoine de Ouarzazate</h2><p>Ouarzazate se trouve dans une région riche en paysages, traditions et activités touristiques. Cet environnement constitue un contexte pertinent pour découvrir les métiers du tourisme et de l’accueil.</p><a class="button button-outline" href="#galerie">Voir les images et vidéos <span>→</span></a></div>
+        <div class="tourism-copy reveal"><p class="eyebrow light">Cadre régional</p><h2 id="tourism-title">Étudier au cœur du patrimoine de Ouarzazate</h2><p>Ouarzazate se trouve dans une région riche en paysages, traditions et activités touristiques. Cet environnement constitue un contexte pertinent pour découvrir les métiers du tourisme et de l’accueil.</p><a class="button button-outline" href="#destinations">Découvrir des destinations <span>→</span></a></div>
+    </section>
+
+    <section class="destinations section" id="destinations" aria-labelledby="destinations-title">
+      <div class="section-shell">
+        <div class="section-heading reveal"><div><p class="eyebrow">Découvrir Drâa-Tafilalet</p><h2 id="destinations-title">Quelques repères de la région</h2></div><p>Explorez les fiches destination et le circuit de trois jours dans la province de Ouarzazate. Les crédits et autorisations des photographies fournies restent à vérifier.</p></div>
+        <a class="button button-light circuit-home-cta" href="/circuit.html">Découvrir le circuit interactif <span>↗</span></a>
+        <div class="destination-grid">
+          <a class="destination-card" href="/destinations/kasbah-taourirt/"><img class="destination-photo" src="/%D9%82%D8%B5%D8%A8%D8%A9%20%D8%AA%D8%A7%D9%88%D8%B1%D9%8A%D8%B1%D8%AA/img1.jpeg" alt="Kasbah de Taourirt à Ouarzazate"><span class="destination-meta">Ouarzazate · Kasbah</span><h3>Kasbah de Taourirt</h3><p>Un repère patrimonial au cœur de Ouarzazate, illustré ici par une photographie fournie avec le projet.</p><b>Lire la fiche ↗</b></a>
+          <a class="destination-card" href="/destinations/ait-ben-haddou/"><img class="destination-photo" src="/img/destinations/ait-ben-haddou.webp" alt="Ksar d’Aït-Ben-Haddou en terre" loading="lazy"><span class="destination-meta">Ouarzazate · Patrimoine</span><h3>Ksar d’Aït-Ben-Haddou</h3><p>Ensemble de constructions en terre inscrit au patrimoine mondial de l’UNESCO.</p><b>Lire la fiche ↗</b></a>
+          <a class="destination-card" href="/destinations/skoura/"><img class="destination-photo" src="/img/destinations/skoura.webp" alt="Kasbah et paysage de la palmeraie de Skoura" loading="lazy"><span class="destination-meta">Ouarzazate · Palmeraie</span><h3>Skoura</h3><p>Palmeraie et kasbahs signalées parmi les étapes de découverte de la région.</p><b>Lire la fiche ↗</b></a>
+          <a class="destination-card" href="/destinations/oasis-de-fint/"><img class="destination-photo" src="/img/destinations/fint.webp" alt="Oasis de Fint" loading="lazy"><span class="destination-meta">Ouarzazate · Oasis</span><h3>Oasis de Fint</h3><p>Un site naturel cité par l’Office National Marocain du Tourisme dans sa présentation de la région.</p><b>Lire la fiche ↗</b></a>
+          <a class="destination-card" href="/destinations/vallee-du-dades/"><span class="destination-placeholder">Photographie authentique à fournir</span><span class="destination-meta">Drâa-Tafilalet · Vallée</span><h3>Vallée du Dadès</h3><p>Vallée et paysages de la région présentés dans les ressources touristiques officielles.</p><b>Lire la fiche ↗</b></a>
+        </div>
+        <p class="destination-source">Sources : <a href="https://whc.unesco.org/fr/list/444/" target="_blank" rel="noopener noreferrer">UNESCO · Ksar d’Aït-Ben-Haddou</a> · <a href="https://www.visitmorocco.com/fr/voyage/ouarzazate-zagora-tinguir/nature" target="_blank" rel="noopener noreferrer">Office National Marocain du Tourisme · nature à Ouarzazate-Zagora-Tinghir</a></p>
+      </div>
+    </section>
+
+    <section class="competition section" id="concours" aria-labelledby="competition-title">
+      <div class="section-shell">
+        <div class="section-heading reveal"><div><p class="eyebrow light">Concours officiel · 2026–2027</p><h2 id="competition-title">CONCOURS DU MEILLEUR SPOT PROMOTIONNEL 2026–2027</h2></div><p>Un format court pour faire découvrir le tourisme, les savoir-faire et les formations de la région.</p></div>
+        <div class="competition-categories" aria-label="Six catégories du concours">
+          <article><span>01</span><h3>Un site touristique de la région</h3></article>
+          <article><span>02</span><h3>Un produit du terroir</h3></article>
+          <article><span>03</span><h3>Un plat traditionnel</h3></article>
+          <article><span>04</span><h3>Un circuit touristique de trois jours</h3></article>
+          <article><span>05</span><h3>Présentation de l’ISTAHT de Ouarzazate</h3></article>
+          <article><span>06</span><h3>Présentation d’une filière de formation de l’ISTAHT</h3></article>
+        </div>
+        <div class="competition-details">
+          <div class="competition-specs"><p class="eyebrow light">Conditions de réalisation</p><h3>Un spot de 1 à 3 minutes</h3><ul><li>Format vidéo MP4 · ratio 16:9</li><li>Participation individuelle ou en équipe de trois personnes maximum</li><li>Une production par catégorie · plusieurs catégories possibles</li></ul><p class="copyright-note">Les modalités de cession et de réutilisation des droits sont à confirmer auprès des organisateurs. Pensez à indiquer les auteurs de la production.</p></div>
+          <div class="competition-score"><p class="eyebrow">Critères d’évaluation · 100 points</p><div class="score-row"><span>Créativité et originalité</span><b>25</b><i style="--score:25%"></i></div><div class="score-row"><span>Qualité et exactitude du contenu</span><b>25</b><i style="--score:25%"></i></div><div class="score-row"><span>Pertinence du message promotionnel</span><b>20</b><i style="--score:20%"></i></div><div class="score-row"><span>Qualité technique et montage</span><b>20</b><i style="--score:20%"></i></div><div class="score-row"><span>Respect du format et de la durée</span><b>10</b><i style="--score:10%"></i></div></div>
+        </div>
+        <div class="competition-timeline" aria-label="Calendrier du concours"><article><span>01 décembre 2026</span><b>Lancement</b></article><article><span>15 mars 2027</span><b>Date limite de remise</b></article><article><span>20 mars 2027</span><b>Délibération du jury</b></article><article><span>Avril 2027</span><b>Résultats et cérémonie de remise des prix</b></article></div>
+        <div class="competition-submit"><div><p class="eyebrow light">Soumettre une production</p><p>Envoyez votre spot à l’adresse officielle du concours ou remettez-le directement à la Direction des études.</p></div><a class="button button-light" href="mailto:istahto@gmail.com?subject=Concours%20du%20meilleur%20spot%20promotionnel%202026-2027">istahto@gmail.com <span>↗</span></a></div>
+      </div>
     </section>
 
     <section class="news section" id="actualites" aria-labelledby="news-title">
@@ -189,7 +227,7 @@
     <section class="contact section" id="contact" aria-labelledby="contact-title">
       <div class="section-shell contact-grid">
         <div class="contact-copy reveal"><p class="eyebrow light">Contact</p><h2 id="contact-title">Contacter l’Institut</h2><p>Pour toute demande relative aux formations, à l’inscription ou aux activités de l’établissement.</p>
-          <div class="contact-details"><div><span>Adresse</span><strong>Ouarzazate, Maroc — adresse précise à confirmer</strong></div><div><span>Téléphone</span><strong>À confirmer auprès de l’administration</strong></div><div><span>Courriel</span><strong>À confirmer auprès de l’administration</strong></div></div>
+          <div class="contact-details"><div><span>Adresse</span><strong>Ouarzazate, Maroc — adresse précise à confirmer</strong></div><div><span>Téléphone</span><strong>À confirmer auprès de l’administration</strong></div><div><span>Courriel du concours</span><strong><a href="mailto:istahto@gmail.com">istahto@gmail.com</a></strong></div></div>
           <div class="social-links"><a href="https://www.instagram.com/reel/Dex9JGkIWmN/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://www.linkedin.com/company/istaht-ouarzazate/home/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
           <div class="contact-actions"><a class="button button-inscription" href="https://concours-formation.tourisme.gov.ma" target="_blank" rel="noopener noreferrer">INSCRIPTION EN LIGNE <span>↗</span></a></div>
           <p class="campaign-copy">Consultez les conditions d'accès et déposez votre candidature sur la plateforme officielle du concours. Dates de candidature à confirmer.</p>

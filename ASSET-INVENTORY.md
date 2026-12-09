@@ -1,0 +1,192 @@
+# Inventaire des photographies et vidéos
+
+Inventaire local généré le 9 décembre 2026 · 145 fichiers image et 12 vidéos repérés dans les dossiers média du projet.
+
+> Identification éditoriale provisoire : le sujet est déduit du nom et du dossier fournis. Cela ne confirme ni la date, ni l’auteur, ni la provenance, ni les droits de publication. Les fichiers originaux sont conservés. Avant diffusion publique, faire valider chaque image et chaque vidéo, y compris consentement des personnes reconnaissables.
+
+## Images
+
+| Fichier | Dimensions | Format | Qualité technique indicative | Usage proposé selon le dossier | Doublon exact |
+|---|---:|---|---|---|---|
+| `img/As tour guides, our job is to show the 45 of Morocco, but also to teach tourists how we resp.jpg` | 720 × 960 | JPEG | Adaptée aux cartes et vignettes | Présentation institut, formations ou galerie institutionnelle (selon le fichier) |  |
+| `img/As tour guides, our job is to show the b2 of Morocco, but also to teach tourists how we resp.jpg` | 1200 × 1600 | JPEG | Adaptée aux grands visuels | Présentation institut, formations ou galerie institutionnelle (selon le fichier) |  |
+| `img/As tour guides, our job is to show the beauty Morocco, but also to teach tourists how we resp.jpg` | 900 × 1200 | JPEG | Adaptée aux cartes et vignettes | Présentation institut, formations ou galerie institutionnelle (selon le fichier) |  |
+| `img/As tour guides, our job is to show the beauty of 1Morocco, but also to teach tourists how we resp.jpg` | 720 × 960 | JPEG | Adaptée aux cartes et vignettes | Présentation institut, formations ou galerie institutionnelle (selon le fichier) |  |
+| `img/As tour guides, our job is to show the beauty of Morocco, but also to teach tourists how we resp (1).jpg` | 1170 × 1560 | JPEG | Adaptée aux grands visuels | Présentation institut, formations ou galerie institutionnelle (selon le fichier) |  |
+| `img/As tour guides, our job is to show the beauty of Morocco, but also to teach tourists how we resp.jpg` | 1170 × 1560 | JPEG | Adaptée aux grands visuels | Présentation institut, formations ou galerie institutionnelle (selon le fichier) |  |
+| `img/As tour guides, the beauty of Morocco, but also to teach tourists how we resp.jpg` | 720 × 960 | JPEG | Adaptée aux cartes et vignettes | Présentation institut, formations ou galerie institutionnelle (selon le fichier) |  |
+| `img/Fin de chapitre. 💐After two years of intensive practical tr.jpg` | 1170 × 678 | JPEG | Adaptée aux cartes et vignettes | Présentation institut, formations ou galerie institutionnelle (selon le fichier) |  |
+| `img/Fin de chapitretwo years of intensive practical tr.jpg` | 1170 × 678 | JPEG | Adaptée aux cartes et vignettes | Présentation institut, formations ou galerie institutionnelle (selon le fichier) |  |
+| `img/Fin de chapitre🎓1تتم الصالحات. 💐After two years of intensive practical tr.jpg` | 1170 × 674 | JPEG | Adaptée aux cartes et vignettes | Présentation institut, formations ou galerie institutionnelle (selon le fichier) |  |
+| `img/Fin de chapitre🎓الح3 تتم الصالحات. 💐After two years of intensive practical tr.jpg` | 1170 × 678 | JPEG | Adaptée aux cartes et vignettes | Présentation institut, formations ou galerie institutionnelle (selon le fichier) |  |
+| `img/Fin de chapitre🎓الحمد لله الذي بنعمته تتم الصالحات. 💐After two years of intensive practical tr.jpg` | 1170 × 674 | JPEG | Adaptée aux cartes et vignettes | Présentation institut, formations ou galerie institutionnelle (selon le fichier) |  |
+| `img/Fin de chapitre🎓نعمAfter two years of intensive practical tr.jpg` | 1170 × 674 | JPEG | Adaptée aux cartes et vignettes | Présentation institut, formations ou galerie institutionnelle (selon le fichier) |  |
+| `img/IMG1.jpeg` | 800 × 600 | JPEG | Petite définition · usage secondaire | Présentation institut, formations ou galerie institutionnelle (selon le fichier) |  |
+| `img/Log.jpeg` | 2000 × 2000 | JPEG | Adaptée aux grands visuels | Présentation institut, formations ou galerie institutionnelle (selon le fichier) |  |
+| `img/cooking-presentation.jpeg` | 5160 × 3440 | JPEG | Adaptée aux grands visuels | Présentation institut, formations ou galerie institutionnelle (selon le fichier) |  |
+| `img/cuisine-training.jpeg` | 1672 × 941 | JPEG | Adaptée aux cartes et vignettes | Présentation institut, formations ou galerie institutionnelle (selon le fichier) |  |
+| `img/destinations/ait-ben-haddou.webp` | 1056 × 1400 | WEBP | Adaptée aux cartes et vignettes | À examiner |  |
+| `img/destinations/amridil.webp` | 1800 × 1201 | WEBP | Adaptée aux grands visuels | À examiner |  |
+| `img/destinations/atlas.webp` | 512 × 288 | WEBP | Petite définition · usage secondaire | À examiner |  |
+| `img/destinations/cinema.webp` | 1200 × 800 | WEBP | Adaptée aux cartes et vignettes | À examiner |  |
+| `img/destinations/fint.webp` | 512 × 384 | WEBP | Petite définition · usage secondaire | À examiner |  |
+| `img/destinations/skoura.webp` | 1290 × 860 | WEBP | Adaptée aux cartes et vignettes | À examiner |  |
+| `img/destinations/taourirt.webp` | 1800 × 1200 | WEBP | Adaptée aux grands visuels | À examiner |  |
+| `img/future-message.jpeg` | 800 × 614 | JPEG | Petite définition · usage secondaire | Présentation institut, formations ou galerie institutionnelle (selon le fichier) |  |
+| `img/identity-heritage.jpeg` | 2048 × 1365 | JPEG | Adaptée aux grands visuels | Présentation institut, formations ou galerie institutionnelle (selon le fichier) |  |
+| `img/images.jpeg` | 200 × 200 | JPEG | Petite définition · usage secondaire | Présentation institut, formations ou galerie institutionnelle (selon le fichier) |  |
+| `img/log instgrm.jpeg` | 2400 × 1262 | JPEG | Adaptée aux grands visuels | Présentation institut, formations ou galerie institutionnelle (selon le fichier) |  |
+| `img/logo-banner.jpeg` | 1635 × 860 | JPEG | Adaptée aux cartes et vignettes | Présentation institut, formations ou galerie institutionnelle (selon le fichier) |  |
+| `img/moroccan-kitchen.jpeg` | 1024 × 768 | JPEG | Adaptée aux cartes et vignettes | Présentation institut, formations ou galerie institutionnelle (selon le fichier) |  |
+| `img/practical-learning.jpeg` | 1600 × 1067 | JPEG | Adaptée aux grands visuels | Présentation institut, formations ou galerie institutionnelle (selon le fichier) |  |
+| `img/restaurant-dining.jpeg` | 1200 × 900 | JPEG | Adaptée aux cartes et vignettes | Présentation institut, formations ou galerie institutionnelle (selon le fichier) |  |
+| `img/restaurant-service.jpeg` | 600 × 660 | JPEG | Petite définition · usage secondaire | Présentation institut, formations ou galerie institutionnelle (selon le fichier) |  |
+| `قصبة تاوريرت/10.jpeg` | 1200 × 800 | JPEG | Adaptée aux cartes et vignettes | Fiche Kasbah Taourirt |  |
+| `قصبة تاوريرت/11.jpeg` | 1920 × 1080 | JPEG | Adaptée aux grands visuels | Fiche Kasbah Taourirt |  |
+| `قصبة تاوريرت/12.jpeg` | 2560 × 1707 | JPEG | Adaptée aux grands visuels | Fiche Kasbah Taourirt |  |
+| `قصبة تاوريرت/4.jpeg` | 800 × 600 | JPEG | Petite définition · usage secondaire | Fiche Kasbah Taourirt |  |
+| `قصبة تاوريرت/5.jpeg` | 1024 × 683 | JPEG | Adaptée aux cartes et vignettes | Fiche Kasbah Taourirt |  |
+| `قصبة تاوريرت/6.jpeg` | 1280 × 853 | JPEG | Adaptée aux cartes et vignettes | Fiche Kasbah Taourirt |  |
+| `قصبة تاوريرت/9.jpeg` | 1920 × 1080 | JPEG | Adaptée aux grands visuels | Fiche Kasbah Taourirt | قصبة تاوريرت/11.jpeg |
+| `قصبة تاوريرت/img1.jpeg` | 4272 × 2848 | JPEG | Adaptée aux grands visuels | Fiche Kasbah Taourirt |  |
+| `قصبة تاوريرت/قصبة تاوريرت1-1.jpeg` | 980 × 735 | JPEG | Adaptée aux cartes et vignettes | Fiche Kasbah Taourirt |  |
+| `قصبة تاوريرت/قصبة تاوريرت1-2.jpeg` | 800 × 530 | JPEG | Petite définition · usage secondaire | Fiche Kasbah Taourirt |  |
+| `قصبة تاوريرت/قصبة تاوريرت1-4.jpeg` | 1290 × 860 | JPEG | Adaptée aux cartes et vignettes | Fiche Kasbah Taourirt |  |
+| `قصبة تاوريرت/قصبة تاوريرت1.jpeg` | 800 × 530 | JPEG | Petite définition · usage secondaire | Fiche Kasbah Taourirt | قصبة تاوريرت/قصبة تاوريرت1-2.jpeg |
+| `قصبة تاوريرت/قصبة تاوريرت2.jpeg` | 4272 × 2848 | JPEG | Adaptée aux grands visuels | Fiche Kasbah Taourirt | قصبة تاوريرت/img1.jpeg |
+| `قصبة تاوريرت/قصبة تاوريرت3.jpeg` | 2000 × 1335 | JPEG | Adaptée aux grands visuels | Fiche Kasbah Taourirt |  |
+| `متحف السينما/متحف السينما1.jpeg` | 1200 × 800 | JPEG | Adaptée aux cartes et vignettes | Fiche Musée du Cinéma |  |
+| `متحف السينما/متحف السينما10.jpeg` | 1200 × 800 | JPEG | Adaptée aux cartes et vignettes | Fiche Musée du Cinéma |  |
+| `متحف السينما/متحف السينما11.jpeg` | 1200 × 1602 | JPEG | Adaptée aux grands visuels | Fiche Musée du Cinéma |  |
+| `متحف السينما/متحف السينما12.jpeg` | 2048 × 1365 | JPEG | Adaptée aux grands visuels | Fiche Musée du Cinéma |  |
+| `متحف السينما/متحف السينما2.jpeg` | 1292 × 860 | JPEG | Adaptée aux cartes et vignettes | Fiche Musée du Cinéma |  |
+| `متحف السينما/متحف السينما3.jpeg` | 1200 × 900 | JPEG | Adaptée aux cartes et vignettes | Fiche Musée du Cinéma |  |
+| `متحف السينما/متحف السينما4.jpeg` | 1200 × 801 | JPEG | Adaptée aux cartes et vignettes | Fiche Musée du Cinéma |  |
+| `متحف السينما/متحف السينما5.jpeg` | 1200 × 1200 | JPEG | Adaptée aux cartes et vignettes | Fiche Musée du Cinéma |  |
+| `متحف السينما/متحف السينما6.jpeg` | 1920 × 1080 | JPEG | Adaptée aux grands visuels | Fiche Musée du Cinéma |  |
+| `متحف السينما/متحف السينما7.jpeg` | 1300 × 865 | JPEG | Adaptée aux cartes et vignettes | Fiche Musée du Cinéma |  |
+| `متحف السينما/متحف السينما9.jpeg` | 500 × 333 | JPEG | Petite définition · usage secondaire | Fiche Musée du Cinéma |  |
+| `استوديوهات أطلس/12.jpeg` | 800 × 534 | JPEG | Petite définition · usage secondaire | Fiche Atlas Studios |  |
+| `استوديوهات أطلس/12استوديوهات أطلس.jpeg` | 2500 × 1875 | JPEG | Adaptée aux grands visuels | Fiche Atlas Studios |  |
+| `استوديوهات أطلس/13.jpeg` | 2000 × 1333 | JPEG | Adaptée aux grands visuels | Fiche Atlas Studios |  |
+| `استوديوهات أطلس/14.jpeg` | 2000 × 1333 | JPEG | Adaptée aux grands visuels | Fiche Atlas Studios |  |
+| `استوديوهات أطلس/15.jpeg` | 1000 × 750 | JPEG | Adaptée aux cartes et vignettes | Fiche Atlas Studios |  |
+| `استوديوهات أطلس/16.jpeg` | 1024 × 768 | JPEG | Adaptée aux cartes et vignettes | Fiche Atlas Studios |  |
+| `استوديوهات أطلس/6.jpeg` | 640 × 480 | JPEG | Petite définition · usage secondaire | Fiche Atlas Studios |  |
+| `استوديوهات أطلس/استوديوهات أطلس10.jpeg` | 2048 × 1536 | JPEG | Adaptée aux grands visuels | Fiche Atlas Studios |  |
+| `استوديوهات أطلس/استوديوهات أطلس11.jpeg` | 1732 × 1154 | JPEG | Adaptée aux grands visuels | Fiche Atlas Studios |  |
+| `استوديوهات أطلس/استوديوهات أطلس2.webp` | 512 × 288 | WEBP | Petite définition · usage secondaire | Fiche Atlas Studios |  |
+| `استوديوهات أطلس/استوديوهات أطلس3.jpeg` | 1080 × 1080 | JPEG | Adaptée aux cartes et vignettes | Fiche Atlas Studios |  |
+| `استوديوهات أطلس/استوديوهات أطلس4.jpeg` | 3840 × 2159 | JPEG | Adaptée aux grands visuels | Fiche Atlas Studios |  |
+| `استوديوهات أطلس/استوديوهات أطلس5.jpeg` | 800 × 526 | JPEG | Petite définition · usage secondaire | Fiche Atlas Studios |  |
+| `استوديوهات أطلس/استوديوهات أطلس7.jpeg` | 640 × 480 | JPEG | Petite définition · usage secondaire | Fiche Atlas Studios |  |
+| `استوديوهات أطلس/استوديوهات أطلس8.jpeg` | 2048 × 1536 | JPEG | Adaptée aux grands visuels | Fiche Atlas Studios |  |
+| `استوديوهات أطلس/استوديوهات أطلس9.jpeg` | 2000 × 1333 | JPEG | Adaptée aux grands visuels | Fiche Atlas Studios |  |
+| `واحة فينت/10.jpeg` | 1290 × 860 | JPEG | Adaptée aux cartes et vignettes | Fiche Oasis de Fint |  |
+| `واحة فينت/11.jpeg` | 800 × 600 | JPEG | Petite définition · usage secondaire | Fiche Oasis de Fint |  |
+| `واحة فينت/12.jpeg` | 1290 × 860 | JPEG | Adaptée aux cartes et vignettes | Fiche Oasis de Fint |  |
+| `واحة فينت/13.jpeg` | 1024 × 1024 | JPEG | Adaptée aux cartes et vignettes | Fiche Oasis de Fint |  |
+| `واحة فينت/14.jpeg` | 1585 × 792 | JPEG | Adaptée aux cartes et vignettes | Fiche Oasis de Fint |  |
+| `واحة فينت/15.jpeg` | 1147 × 860 | JPEG | Adaptée aux cartes et vignettes | Fiche Oasis de Fint |  |
+| `واحة فينت/16.jpeg` | 1290 × 860 | JPEG | Adaptée aux cartes et vignettes | Fiche Oasis de Fint |  |
+| `واحة فينت/17.jpeg` | 1147 × 860 | JPEG | Adaptée aux cartes et vignettes | Fiche Oasis de Fint |  |
+| `واحة فينت/19.jpeg` | 1200 × 1200 | JPEG | Adaptée aux cartes et vignettes | Fiche Oasis de Fint |  |
+| `واحة فينت/واحة فينت1.jpeg` | 749 × 500 | JPEG | Petite définition · usage secondaire | Fiche Oasis de Fint |  |
+| `واحة فينت/واحة فينت2.jpeg` | 1145 × 860 | JPEG | Adaptée aux cartes et vignettes | Fiche Oasis de Fint |  |
+| `واحة فينت/واحة فينت3.jpeg` | 780 × 521 | JPEG | Petite définition · usage secondaire | Fiche Oasis de Fint |  |
+| `واحة فينت/واحة فينت4.jpeg` | 1980 × 1200 | JPEG | Adaptée aux grands visuels | Fiche Oasis de Fint |  |
+| `واحة فينت/واحة فينت5.jpeg` | 2121 × 1414 | JPEG | Adaptée aux grands visuels | Fiche Oasis de Fint |  |
+| `واحة فينت/واحة فينت6.webp` | 512 × 384 | WEBP | Petite définition · usage secondaire | Fiche Oasis de Fint |  |
+| `واحة فينت/واحة فينت7.jpeg` | 880 × 587 | JPEG | Petite définition · usage secondaire | Fiche Oasis de Fint |  |
+| `واحة فينت/واحة فينت8.jpeg` | 2000 × 1500 | JPEG | Adaptée aux grands visuels | Fiche Oasis de Fint |  |
+| `واحة فينت/واحة فينت9.jpeg` | 1290 × 860 | JPEG | Adaptée aux cartes et vignettes | Fiche Oasis de Fint | واحة فينت/10.jpeg |
+| `قصبة أمريديل – سكورة/قصبة أمريديل – سكورة1-1.jpeg` | 2486 × 1553 | JPEG | Adaptée aux grands visuels | Fiches Skoura / Kasbah Amridil |  |
+| `قصبة أمريديل – سكورة/قصبة أمريديل – سكورة1.jpeg` | 2120 × 1414 | JPEG | Adaptée aux grands visuels | Fiches Skoura / Kasbah Amridil |  |
+| `قصبة أمريديل – سكورة/قصبة أمريديل – سكورة10.jpeg` | 2048 × 1367 | JPEG | Adaptée aux grands visuels | Fiches Skoura / Kasbah Amridil |  |
+| `قصبة أمريديل – سكورة/قصبة أمريديل – سكورة11.jpeg` | 2000 × 1500 | JPEG | Adaptée aux grands visuels | Fiches Skoura / Kasbah Amridil |  |
+| `قصبة أمريديل – سكورة/قصبة أمريديل – سكورة12.jpeg` | 600 × 398 | JPEG | Petite définition · usage secondaire | Fiches Skoura / Kasbah Amridil |  |
+| `قصبة أمريديل – سكورة/قصبة أمريديل – سكورة13.jpeg` | 1024 × 683 | JPEG | Adaptée aux cartes et vignettes | Fiches Skoura / Kasbah Amridil |  |
+| `قصبة أمريديل – سكورة/قصبة أمريديل – سكورة14.jpeg` | 2048 × 1366 | JPEG | Adaptée aux grands visuels | Fiches Skoura / Kasbah Amridil |  |
+| `قصبة أمريديل – سكورة/قصبة أمريديل – سكورة15.jpeg` | 600 × 450 | JPEG | Petite définition · usage secondaire | Fiches Skoura / Kasbah Amridil |  |
+| `قصبة أمريديل – سكورة/قصبة أمريديل – سكورة16.jpeg` | 1295 × 860 | JPEG | Adaptée aux cartes et vignettes | Fiches Skoura / Kasbah Amridil |  |
+| `قصبة أمريديل – سكورة/قصبة أمريديل – سكورة17.jpeg` | 468 × 480 | JPEG | Petite définition · usage secondaire | Fiches Skoura / Kasbah Amridil |  |
+| `قصبة أمريديل – سكورة/قصبة أمريديل – سكورة18.jpeg` | 1000 × 750 | JPEG | Adaptée aux cartes et vignettes | Fiches Skoura / Kasbah Amridil |  |
+| `قصبة أمريديل – سكورة/قصبة أمريديل – سكورة2.jpeg` | 1290 × 860 | JPEG | Adaptée aux cartes et vignettes | Fiches Skoura / Kasbah Amridil |  |
+| `قصبة أمريديل – سكورة/قصبة أمريديل – سكورة3.jpeg` | 2048 × 1365 | JPEG | Adaptée aux grands visuels | Fiches Skoura / Kasbah Amridil |  |
+| `قصبة أمريديل – سكورة/قصبة أمريديل – سكورة4.jpeg` | 2048 × 1362 | JPEG | Adaptée aux grands visuels | Fiches Skoura / Kasbah Amridil |  |
+| `قصبة أمريديل – سكورة/قصبة أمريديل – سكورة5.jpeg` | 1315 × 860 | JPEG | Adaptée aux cartes et vignettes | Fiches Skoura / Kasbah Amridil |  |
+| `قصبة أمريديل – سكورة/قصبة أمريديل – سكورة6.jpeg` | 2048 × 1365 | JPEG | Adaptée aux grands visuels | Fiches Skoura / Kasbah Amridil |  |
+| `قصبة أمريديل – سكورة/قصبة أمريديل – سكورة7.jpeg` | 2048 × 1365 | JPEG | Adaptée aux grands visuels | Fiches Skoura / Kasbah Amridil |  |
+| `قصبة أمريديل – سكورة/قصبة أمريديل – سكورة8.jpeg` | 1365 × 2048 | JPEG | Adaptée aux grands visuels | Fiches Skoura / Kasbah Amridil |  |
+| `قصبة أمريديل – سكورة/قصبة أمريديل – سكورة9.jpeg` | 2048 × 1365 | JPEG | Adaptée aux grands visuels | Fiches Skoura / Kasbah Amridil |  |
+| `آيت بن حدو/Ait Ben Haddou 🇲🇦_Um ksar (aldeia fortificada) tradicional feito de terra e palha_ localizado na antiga rota das caravanas entre o deserto do Saara e (.jpg` | 1440 × 1920 | JPEG | Adaptée aux grands visuels | Fiche Ksar Aït-Ben-Haddou |  |
+| `آيت بن حدو/Ait Ben Haddou 🇲🇦_Um ksar (aldeia fortificada) tradicional feito de terra e palha_ localizado na antiga rota das caravanas entre o deserto do Saara e_1.jpg` | 1440 × 1920 | JPEG | Adaptée aux grands visuels | Fiche Ksar Aït-Ben-Haddou |  |
+| `آيت بن حدو/Ait Ben Haddou 🇲🇦_Um ksar (aldeia fortificada) tradicional feito de terra e palha_ localizado na antiga rota das caravanas entre o deserto do Saara e_2.jpg` | 1440 × 1920 | JPEG | Adaptée aux grands visuels | Fiche Ksar Aït-Ben-Haddou |  |
+| `آيت بن حدو/Ait Ben Haddou 🇲🇦_Um ksar (aldeia fortificada) tradicional feito de terra e palha_ localizado na antiga rota das caravanas entre o deserto do Saara e_3.jpg` | 1440 × 1920 | JPEG | Adaptée aux grands visuels | Fiche Ksar Aït-Ben-Haddou |  |
+| `آيت بن حدو/Ait Ben Haddou 🇲🇦_Um ksar (aldeia fortificada) tradicional feito de terra e palha_ localizado na antiga rota das caravanas entre o deserto do Saara e_4.jpg` | 1440 × 1920 | JPEG | Adaptée aux grands visuels | Fiche Ksar Aït-Ben-Haddou |  |
+| `آيت بن حدو/Ait Ben Haddou 🇲🇦_Um ksar (aldeia fortificada) tradicional feito de terra e palha_ localizado na antiga rota das caravanas entre o deserto do Saara e_5.jpg` | 1440 × 1920 | JPEG | Adaptée aux grands visuels | Fiche Ksar Aït-Ben-Haddou |  |
+| `آيت بن حدو/Ait Ben Haddou 🇲🇦_Um ksar (aldeia fortificada) tradicional feito de terra e palha_ localizado na antiga rota das caravanas entre o deserto do Saara e_6.jpg` | 1440 × 1920 | JPEG | Adaptée aux grands visuels | Fiche Ksar Aït-Ben-Haddou |  |
+| `آيت بن حدو/Ait Ben Haddou 🇲🇦_Um ksar (aldeia fortificada) tradicional feito de terra e palha_ localizado na antiga rota das caravanas entre o deserto do Saara e_7.jpg` | 1440 × 1920 | JPEG | Adaptée aux grands visuels | Fiche Ksar Aït-Ben-Haddou |  |
+| `آيت بن حدو/Ait Benhaddou feels like walking through history ♡_ This ancient ksar_ was a key stop on the trans-Saharan trade route_ and now is a UNESCO World Herit_1.jpg` | 1440 × 1800 | JPEG | Adaptée aux grands visuels | Fiche Ksar Aït-Ben-Haddou |  |
+| `آيت بن حدو/Ait Benhaddou feels like walking through history ♡_ This ancient ksar_ was a key stop on the trans-Saharan trade route_ and now is a UNESCO World Herita(.jpg` | 1440 × 1800 | JPEG | Adaptée aux grands visuels | Fiche Ksar Aït-Ben-Haddou |  |
+| `آيت بن حدو/Aït Benhaddou_ la kasbah la plus célèbre 🏜️__Un village fortifié en terre_ entre désert_ palmeraie et rivière. Un décor de cinéma_ classé au p(.jpg` | 1440 × 1909 | JPEG | Adaptée aux grands visuels | Fiche Ksar Aït-Ben-Haddou |  |
+| `آيت بن حدو/Morocco_s Hidden Gem 📍 Aït Benhaddou__Once a vital caravan stop and trading post on the route between the Sahara and Marrakech_ Aït Benhaddou is now _10.jpg` | 1440 × 1799 | JPEG | Adaptée aux grands visuels | Fiche Ksar Aït-Ben-Haddou |  |
+| `آيت بن حدو/Morocco_s Hidden Gem 📍 Aït Benhaddou__Once a vital caravan stop and trading post on the route between the Sahara and Marrakech_ Aït Benhaddou is now a (.jpg` | 1440 × 1800 | JPEG | Adaptée aux grands visuels | Fiche Ksar Aït-Ben-Haddou |  |
+| `آيت بن حدو/Morocco_s Hidden Gem 📍 Aït Benhaddou__Once a vital caravan stop and trading post on the route between the Sahara and Marrakech_ Aït Benhaddou is now a_1.jpg` | 1440 × 1799 | JPEG | Adaptée aux grands visuels | Fiche Ksar Aït-Ben-Haddou |  |
+| `آيت بن حدو/Morocco_s Hidden Gem 📍 Aït Benhaddou__Once a vital caravan stop and trading post on the route between the Sahara and Marrakech_ Aït Benhaddou is now a_2.jpg` | 1440 × 1799 | JPEG | Adaptée aux grands visuels | Fiche Ksar Aït-Ben-Haddou |  |
+| `آيت بن حدو/Morocco_s Hidden Gem 📍 Aït Benhaddou__Once a vital caravan stop and trading post on the route between the Sahara and Marrakech_ Aït Benhaddou is now a_3.jpg` | 1440 × 1800 | JPEG | Adaptée aux grands visuels | Fiche Ksar Aït-Ben-Haddou |  |
+| `آيت بن حدو/Morocco_s Hidden Gem 📍 Aït Benhaddou__Once a vital caravan stop and trading post on the route between the Sahara and Marrakech_ Aït Benhaddou is now a_4.jpg` | 1440 × 1799 | JPEG | Adaptée aux grands visuels | Fiche Ksar Aït-Ben-Haddou |  |
+| `آيت بن حدو/Morocco_s Hidden Gem 📍 Aït Benhaddou__Once a vital caravan stop and trading post on the route between the Sahara and Marrakech_ Aït Benhaddou is now a_5.jpg` | 1440 × 1800 | JPEG | Adaptée aux grands visuels | Fiche Ksar Aït-Ben-Haddou |  |
+| `آيت بن حدو/Morocco_s Hidden Gem 📍 Aït Benhaddou__Once a vital caravan stop and trading post on the route between the Sahara and Marrakech_ Aït Benhaddou is now a_6.jpg` | 1440 × 1799 | JPEG | Adaptée aux grands visuels | Fiche Ksar Aït-Ben-Haddou |  |
+| `آيت بن حدو/Morocco_s Hidden Gem 📍 Aït Benhaddou__Once a vital caravan stop and trading post on the route between the Sahara and Marrakech_ Aït Benhaddou is now a_7.jpg` | 1440 × 1800 | JPEG | Adaptée aux grands visuels | Fiche Ksar Aït-Ben-Haddou |  |
+| `آيت بن حدو/Morocco_s Hidden Gem 📍 Aït Benhaddou__Once a vital caravan stop and trading post on the route between the Sahara and Marrakech_ Aït Benhaddou is now a_8.jpg` | 1440 × 1799 | JPEG | Adaptée aux grands visuels | Fiche Ksar Aït-Ben-Haddou |  |
+| `آيت بن حدو/Morocco_s Hidden Gem 📍 Aït Benhaddou__Once a vital caravan stop and trading post on the route between the Sahara and Marrakech_ Aït Benhaddou is now a_9.jpg` | 1440 × 1799 | JPEG | Adaptée aux grands visuels | Fiche Ksar Aït-Ben-Haddou |  |
+| `آيت بن حدو/Some of my favourite photos from Ait Ben Haddou 🤎__Just one day in this ancient town_ and it already felt like a place I_ll carry with me for a long tim_1.jpg` | 1440 × 1920 | JPEG | Adaptée aux grands visuels | Fiche Ksar Aït-Ben-Haddou |  |
+| `آيت بن حدو/Some of my favourite photos from Ait Ben Haddou 🤎__Just one day in this ancient town_ and it already felt like a place I_ll carry with me for a long time(.jpg` | 1440 × 1910 | JPEG | Adaptée aux grands visuels | Fiche Ksar Aït-Ben-Haddou |  |
+| `آيت بن حدو/Terrasse marocaine avec vue sur le canyon.png` | 941 × 1671 | PNG | Adaptée aux cartes et vignettes | Fiche Ksar Aït-Ben-Haddou |  |
+| `آيت بن حدو/This is Qasbat Aït ben haddou_Ourzazat_Morocco 🧡🔥_._._._._.__._._._Kasbah of Ait Ben Haddou هو قصر (قرية محصّنة) يعود تاريخ_1.jpg` | 1440 × 1920 | JPEG | Adaptée aux grands visuels | Fiche Ksar Aït-Ben-Haddou |  |
+| `آيت بن حدو/This is Qasbat Aït ben haddou_Ourzazat_Morocco 🧡🔥_._._._._.__._._._Kasbah of Ait Ben Haddou هو قصر (قرية محصّنة) يعود تاريخ_2.jpg` | 1440 × 1920 | JPEG | Adaptée aux grands visuels | Fiche Ksar Aït-Ben-Haddou |  |
+| `آيت بن حدو/This is Qasbat Aït ben haddou_Ourzazat_Morocco 🧡🔥_._._._._.__._._._Kasbah of Ait Ben Haddou هو قصر (قرية محصّنة) يعود تاريخه(.jpg` | 1440 × 1920 | JPEG | Adaptée aux grands visuels | Fiche Ksar Aït-Ben-Haddou |  |
+| `آيت بن حدو/✨ A moment suspended in time_ somewhere in the heart of Morocco...__Overlooking the breathtaking landscapes of Aït Ben Haddou_ where ancient earthen kasb(.jpg` | 1401 × 1745 | JPEG | Adaptée aux grands visuels | Fiche Ksar Aït-Ben-Haddou |  |
+| `آيت بن حدو/モロッコ観光🇲🇦21_世界遺産 アイトベンハッドゥ✨_Morocco Tourism 🇲🇦 21_World Heritage Site_ Ait Benhaddou ✨__アイトベ_1.jpg` | 3074 × 4096 | JPEG | Adaptée aux grands visuels | Fiche Ksar Aït-Ben-Haddou |  |
+| `آيت بن حدو/モロッコ観光🇲🇦21_世界遺産 アイトベンハッドゥ✨_Morocco Tourism 🇲🇦 21_World Heritage Site_ Ait Benhaddou ✨__アイトベ_2.jpg` | 3074 × 4096 | JPEG | Adaptée aux grands visuels | Fiche Ksar Aït-Ben-Haddou |  |
+| `آيت بن حدو/モロッコ観光🇲🇦21_世界遺産 アイトベンハッドゥ✨_Morocco Tourism 🇲🇦 21_World Heritage Site_ Ait Benhaddou ✨__アイトベ_3.jpg` | 3074 × 4096 | JPEG | Adaptée aux grands visuels | Fiche Ksar Aït-Ben-Haddou |  |
+| `آيت بن حدو/モロッコ観光🇲🇦21_世界遺産 アイトベンハッドゥ✨_Morocco Tourism 🇲🇦 21_World Heritage Site_ Ait Benhaddou ✨__アイトベ_4.jpg` | 3074 × 4096 | JPEG | Adaptée aux grands visuels | Fiche Ksar Aït-Ben-Haddou |  |
+| `آيت بن حدو/モロッコ観光🇲🇦21_世界遺産 アイトベンハッドゥ✨_Morocco Tourism 🇲🇦 21_World Heritage Site_ Ait Benhaddou ✨__アイトベン(.jpg` | 3074 × 4096 | JPEG | Adaptée aux grands visuels | Fiche Ksar Aït-Ben-Haddou |  |
+
+## Vidéos
+
+| Fichier | Codec vidéo | Dimensions | Durée approx. (s) | Usage proposé |
+|---|---|---:|---:|---|
+| `Video/Conférence de presse - Lancement officiel de la 14ème édition du Festival National des Arts d’Ah (1).mp4` | h264 | 720 × 1280 | 53 | Galerie vidéo, après validation du contenu, des personnes filmées et des droits. |
+| `Video/Lart dAhwach au service du rayonnement touristique ! _Le Festival National des Arts dAhwach à.mp4` | h264 | 720 × 1280 | 63 | Galerie vidéo, après validation du contenu, des personnes filmées et des droits. |
+| `Video/Le guidage touristique n’est pas un travail pour moi, c’est un rêve d’enfance qui devient enfin .mp4` | h264 | 720 × 1280 | 80 | Galerie vidéo, après validation du contenu, des personnes filmées et des droits. |
+| `Video/Les guides des espaces naturels ,toujours a lavant garde du tourisme durable.Engagez vous dans .mp4` | h264 | 720 × 1280 | 71 | Galerie vidéo, après validation du contenu, des personnes filmées et des droits. |
+| `Video/Soyons toujours - A l’avant-garde du tourisme durable.#visitmorocco🇲🇦 #yallahmorocco #tourisme.mp4` | h264 | 720 × 1280 | 80 | Galerie vidéo, après validation du contenu, des personnes filmées et des droits. |
+| `Video/في إطار انفتاح المعهد المتخصص للتكنولوجيا التطبيقية الفندقية والسياحية بورزازات على محيطه الاجتم.mp4` | h264 | 1040 × 480 | 139 | Galerie vidéo, après validation du contenu, des personnes filmées et des droits. |
+| `Video/كنز مغربي يجب إستثماره و المحافظة عليه .Une richesses 100% marocaine....By - @morocco_plants ....mp4` | h264 | 720 × 1280 | 63 | Galerie vidéo, après validation du contenu, des personnes filmées et des droits. |
+| `Video/🌟 Abla OUMIDOUCH ; Trainee Female Tour Guide! Let’s Discover in my video how women are shaping .mp4` | h264 | 720 × 1280 | 54 | Galerie vidéo, après validation du contenu, des personnes filmées et des droits. |
+| `آيت بن حدو/VID_20261208_060534_822_bsl.mp4` | hevc | 720 × 1280 | 7 | Galerie vidéo, après validation du contenu, des personnes filmées et des droits. |
+| `آيت بن حدو/VID_20261208_060604_943_bsl.mp4` | hevc | 720 × 1280 | 25 | Galerie vidéo, après validation du contenu, des personnes filmées et des droits. |
+| `آيت بن حدو/VID_20261208_060632_734_bsl.mp4` | hevc | 720 × 1280 | 15 | Galerie vidéo, après validation du contenu, des personnes filmées et des droits. |
+| `آيت بن حدو/VID_20261208_060726_735_bsl.mp4` | hevc | 720 × 1280 | 9 | Galerie vidéo, après validation du contenu, des personnes filmées et des droits. |
+
+## Variantes WebP créées pour le circuit
+
+| Fichier du site | Dimensions | Source fournie | Usage |
+|---|---:|---|---|
+| `img/destinations/ait-ben-haddou.webp` | 1056 × 1400 | `Dossier آيت بن حدو · photographie locale sélectionnée` | Destination circuit · WebP qualité 84 |
+| `img/destinations/amridil.webp` | 1800 × 1201 | `قصبة أمريديل – سكورة/قصبة أمريديل – سكورة1.jpeg` | Destination circuit · WebP qualité 84 |
+| `img/destinations/atlas.webp` | 512 × 288 | `استوديوهات أطلس/استوديوهات أطلس2.webp` | Destination circuit · WebP qualité 84 |
+| `img/destinations/cinema.webp` | 1200 × 800 | `متحف السينما/متحف السينما1.jpeg` | Destination circuit · WebP qualité 84 |
+| `img/destinations/fint.webp` | 512 × 384 | `واحة فينت/واحة فينت6.webp` | Destination circuit · WebP qualité 84 |
+| `img/destinations/skoura.webp` | 1290 × 860 | `قصبة أمريديل – سكورة/قصبة أمريديل – سكورة2.jpeg` | Destination circuit · WebP qualité 84 |
+| `img/destinations/taourirt.webp` | 1800 × 1200 | `قصبة تاوريرت/img1.jpeg` | Destination circuit · WebP qualité 84 |
+
+## Points de validation
+
+- Les dossiers arabophones de destinations contiennent des images déposées par l’utilisateur; droits, auteur et source d’origine non fournis.
+- Trois destinations du circuit (Tifoultoute, Ounila, Telouet) n’ont pas de photo locale identifiée dans les dossiers disponibles; aucune image illustrative n’est présentée comme photographie du lieu.
+- Pour Atlas Studios et Fint, les photos retenues en WebP proviennent de fichiers 512 × 288 et 512 × 384; elles conviennent mieux à une carte qu’à un grand écran haute densité.
+- Les doublons exacts sont indiqués; les variantes ressemblantes mais réencodées peuvent subsister.
+- Revoir les noms de fichiers issus de publications sociales avant mise en ligne et enregistrer un crédit/licence confirmé dans le CMS ou cette fiche.
