@@ -2,7 +2,7 @@
 
 Source images remain unmodified in the six supplied folders; only selected, optimized WebP derivatives are referenced by the site. The source folders are not included in the Git commit. Every selected image is credited as supplied, with photographer and publication permission explicitly awaiting confirmation.
 
-**Inventory:** 112 image files inspected; 47 derivatives selected; 0 corrupt/unsupported images. Four exact duplicate pairs are listed in the tables. The 47 optimized WebP derivatives total 10.4 MB, down from 19.3 MB for the selected originals. Visual review used per-folder contact sheets.
+**Inventory:** 112 image files inspected across six destination folders; 71 distinct source photographs selected; 0 corrupt/unsupported images. Four exact duplicate pairs are listed in the tables. The 71 optimized photo WebP files total 18.5 MB, down from about 47.4 MB for their selected originals. Visual review used per-folder contact sheets. The Aït Ben Haddou page also uses four H.264 video derivatives and four WebP video posters; see `AIT-BEN-HADDOU-MEDIA-INVENTORY.md`.
 
 ### آيت بن حدو → `ait-ben-haddou` — 34 images (33 JPG, 1 PNG)
 
@@ -11,73 +11,71 @@ Source images remain unmodified in the six supplied folders; only selected, opti
 
 | 01 | `Ait Ben Haddou 🇲🇦_Um ksar (aldeia fortificada) tradicional feito de terra e palha_ localizado na antiga rota das caravanas entre o deserto do Saara e (.jpg` | JPEG | 1440 × 1920 | 1,070,606 B | banner | `img/destinations/contributed/ait-ben-haddou/site-banner.webp` |
 
-| 02 | `Ait Ben Haddou 🇲🇦_Um ksar (aldeia fortificada) tradicional feito de terra e palha_ localizado na antiga rota das caravanas entre o deserto do Saara e_1.jpg` | JPEG | 1440 × 1920 | 1,291,022 B | Not selected after visual review | — |
+| 02 | `Ait Ben Haddou 🇲🇦_Um ksar (aldeia fortificada) tradicional feito de terra e palha_ localizado na antiga rota das caravanas entre o deserto do Saara e_1.jpg` | JPEG | 1440 × 1920 | gallery | `img/destinations/contributed/ait-ben-haddou/gallery-02.webp` | — |
 
 | 03 | `Ait Ben Haddou 🇲🇦_Um ksar (aldeia fortificada) tradicional feito de terra e palha_ localizado na antiga rota das caravanas entre o deserto do Saara e_2.jpg` | JPEG | 1440 × 1920 | 1,190,486 B | hero | `img/destinations/contributed/ait-ben-haddou/detail-hero.webp` |
 
-| 04 | `Ait Ben Haddou 🇲🇦_Um ksar (aldeia fortificada) tradicional feito de terra e palha_ localizado na antiga rota das caravanas entre o deserto do Saara e_3.jpg` | JPEG | 1440 × 1920 | 1,607,568 B | Not selected after visual review | — |
+| 04 | `Ait Ben Haddou 🇲🇦_Um ksar (aldeia fortificada) tradicional feito de terra e palha_ localizado na antiga rota das caravanas entre o deserto do Saara e_3.jpg` | JPEG | 1440 × 1920 | story feature | `img/destinations/contributed/ait-ben-haddou/gallery-04.webp` | — |
 
-| 05 | `Ait Ben Haddou 🇲🇦_Um ksar (aldeia fortificada) tradicional feito de terra e palha_ localizado na antiga rota das caravanas entre o deserto do Saara e_4.jpg` | JPEG | 1440 × 1920 | 1,082,147 B | Not selected after visual review | — |
+| 05 | `Ait Ben Haddou 🇲🇦_Um ksar (aldeia fortificada) tradicional feito de terra e palha_ localizado na antiga rota das caravanas entre o deserto do Saara e_4.jpg` | JPEG | 1440 × 1920 | story feature | `img/destinations/contributed/ait-ben-haddou/gallery-05.webp` | — |
 
 | 06 | `Ait Ben Haddou 🇲🇦_Um ksar (aldeia fortificada) tradicional feito de terra e palha_ localizado na antiga rota das caravanas entre o deserto do Saara e_5.jpg` | JPEG | 1440 × 1920 | 1,218,111 B | gallery | `img/destinations/contributed/ait-ben-haddou/gallery-06.webp` |
 
-| 07 | `Ait Ben Haddou 🇲🇦_Um ksar (aldeia fortificada) tradicional feito de terra e palha_ localizado na antiga rota das caravanas entre o deserto do Saara e_6.jpg` | JPEG | 1440 × 1920 | 1,636,477 B | Not selected after visual review | — |
+| 07 | `Ait Ben Haddou 🇲🇦_Um ksar (aldeia fortificada) tradicional feito de terra e palha_ localizado na antiga rota das caravanas entre o deserto do Saara e_6.jpg` | JPEG | 1440 × 1920 | gallery | `img/destinations/contributed/ait-ben-haddou/gallery-07.webp` | — |
 
-| 08 | `Ait Ben Haddou 🇲🇦_Um ksar (aldeia fortificada) tradicional feito de terra e palha_ localizado na antiga rota das caravanas entre o deserto do Saara e_7.jpg` | JPEG | 1440 × 1920 | 653,014 B | Not selected after visual review | — |
+| 08 | `Ait Ben Haddou 🇲🇦_Um ksar (aldeia fortificada) tradicional feito de terra e palha_ localizado na antiga rota das caravanas entre o deserto do Saara e_7.jpg` | JPEG | 1440 × 1920 | gallery | `img/destinations/contributed/ait-ben-haddou/gallery-08.webp` | — |
 
-| 09 | `Ait Benhaddou feels like walking through history ♡_
-This ancient ksar_ was a key stop on the trans-Saharan trade route_ and now is a UNESCO World Herit_1.jpg` | JPEG | 1440 × 1800 | 998,099 B | gallery | `img/destinations/contributed/ait-ben-haddou/gallery-09.webp` |
+| 09 | `Ait Benhaddou feels like walking through history ♡_\u2028This ancient ksar_ was a key stop on the trans-Saharan trade route_ and now is a UNESCO World Herit_1.jpg` | JPEG | 1440 × 1800 | 998,099 B | gallery | `img/destinations/contributed/ait-ben-haddou/gallery-09.webp` |
 
-| 10 | `Ait Benhaddou feels like walking through history ♡_
-This ancient ksar_ was a key stop on the trans-Saharan trade route_ and now is a UNESCO World Herita(.jpg` | JPEG | 1440 × 1800 | 732,422 B | Not selected after visual review | — |
+| 10 | `Ait Benhaddou feels like walking through history ♡_\u2028This ancient ksar_ was a key stop on the trans-Saharan trade route_ and now is a UNESCO World Herita(.jpg` | JPEG | 1440 × 1800 | gallery | `img/destinations/contributed/ait-ben-haddou/gallery-10.webp` | — |
 
 | 11 | `Aït Benhaddou_ la kasbah la plus célèbre 🏜️__Un village fortifié en terre_ entre désert_ palmeraie et rivière. Un décor de cinéma_ classé au p(.jpg` | JPEG | 1440 × 1909 | 473,636 B | card | `img/destinations/contributed/ait-ben-haddou/homepage-card.webp` |
 
-| 12 | `Morocco_s Hidden Gem 📍 Aït Benhaddou__Once a vital caravan stop and trading post on the route between the Sahara and Marrakech_ Aït Benhaddou is now _10.jpg` | JPEG | 1440 × 1799 | 1,030,337 B | Not selected after visual review | — |
+| 12 | `Morocco_s Hidden Gem 📍 Aït Benhaddou__Once a vital caravan stop and trading post on the route between the Sahara and Marrakech_ Aït Benhaddou is now _10.jpg` | JPEG | 1440 × 1799 | gallery | `img/destinations/contributed/ait-ben-haddou/gallery-12.webp` | — |
 
-| 13 | `Morocco_s Hidden Gem 📍 Aït Benhaddou__Once a vital caravan stop and trading post on the route between the Sahara and Marrakech_ Aït Benhaddou is now a (.jpg` | JPEG | 1440 × 1800 | 859,121 B | gallery | `img/destinations/contributed/ait-ben-haddou/gallery-13.webp` |
+| 13 | `Morocco_s Hidden Gem 📍 Aït Benhaddou__Once a vital caravan stop and trading post on the route between the Sahara and Marrakech_ Aït Benhaddou is now a (.jpg` | JPEG | 1440 × 1800 | story feature | `img/destinations/contributed/ait-ben-haddou/gallery-13.webp` | `img/destinations/contributed/ait-ben-haddou/gallery-13.webp` |
 
-| 14 | `Morocco_s Hidden Gem 📍 Aït Benhaddou__Once a vital caravan stop and trading post on the route between the Sahara and Marrakech_ Aït Benhaddou is now a_1.jpg` | JPEG | 1440 × 1799 | 1,221,156 B | Not selected after visual review | — |
+| 14 | `Morocco_s Hidden Gem 📍 Aït Benhaddou__Once a vital caravan stop and trading post on the route between the Sahara and Marrakech_ Aït Benhaddou is now a_1.jpg` | JPEG | 1440 × 1799 | story feature | `img/destinations/contributed/ait-ben-haddou/gallery-14.webp` | — |
 
-| 15 | `Morocco_s Hidden Gem 📍 Aït Benhaddou__Once a vital caravan stop and trading post on the route between the Sahara and Marrakech_ Aït Benhaddou is now a_2.jpg` | JPEG | 1440 × 1799 | 1,089,338 B | Not selected after visual review | — |
+| 15 | `Morocco_s Hidden Gem 📍 Aït Benhaddou__Once a vital caravan stop and trading post on the route between the Sahara and Marrakech_ Aït Benhaddou is now a_2.jpg` | JPEG | 1440 × 1799 | gallery | `img/destinations/contributed/ait-ben-haddou/gallery-15.webp` | — |
 
-| 16 | `Morocco_s Hidden Gem 📍 Aït Benhaddou__Once a vital caravan stop and trading post on the route between the Sahara and Marrakech_ Aït Benhaddou is now a_3.jpg` | JPEG | 1440 × 1800 | 1,016,688 B | Not selected after visual review | — |
+| 16 | `Morocco_s Hidden Gem 📍 Aït Benhaddou__Once a vital caravan stop and trading post on the route between the Sahara and Marrakech_ Aït Benhaddou is now a_3.jpg` | JPEG | 1440 × 1800 | gallery | `img/destinations/contributed/ait-ben-haddou/gallery-16.webp` | — |
 
 | 17 | `Morocco_s Hidden Gem 📍 Aït Benhaddou__Once a vital caravan stop and trading post on the route between the Sahara and Marrakech_ Aït Benhaddou is now a_4.jpg` | JPEG | 1440 × 1799 | 1,080,195 B | route | `img/destinations/contributed/ait-ben-haddou/circuit-stop.webp` |
 
-| 18 | `Morocco_s Hidden Gem 📍 Aït Benhaddou__Once a vital caravan stop and trading post on the route between the Sahara and Marrakech_ Aït Benhaddou is now a_5.jpg` | JPEG | 1440 × 1800 | 946,463 B | Not selected after visual review | — |
+| 18 | `Morocco_s Hidden Gem 📍 Aït Benhaddou__Once a vital caravan stop and trading post on the route between the Sahara and Marrakech_ Aït Benhaddou is now a_5.jpg` | JPEG | 1440 × 1800 | gallery | `img/destinations/contributed/ait-ben-haddou/gallery-18.webp` | — |
 
-| 19 | `Morocco_s Hidden Gem 📍 Aït Benhaddou__Once a vital caravan stop and trading post on the route between the Sahara and Marrakech_ Aït Benhaddou is now a_6.jpg` | JPEG | 1440 × 1799 | 1,029,753 B | Not selected after visual review | — |
+| 19 | `Morocco_s Hidden Gem 📍 Aït Benhaddou__Once a vital caravan stop and trading post on the route between the Sahara and Marrakech_ Aït Benhaddou is now a_6.jpg` | JPEG | 1440 × 1799 | gallery | `img/destinations/contributed/ait-ben-haddou/gallery-19.webp` | — |
 
-| 20 | `Morocco_s Hidden Gem 📍 Aït Benhaddou__Once a vital caravan stop and trading post on the route between the Sahara and Marrakech_ Aït Benhaddou is now a_7.jpg` | JPEG | 1440 × 1800 | 932,388 B | Not selected after visual review | — |
+| 20 | `Morocco_s Hidden Gem 📍 Aït Benhaddou__Once a vital caravan stop and trading post on the route between the Sahara and Marrakech_ Aït Benhaddou is now a_7.jpg` | JPEG | 1440 × 1800 | gallery | `img/destinations/contributed/ait-ben-haddou/gallery-20.webp` | — |
 
-| 21 | `Morocco_s Hidden Gem 📍 Aït Benhaddou__Once a vital caravan stop and trading post on the route between the Sahara and Marrakech_ Aït Benhaddou is now a_8.jpg` | JPEG | 1440 × 1799 | 973,371 B | Not selected after visual review | — |
+| 21 | `Morocco_s Hidden Gem 📍 Aït Benhaddou__Once a vital caravan stop and trading post on the route between the Sahara and Marrakech_ Aït Benhaddou is now a_8.jpg` | JPEG | 1440 × 1799 | gallery | `img/destinations/contributed/ait-ben-haddou/gallery-21.webp` | — |
 
-| 22 | `Morocco_s Hidden Gem 📍 Aït Benhaddou__Once a vital caravan stop and trading post on the route between the Sahara and Marrakech_ Aït Benhaddou is now a_9.jpg` | JPEG | 1440 × 1799 | 1,049,384 B | Not selected after visual review | — |
+| 22 | `Morocco_s Hidden Gem 📍 Aït Benhaddou__Once a vital caravan stop and trading post on the route between the Sahara and Marrakech_ Aït Benhaddou is now a_9.jpg` | JPEG | 1440 × 1799 | story feature | `img/destinations/contributed/ait-ben-haddou/gallery-22.webp` | — |
 
 | 23 | `Some of my favourite photos from Ait Ben Haddou 🤎__Just one day in this ancient town_ and it already felt like a place I_ll carry with me for a long tim_1.jpg` | JPEG | 1440 × 1920 | 1,021,509 B | gallery | `img/destinations/contributed/ait-ben-haddou/gallery-23.webp` |
 
-| 24 | `Some of my favourite photos from Ait Ben Haddou 🤎__Just one day in this ancient town_ and it already felt like a place I_ll carry with me for a long time(.jpg` | JPEG | 1440 × 1910 | 875,713 B | Not selected after visual review | — |
+| 24 | `Some of my favourite photos from Ait Ben Haddou 🤎__Just one day in this ancient town_ and it already felt like a place I_ll carry with me for a long time(.jpg` | JPEG | 1440 × 1910 | gallery | `img/destinations/contributed/ait-ben-haddou/gallery-24.webp` | — |
 
-| 25 | `Terrasse marocaine avec vue sur le canyon.png` | PNG | 941 × 1671 | 2,907,569 B | Not selected after visual review | — |
+| 25 | `Terrasse marocaine avec vue sur le canyon.png` | PNG | 941 × 1671 | 2,907,569 B | Not used: café/terrace scene; visitor service not verified | — |
 
-| 26 | `This is Qasbat Aït ben haddou_Ourzazat_Morocco 🧡🔥_._._._._.__._._._Kasbah of Ait Ben Haddou هو قصر (قرية محصّنة) يعود تاريخ_1.jpg` | JPEG | 1440 × 1920 | 450,125 B | Not selected after visual review | — |
+| 26 | `This is Qasbat Aït ben haddou_Ourzazat_Morocco 🧡🔥_._._._._.__._._._Kasbah of Ait Ben Haddou هو قصر (قرية محصّنة) يعود تاريخ_1.jpg` | JPEG | 1440 × 1920 | gallery | `img/destinations/contributed/ait-ben-haddou/gallery-26.webp` | — |
 
-| 27 | `This is Qasbat Aït ben haddou_Ourzazat_Morocco 🧡🔥_._._._._.__._._._Kasbah of Ait Ben Haddou هو قصر (قرية محصّنة) يعود تاريخ_2.jpg` | JPEG | 1440 × 1920 | 323,021 B | Not selected after visual review | — |
+| 27 | `This is Qasbat Aït ben haddou_Ourzazat_Morocco 🧡🔥_._._._._.__._._._Kasbah of Ait Ben Haddou هو قصر (قرية محصّنة) يعود تاريخ_2.jpg` | JPEG | 1440 × 1920 | gallery | `img/destinations/contributed/ait-ben-haddou/gallery-27.webp` | — |
 
-| 28 | `This is Qasbat Aït ben haddou_Ourzazat_Morocco 🧡🔥_._._._._.__._._._Kasbah of Ait Ben Haddou هو قصر (قرية محصّنة) يعود تاريخه(.jpg` | JPEG | 1440 × 1920 | 341,513 B | Not selected after visual review | — |
+| 28 | `This is Qasbat Aït ben haddou_Ourzazat_Morocco 🧡🔥_._._._._.__._._._Kasbah of Ait Ben Haddou هو قصر (قرية محصّنة) يعود تاريخه(.jpg` | JPEG | 1440 × 1920 | gallery | `img/destinations/contributed/ait-ben-haddou/gallery-28.webp` | — |
 
 | 29 | `✨ A moment suspended in time_ somewhere in the heart of Morocco...__Overlooking the breathtaking landscapes of Aït Ben Haddou_ where ancient earthen kasb(.jpg` | JPEG | 1401 × 1745 | 565,498 B | gallery | `img/destinations/contributed/ait-ben-haddou/gallery-29.webp` |
 
-| 30 | `モロッコ観光🇲🇦21_世界遺産 アイトベンハッドゥ✨_Morocco Tourism 🇲🇦 21_World Heritage Site_ Ait Benhaddou ✨__アイトベ_1.jpg` | JPEG | 3074 × 4096 | 3,285,368 B | Not selected after visual review | — |
+| 30 | `モロッコ観光🇲🇦21_世界遺産 アイトベンハッドゥ✨_Morocco Tourism 🇲🇦 21_World Heritage Site_ Ait Benhaddou ✨__アイトベ_1.jpg` | JPEG | 3074 × 4096 | gallery | `img/destinations/contributed/ait-ben-haddou/gallery-30.webp` | — |
 
-| 31 | `モロッコ観光🇲🇦21_世界遺産 アイトベンハッドゥ✨_Morocco Tourism 🇲🇦 21_World Heritage Site_ Ait Benhaddou ✨__アイトベ_2.jpg` | JPEG | 3074 × 4096 | 1,087,329 B | Not selected after visual review | — |
+| 31 | `モロッコ観光🇲🇦21_世界遺産 アイトベンハッドゥ✨_Morocco Tourism 🇲🇦 21_World Heritage Site_ Ait Benhaddou ✨__アイトベ_2.jpg` | JPEG | 3074 × 4096 | gallery | `img/destinations/contributed/ait-ben-haddou/gallery-31.webp` | — |
 
-| 32 | `モロッコ観光🇲🇦21_世界遺産 アイトベンハッドゥ✨_Morocco Tourism 🇲🇦 21_World Heritage Site_ Ait Benhaddou ✨__アイトベ_3.jpg` | JPEG | 3074 × 4096 | 1,521,711 B | Not selected after visual review | — |
+| 32 | `モロッコ観光🇲🇦21_世界遺産 アイトベンハッドゥ✨_Morocco Tourism 🇲🇦 21_World Heritage Site_ Ait Benhaddou ✨__アイトベ_3.jpg` | JPEG | 3074 × 4096 | gallery | `img/destinations/contributed/ait-ben-haddou/gallery-32.webp` | — |
 
-| 33 | `モロッコ観光🇲🇦21_世界遺産 アイトベンハッドゥ✨_Morocco Tourism 🇲🇦 21_World Heritage Site_ Ait Benhaddou ✨__アイトベ_4.jpg` | JPEG | 3074 × 4096 | 1,591,238 B | Not selected after visual review | — |
+| 33 | `モロッコ観光🇲🇦21_世界遺産 アイトベンハッドゥ✨_Morocco Tourism 🇲🇦 21_World Heritage Site_ Ait Benhaddou ✨__アイトベ_4.jpg` | JPEG | 3074 × 4096 | gallery | `img/destinations/contributed/ait-ben-haddou/gallery-33.webp` | — |
 
-| 34 | `モロッコ観光🇲🇦21_世界遺産 アイトベンハッドゥ✨_Morocco Tourism 🇲🇦 21_World Heritage Site_ Ait Benhaddou ✨__アイトベン(.jpg` | JPEG | 3074 × 4096 | 3,654,595 B | Not selected after visual review | — |
+| 34 | `モロッコ観光🇲🇦21_世界遺産 アイトベンハッドゥ✨_Morocco Tourism 🇲🇦 21_World Heritage Site_ Ait Benhaddou ✨__アイトベン(.jpg` | JPEG | 3074 × 4096 | gallery | `img/destinations/contributed/ait-ben-haddou/gallery-34.webp` | — |
 
 ### استوديوهات أطلس → `atlas-studios` — 16 images (15 JPEG, 1 WEBP)
 

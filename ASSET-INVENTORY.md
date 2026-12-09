@@ -1,6 +1,6 @@
 # Inventaire des photographies et vidéos
 
-Inventaire local généré le 9 décembre 2026 · 145 fichiers image et 12 vidéos repérés dans les dossiers média du projet.
+Inventaire des médias sources fourni au projet · 145 photos originales et 12 clips vidéo source. Les dérivés WebP/H.264 sont décrits dans les inventaires de destinations.
 
 > Identification éditoriale provisoire : le sujet est déduit du nom et du dossier fournis. Cela ne confirme ni la date, ni l’auteur, ni la provenance, ni les droits de publication. Les fichiers originaux sont conservés. Avant diffusion publique, faire valider chaque image et chaque vidéo, y compris consentement des personnes reconnaissables.
 
@@ -127,8 +127,10 @@ Inventaire local généré le 9 décembre 2026 · 145 fichiers image et 12 vidé
 | `آيت بن حدو/Ait Ben Haddou 🇲🇦_Um ksar (aldeia fortificada) tradicional feito de terra e palha_ localizado na antiga rota das caravanas entre o deserto do Saara e_5.jpg` | 1440 × 1920 | JPEG | Adaptée aux grands visuels | Fiche Ksar Aït-Ben-Haddou |  |
 | `آيت بن حدو/Ait Ben Haddou 🇲🇦_Um ksar (aldeia fortificada) tradicional feito de terra e palha_ localizado na antiga rota das caravanas entre o deserto do Saara e_6.jpg` | 1440 × 1920 | JPEG | Adaptée aux grands visuels | Fiche Ksar Aït-Ben-Haddou |  |
 | `آيت بن حدو/Ait Ben Haddou 🇲🇦_Um ksar (aldeia fortificada) tradicional feito de terra e palha_ localizado na antiga rota das caravanas entre o deserto do Saara e_7.jpg` | 1440 × 1920 | JPEG | Adaptée aux grands visuels | Fiche Ksar Aït-Ben-Haddou |  |
-| `آيت بن حدو/Ait Benhaddou feels like walking through history ♡_ This ancient ksar_ was a key stop on the trans-Saharan trade route_ and now is a UNESCO World Herit_1.jpg` | 1440 × 1800 | JPEG | Adaptée aux grands visuels | Fiche Ksar Aït-Ben-Haddou |  |
-| `آيت بن حدو/Ait Benhaddou feels like walking through history ♡_ This ancient ksar_ was a key stop on the trans-Saharan trade route_ and now is a UNESCO World Herita(.jpg` | 1440 × 1800 | JPEG | Adaptée aux grands visuels | Fiche Ksar Aït-Ben-Haddou |  |
+| `آيت بن حدو/Ait Benhaddou feels like walking through history ♡_
+This ancient ksar_ was a key stop on the trans-Saharan trade route_ and now is a UNESCO World Herit_1.jpg` | 1440 × 1800 | JPEG | Adaptée aux grands visuels | Fiche Ksar Aït-Ben-Haddou |  |
+| `آيت بن حدو/Ait Benhaddou feels like walking through history ♡_
+This ancient ksar_ was a key stop on the trans-Saharan trade route_ and now is a UNESCO World Herita(.jpg` | 1440 × 1800 | JPEG | Adaptée aux grands visuels | Fiche Ksar Aït-Ben-Haddou |  |
 | `آيت بن حدو/Aït Benhaddou_ la kasbah la plus célèbre 🏜️__Un village fortifié en terre_ entre désert_ palmeraie et rivière. Un décor de cinéma_ classé au p(.jpg` | 1440 × 1909 | JPEG | Adaptée aux grands visuels | Fiche Ksar Aït-Ben-Haddou |  |
 | `آيت بن حدو/Morocco_s Hidden Gem 📍 Aït Benhaddou__Once a vital caravan stop and trading post on the route between the Sahara and Marrakech_ Aït Benhaddou is now _10.jpg` | 1440 × 1799 | JPEG | Adaptée aux grands visuels | Fiche Ksar Aït-Ben-Haddou |  |
 | `آيت بن حدو/Morocco_s Hidden Gem 📍 Aït Benhaddou__Once a vital caravan stop and trading post on the route between the Sahara and Marrakech_ Aït Benhaddou is now a (.jpg` | 1440 × 1800 | JPEG | Adaptée aux grands visuels | Fiche Ksar Aït-Ben-Haddou |  |
@@ -143,7 +145,7 @@ Inventaire local généré le 9 décembre 2026 · 145 fichiers image et 12 vidé
 | `آيت بن حدو/Morocco_s Hidden Gem 📍 Aït Benhaddou__Once a vital caravan stop and trading post on the route between the Sahara and Marrakech_ Aït Benhaddou is now a_9.jpg` | 1440 × 1799 | JPEG | Adaptée aux grands visuels | Fiche Ksar Aït-Ben-Haddou |  |
 | `آيت بن حدو/Some of my favourite photos from Ait Ben Haddou 🤎__Just one day in this ancient town_ and it already felt like a place I_ll carry with me for a long tim_1.jpg` | 1440 × 1920 | JPEG | Adaptée aux grands visuels | Fiche Ksar Aït-Ben-Haddou |  |
 | `آيت بن حدو/Some of my favourite photos from Ait Ben Haddou 🤎__Just one day in this ancient town_ and it already felt like a place I_ll carry with me for a long time(.jpg` | 1440 × 1910 | JPEG | Adaptée aux grands visuels | Fiche Ksar Aït-Ben-Haddou |  |
-| `آيت بن حدو/Terrasse marocaine avec vue sur le canyon.png` | 941 × 1671 | PNG | Adaptée aux cartes et vignettes | Fiche Ksar Aït-Ben-Haddou |  |
+| `آيت بن حدو/Terrasse marocaine avec vue sur le canyon.png` | 941 × 1671 | PNG | Adaptée aux cartes et vignettes | Non utilisée: scène de café/terrasse; service visiteur non vérifié |  |
 | `آيت بن حدو/This is Qasbat Aït ben haddou_Ourzazat_Morocco 🧡🔥_._._._._.__._._._Kasbah of Ait Ben Haddou هو قصر (قرية محصّنة) يعود تاريخ_1.jpg` | 1440 × 1920 | JPEG | Adaptée aux grands visuels | Fiche Ksar Aït-Ben-Haddou |  |
 | `آيت بن حدو/This is Qasbat Aït ben haddou_Ourzazat_Morocco 🧡🔥_._._._._.__._._._Kasbah of Ait Ben Haddou هو قصر (قرية محصّنة) يعود تاريخ_2.jpg` | 1440 × 1920 | JPEG | Adaptée aux grands visuels | Fiche Ksar Aït-Ben-Haddou |  |
 | `آيت بن حدو/This is Qasbat Aït ben haddou_Ourzazat_Morocco 🧡🔥_._._._._.__._._._Kasbah of Ait Ben Haddou هو قصر (قرية محصّنة) يعود تاريخه(.jpg` | 1440 × 1920 | JPEG | Adaptée aux grands visuels | Fiche Ksar Aït-Ben-Haddou |  |
@@ -158,18 +160,18 @@ Inventaire local généré le 9 décembre 2026 · 145 fichiers image et 12 vidé
 
 | Fichier | Codec vidéo | Dimensions | Durée approx. (s) | Usage proposé |
 |---|---|---:|---:|---|
-| `Video/Conférence de presse - Lancement officiel de la 14ème édition du Festival National des Arts d’Ah (1).mp4` | h264 | 720 × 1280 | 53 | Galerie vidéo, après validation du contenu, des personnes filmées et des droits. |
-| `Video/Lart dAhwach au service du rayonnement touristique ! _Le Festival National des Arts dAhwach à.mp4` | h264 | 720 × 1280 | 63 | Galerie vidéo, après validation du contenu, des personnes filmées et des droits. |
-| `Video/Le guidage touristique n’est pas un travail pour moi, c’est un rêve d’enfance qui devient enfin .mp4` | h264 | 720 × 1280 | 80 | Galerie vidéo, après validation du contenu, des personnes filmées et des droits. |
-| `Video/Les guides des espaces naturels ,toujours a lavant garde du tourisme durable.Engagez vous dans .mp4` | h264 | 720 × 1280 | 71 | Galerie vidéo, après validation du contenu, des personnes filmées et des droits. |
-| `Video/Soyons toujours - A l’avant-garde du tourisme durable.#visitmorocco🇲🇦 #yallahmorocco #tourisme.mp4` | h264 | 720 × 1280 | 80 | Galerie vidéo, après validation du contenu, des personnes filmées et des droits. |
-| `Video/في إطار انفتاح المعهد المتخصص للتكنولوجيا التطبيقية الفندقية والسياحية بورزازات على محيطه الاجتم.mp4` | h264 | 1040 × 480 | 139 | Galerie vidéo, après validation du contenu, des personnes filmées et des droits. |
-| `Video/كنز مغربي يجب إستثماره و المحافظة عليه .Une richesses 100% marocaine....By - @morocco_plants ....mp4` | h264 | 720 × 1280 | 63 | Galerie vidéo, après validation du contenu, des personnes filmées et des droits. |
-| `Video/🌟 Abla OUMIDOUCH ; Trainee Female Tour Guide! Let’s Discover in my video how women are shaping .mp4` | h264 | 720 × 1280 | 54 | Galerie vidéo, après validation du contenu, des personnes filmées et des droits. |
-| `آيت بن حدو/VID_20261208_060534_822_bsl.mp4` | hevc | 720 × 1280 | 7 | Galerie vidéo, après validation du contenu, des personnes filmées et des droits. |
-| `آيت بن حدو/VID_20261208_060604_943_bsl.mp4` | hevc | 720 × 1280 | 25 | Galerie vidéo, après validation du contenu, des personnes filmées et des droits. |
-| `آيت بن حدو/VID_20261208_060632_734_bsl.mp4` | hevc | 720 × 1280 | 15 | Galerie vidéo, après validation du contenu, des personnes filmées et des droits. |
-| `آيت بن حدو/VID_20261208_060726_735_bsl.mp4` | hevc | 720 × 1280 | 9 | Galerie vidéo, après validation du contenu, des personnes filmées et des droits. |
+| `Video/Conférence de presse - Lancement officiel de la 14ème édition du Festival National des Arts d’Ah (1).mp4` | h264 | 720 × 1280 | 53 | Non utilisée sur Aït Ben Haddou: examen visuel sans lien spécifique établi avec le ksar. |
+| `Video/Lart dAhwach au service du rayonnement touristique ! _Le Festival National des Arts dAhwach à.mp4` | h264 | 720 × 1280 | 63 | Non utilisée sur Aït Ben Haddou: examen visuel sans lien spécifique établi avec le ksar. |
+| `Video/Le guidage touristique n’est pas un travail pour moi, c’est un rêve d’enfance qui devient enfin .mp4` | h264 | 720 × 1280 | 80 | Non utilisée sur Aït Ben Haddou: examen visuel sans lien spécifique établi avec le ksar. |
+| `Video/Les guides des espaces naturels ,toujours a lavant garde du tourisme durable.Engagez vous dans .mp4` | h264 | 720 × 1280 | 71 | Non utilisée sur Aït Ben Haddou: examen visuel sans lien spécifique établi avec le ksar. |
+| `Video/Soyons toujours - A l’avant-garde du tourisme durable.#visitmorocco🇲🇦 #yallahmorocco #tourisme.mp4` | h264 | 720 × 1280 | 80 | Non utilisée sur Aït Ben Haddou: examen visuel sans lien spécifique établi avec le ksar. |
+| `Video/في إطار انفتاح المعهد المتخصص للتكنولوجيا التطبيقية الفندقية والسياحية بورزازات على محيطه الاجتم.mp4` | h264 | 1040 × 480 | 139 | Non utilisée sur Aït Ben Haddou: examen visuel sans lien spécifique établi avec le ksar. |
+| `Video/كنز مغربي يجب إستثماره و المحافظة عليه .Une richesses 100% marocaine....By - @morocco_plants ....mp4` | h264 | 720 × 1280 | 63 | Non utilisée sur Aït Ben Haddou: examen visuel sans lien spécifique établi avec le ksar. |
+| `Video/🌟 Abla OUMIDOUCH ; Trainee Female Tour Guide! Let’s Discover in my video how women are shaping .mp4` | h264 | 720 × 1280 | 54 | Non utilisée sur Aït Ben Haddou: examen visuel sans lien spécifique établi avec le ksar. |
+| `آيت بن حدو/VID_20261208_060534_822_bsl.mp4` | hevc | 720 × 1280 | 7 | Page Aït Ben Haddou: vidéo convertie en H.264; auteur, droit de publication et consentement à confirmer. |
+| `آيت بن حدو/VID_20261208_060604_943_bsl.mp4` | hevc | 720 × 1280 | 25 | Page Aït Ben Haddou: vidéo convertie en H.264; auteur, droit de publication et consentement à confirmer. |
+| `آيت بن حدو/VID_20261208_060632_734_bsl.mp4` | hevc | 720 × 1280 | 15 | Page Aït Ben Haddou: vidéo convertie en H.264; auteur, droit de publication et consentement à confirmer. |
+| `آيت بن حدو/VID_20261208_060726_735_bsl.mp4` | hevc | 720 × 1280 | 9 | Page Aït Ben Haddou: vidéo convertie en H.264; auteur, droit de publication et consentement à confirmer. |
 
 ## Images du circuit publiées et crédits
 
@@ -190,9 +192,9 @@ Les dix images ci-dessous proviennent de Wikimedia Commons. Les pages de fichier
 
 ## Points de validation
 
-- Les six dossiers de destination fournis par l’utilisateur restent intacts localement. Quarante-sept images choisies après inspection ont été exportées en WebP dans `img/destinations/contributed/`; seuls ces dérivés optimisés sont prévus pour Git, pas les dossiers sources.
+- Les six dossiers de destination fournis par l’utilisateur restent intacts localement. Soixante et onze photographies choisies après inspection ont été exportées en WebP; quatre vidéos de la fiche Aït Ben Haddou ont également été converties en H.264 dans `img/destinations/contributed/`; seuls ces dérivés optimisés sont prévus pour Git, pas les dossiers sources.
 - Les cartes d’accueil, les arrêts illustrés du circuit, les bannières et les galeries des six destinations utilisent exclusivement des images issues de leur dossier correspondant. Les photos licenciées répertoriées ci-dessus restent disponibles pour les quatre destinations sans dossier dédié et pour les usages non remplacés.
-- Les crédits et licences des photos fournies ne figuraient pas dans les dossiers. Le site les marque explicitement « photo fournie · auteur et autorisation de publication à confirmer »; aucun auteur ou droit n’a été inventé. Leur publication durable nécessite cette confirmation.
+- Les crédits, licences et autorisations des photos et vidéos fournies ne figuraient pas dans les dossiers. Le site les marque explicitement « photo/vidéo fournie · auteur et autorisation de publication à confirmer »; aucun auteur ou droit n’a été inventé. Leur publication durable nécessite cette confirmation.
 - Quatre doublons exacts ont été détectés dans les dossiers source; ils ne sont pas répétés dans les galeries. Les images originales restent inchangées.
 - Les droits, sources et éventuels consentements des personnes visibles dans les autres photos et vidéos restent à confirmer séparément. La présence dans l’inventaire ne vaut pas autorisation de publication.
-- Voir [`DESTINATION-PHOTOS-INVENTORY.md`](DESTINATION-PHOTOS-INVENTORY.md) pour les 112 images source (nom, format, dimensions, taille), les sélections par destination et les fichiers WebP dérivés.
+- Voir [`DESTINATION-PHOTOS-INVENTORY.md`](DESTINATION-PHOTOS-INVENTORY.md) pour les 112 images source (nom, format, dimensions, taille), les sélections par destination et les fichiers WebP dérivés. Voir [`AIT-BEN-HADDOU-MEDIA-INVENTORY.md`](AIT-BEN-HADDOU-MEDIA-INVENTORY.md) pour l’analyse des douze vidéos et les quatre clips du ksar.
