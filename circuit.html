@@ -5,24 +5,62 @@
   <meta name="theme-color" content="#283c34"><meta name="description" content="Circuit de trois jours dans la province de Ouarzazate : patrimoine, cinéma, vallée de l’Ounila et oasis.">
   <meta property="og:title" content="Circuit touristique — ISTAHT Ouarzazate"><meta property="og:description" content="Explorez dix repères patrimoniaux et naturels et préparez un itinéraire de trois jours."><meta property="og:image" content="https://sthrr-ouarzazate.vercel.app/img/destinations/contributed/ait-ben-haddou/site-banner.webp"><link rel="canonical" href="https://sthrr-ouarzazate.vercel.app/circuit">
   <title>Circuit touristique — ISTAHT Ouarzazate</title>
-  <link rel="icon" href="/img/Log.jpeg" type="image/jpeg"><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/design.css"><link rel="stylesheet" href="/circuit.css">
+  <link rel="icon" href="/img/opt/logo-128.webp" type="image/webp"><link rel="alternate icon" href="/img/Log.jpeg" type="image/jpeg">
+  <link rel="preload" as="image" type="image/webp" imagesrcset="/img/opt/ait-banner-640.webp 640w, /img/opt/ait-banner-1200.webp 1200w" imagesizes="100vw">
+  <link rel="stylesheet" href="/design.css"><link rel="stylesheet" href="/circuit.css">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body class="circuit-page">
 <a class="skip-link" href="#main-content" data-i18n="skip">Aller au contenu</a>
-<header class="site-header scrolled"><div class="header-inner"><a class="brand" href="/"><img src="/img/Log.jpeg" alt="Logo ISTAHT"><span><strong>ISTAHT</strong><small>Ouarzazate · Hôtellerie & Tourisme</small></span></a><nav class="circuit-nav" aria-label="Navigation principale"><a href="/">ISTAHT</a><a href="#itinerary" data-i18n="navItinerary">Itinéraire</a><a href="#destinations" data-i18n="navPlaces">Destinations</a></nav><div class="language-switcher" aria-label="Choisir la langue"><button data-lang="ar" type="button">AR</button><button data-lang="en" type="button">EN</button><button class="active" data-lang="fr" type="button">FR</button><button data-lang="de" type="button">DE</button></div></div></header>
+<header class="site-header scrolled">
+  <div class="header-inner">
+    <a class="brand" href="/"><img src="/img/opt/logo-128.webp" alt="Logo ISTAHT" width="46" height="46"><span><strong>ISTAHT</strong><small>Ouarzazate · Hôtellerie & Tourisme</small></span></a>
+    <nav class="circuit-nav" id="circuitNav" aria-label="Navigation principale">
+      <a href="/">ISTAHT</a>
+      <a href="#itinerary" data-i18n="navItinerary">Itinéraire</a>
+      <a href="#destinations" data-i18n="navPlaces">Destinations</a>
+      <a href="/guides">Guides</a>
+    </nav>
+    <button class="lang-toggle" type="button" aria-expanded="false" aria-controls="langSwitcher" aria-label="Choisir la langue">FR ▾</button>
+    <div class="language-switcher" id="langSwitcher" aria-label="Choisir la langue">
+      <button data-lang="ar" type="button">AR</button>
+      <button data-lang="en" type="button">EN</button>
+      <button class="active" data-lang="fr" type="button">FR</button>
+      <button data-lang="de" type="button">DE</button>
+    </div>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="circuitNav" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
 <main id="main-content">
-  <section class="circuit-hero"><img src="/img/destinations/contributed/ait-ben-haddou/site-banner.webp" alt="Vue des toits en terre et des reliefs autour du ksar d’Aït-Ben-Haddou" data-i18n-alt="circuitHeroAlt" fetchpriority="high"><div class="circuit-hero-shade"></div><div class="circuit-hero-copy"><p class="eyebrow light" data-i18n="eyebrow">Province de Ouarzazate · Drâa-Tafilalet</p><h1 data-i18n="title">Circuit touristique — À la découverte des trésors de Ouarzazate</h1><p data-i18n="intro">Trois journées pour découvrir le patrimoine, le cinéma et les paysages habités de la province.</p><a class="button button-light" href="#itinerary"><span data-i18n="cta">Explorer l’itinéraire</span><b>↓</b></a><span class="hero-photo-credit" data-i18n="photoNote">Photo fournie · auteur et autorisation de publication à confirmer</span></div></section>
-  <section class="circuit-overview section" id="itinerary"><div class="section-shell"><div class="section-heading"><div><p class="eyebrow" data-i18n="itineraryEyebrow">Un itinéraire en trois journées</p><h2 data-i18n="itineraryTitle">Du patrimoine urbain aux paysages de l’Atlas</h2></div><p data-i18n="itineraryIntro">Sélectionnez une journée pour mettre en évidence ses étapes sur la carte. Les routes sont demandées au service de routage en direct; distances et durées ne sont pas affichées car elles varient selon l’état du réseau.</p></div>
+  <section class="circuit-hero">
+    <picture>
+      <source type="image/webp" srcset="/img/opt/ait-banner-640.webp 640w, /img/opt/ait-banner-1200.webp 1200w" sizes="100vw">
+      <img src="/img/destinations/contributed/ait-ben-haddou/site-banner.webp" alt="Vue des toits en terre et des reliefs autour du ksar d’Aït-Ben-Haddou" data-i18n-alt="circuitHeroAlt" width="1200" height="1600" fetchpriority="high" decoding="sync">
+    </picture>
+    <div class="circuit-hero-shade"></div>
+    <div class="circuit-hero-copy">
+      <p class="eyebrow light" data-i18n="eyebrow">Province de Ouarzazate · Drâa-Tafilalet</p>
+      <h1 data-i18n="title">Circuit touristique — À la découverte des trésors de Ouarzazate</h1>
+      <p data-i18n="intro">Découvrez en <strong>trois jours</strong> le patrimoine, le cinéma et les paysages de la province de Ouarzazate.</p>
+      <a class="button button-light" href="#itinerary"><span data-i18n="cta">Explorer l’itinéraire</span><b>↓</b></a>
+      <span class="hero-photo-credit" data-i18n="photoNote">Photo fournie · auteur et autorisation de publication à confirmer</span>
+    </div>
+  </section>
+  <section class="circuit-overview section" id="itinerary"><div class="section-shell"><div class="section-heading"><div><p class="eyebrow" data-i18n="itineraryEyebrow">Un itinéraire en trois journées</p><h2 data-i18n="itineraryTitle">Du patrimoine urbain aux paysages de l’Atlas</h2></div><p data-i18n="itineraryIntro">Sélectionnez une journée pour afficher ses étapes sur la carte. Les itinéraires sont calculés en direct. <strong>Distances et durées non affichées :</strong> elles varient selon l’état des routes.</p></div>
     <div class="day-tabs" role="group" aria-label="Choisir une journée"><button data-day="1" aria-pressed="true"><span>01</span><b data-i18n="dayTab1">Ouarzazate</b></button><button data-day="2" aria-pressed="false"><span>02</span><b data-i18n="dayTab2">Aït-Ben-Haddou · Ounila</b></button><button data-day="3" aria-pressed="false"><span>03</span><b data-i18n="dayTab3">Skoura</b></button></div>
     <div class="circuit-layout"><aside class="day-detail" id="dayDetail" aria-live="polite"></aside><div class="map-wrap"><div id="circuitMap" role="application" aria-label="Carte interactive des destinations de la province de Ouarzazate"></div><div class="map-status" id="mapStatus" role="status"></div><div class="map-key"><span><i class="map-dot planned"></i><span data-i18n="keyPlanned">Étapes du jour</span></span><span><i class="map-dot extra"></i><span data-i18n="keyExtra">Autres destinations</span></span></div></div></div>
-    <p class="route-note" data-i18n="routeNote">Les tracés affichés suivent la réponse du service de routage public OSRM lorsqu’elle est disponible. En cas d’indisponibilité, seules les positions vérifiées restent visibles. Vérifiez l’état des routes avant le départ.</p>
+    <p class="route-note" data-i18n="routeNote">Les tracés suivent le service public <strong>OSRM</strong> lorsqu’il est disponible. Sinon, seules les positions vérifiées sont affichées. <strong>À vérifier avant le départ :</strong> l’état des routes.</p>
     <p class="map-attribution">Carte © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap contributors</a> · <span data-i18n="routingAttribution">Calcul d’itinéraire par OSRM (service public)</span></p>
   </div></section>
-  <section class="destination-directory section" id="destinations"><div class="section-shell"><div class="section-heading"><div><p class="eyebrow" data-i18n="directoryEyebrow">Guide des lieux</p><h2 data-i18n="directoryTitle">Dix repères à découvrir</h2></div><p data-i18n="directoryIntro">Chaque fiche rassemble un contexte culturel, une position cartographique et les informations pratiques à confirmer avant la visite.</p></div><div class="destination-search"><label for="placeSearch" data-i18n="searchLabel">Rechercher une destination</label><input id="placeSearch" type="search" placeholder="Taourirt, oasis, cinéma…" data-i18n-placeholder="searchPlaceholder"></div><div id="placeGrid" class="circuit-card-grid"></div><p id="emptySearch" class="empty-search" hidden data-i18n="emptySearch">Aucune destination trouvée.</p></div></section>
-  <section class="circuit-trust"><div class="section-shell"><p class="eyebrow light" data-i18n="trustEyebrow">Informations de visite</p><h2 data-i18n="trustTitle">Préparer sa visite avec des repères fiables</h2><p data-i18n="trustText">Les points de carte correspondent aux sites ou localités nommés dans les sources géographiques indiquées. Les heures d’ouverture, tarifs, accessibilité, état des pistes et services peuvent évoluer : aucune valeur non vérifiée n’est présentée comme officielle.</p><div class="circuit-sources"><a href="https://whc.unesco.org/fr/list/444/" target="_blank" rel="noopener noreferrer">UNESCO · Aït-Ben-Haddou</a><a href="https://www.visitmorocco.com/fr/voyage/ouarzazate-zagora-tinguir/nature" target="_blank" rel="noopener noreferrer">ONMT · Nature régionale</a><a href="https://www.visitmorocco.com/fr/idees-de-voyage/la-route-des-kasbahs" target="_blank" rel="noopener noreferrer">ONMT · Route des kasbahs</a><a href="https://www.visitouarzazate.com/en/destinations/ounila-valley" target="_blank" rel="noopener noreferrer">Vallée de l’Ounila · repère cartographique</a><a href="https://www.openstreetmap.org/" target="_blank" rel="noopener noreferrer">OpenStreetMap · données géographiques</a></div></div></section>
-</main><footer class="footer"><div class="section-shell footer-bottom"><span>© 2026 ISTAHT Ouarzazate</span><a href="/">Retour à l’accueil</a><a href="/#contact">Contact</a></div></footer>
+  <section class="destination-directory section" id="destinations"><div class="section-shell"><div class="section-heading"><div><p class="eyebrow" data-i18n="directoryEyebrow">Guide des lieux</p><h2 data-i18n="directoryTitle">Dix repères à découvrir</h2></div><p data-i18n="directoryIntro">Chaque fiche présente le lieu, sa position sur la carte et les informations pratiques à vérifier avant la visite.</p></div><div class="destination-search"><label for="placeSearch" data-i18n="searchLabel">Rechercher une destination</label><input id="placeSearch" type="search" placeholder="Taourirt, oasis, cinéma…" data-i18n-placeholder="searchPlaceholder"></div><div id="placeGrid" class="circuit-card-grid"></div><p id="emptySearch" class="empty-search" hidden data-i18n="emptySearch">Aucune destination trouvée.</p></div></section>
+  <section class="circuit-trust"><div class="section-shell"><p class="eyebrow light" data-i18n="trustEyebrow">Informations de visite</p><h2 data-i18n="trustTitle">Préparez votre visite avec des repères fiables</h2><p data-i18n="trustText">Les points de carte correspondent aux lieux cités dans les sources indiquées. <strong>À confirmer avant la visite :</strong> horaires, tarifs, accessibilité, état des pistes et services disponibles.</p><div class="circuit-sources"><a href="https://whc.unesco.org/fr/list/444/" target="_blank" rel="noopener noreferrer">UNESCO · Aït-Ben-Haddou</a><a href="https://www.visitmorocco.com/fr/voyage/ouarzazate-zagora-tinguir/nature" target="_blank" rel="noopener noreferrer">ONMT · Nature régionale</a><a href="https://www.visitmorocco.com/fr/idees-de-voyage/la-route-des-kasbahs" target="_blank" rel="noopener noreferrer">ONMT · Route des kasbahs</a><a href="https://www.visitouarzazate.com/en/destinations/ounila-valley" target="_blank" rel="noopener noreferrer">Vallée de l’Ounila · repère cartographique</a><a href="https://www.openstreetmap.org/" target="_blank" rel="noopener noreferrer">OpenStreetMap · données géographiques</a></div></div></section>
+</main>
+<footer class="footer"><div class="section-shell footer-bottom"><span>© 2026 ISTAHT Ouarzazate</span><a href="/">Retour à l’accueil</a><a href="/#contact">Contact</a></div></footer>
 <div class="photo-viewer" id="photoViewer" hidden role="dialog" aria-modal="true" aria-label="Aperçu de la photo"><button type="button" aria-label="Fermer">×</button><img alt=""></div>
-<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script><script src="/data/circuit-data.js"></script><script src="/data/destination-photos.js"></script><script src="/circuit.js"></script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="" defer></script>
+<script src="/data/circuit-data.js" defer></script>
+<script src="/data/destination-photos.js" defer></script>
+<script src="/mobile-nav.js" defer></script>
+<script src="/circuit.js" defer></script>
 </body></html>

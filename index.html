@@ -3,36 +3,35 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#403b31">
-  <link rel="icon" href="/img/Log.jpeg" type="image/jpeg">
+  <meta name="theme-color" content="#354337">
+  <link rel="icon" href="/img/opt/logo-128.webp" type="image/webp">
+  <link rel="alternate icon" href="/img/Log.jpeg" type="image/jpeg">
   <meta name="description" content="Institut spécialisé ISTAHT Ouarzazate : présentation, formations, vie professionnelle, tourisme et galerie institutionnelle.">
   <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://sthrr-ouarzazate.vercel.app/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="ISTAHT Ouarzazate — Hôtellerie, restauration et tourisme">
   <meta property="og:description" content="Découvrez l’Institut spécialisé ISTAHT Ouarzazate et ses formations professionnelles.">
-  <meta property="og:image" content="img/Log.jpeg">
+  <meta property="og:image" content="https://sthrr-ouarzazate.vercel.app/img/Log.jpeg">
   <title>ISTAHT Ouarzazate | Formation hôtelière, restauration et tourisme</title>
+  <link rel="preload" as="image" type="image/webp" imagesrcset="/img/opt/hero-480.webp 480w, /img/opt/hero-800.webp 800w" imagesizes="100vw">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="design.css">
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"EducationalOrganization","name":"ISTAHT Ouarzazate","address":{"@type":"PostalAddress","addressLocality":"Ouarzazate","addressCountry":"MA"},"sameAs":["https://www.instagram.com/reel/Dex9JGkIWmN/","https://www.linkedin.com/company/istaht-ouarzazate/home/"]}
+  {"@context":"https://schema.org","@type":"EducationalOrganization","name":"ISTAHT Ouarzazate","url":"https://sthrr-ouarzazate.vercel.app/","address":{"@type":"PostalAddress","addressLocality":"Ouarzazate","addressCountry":"MA"},"sameAs":["https://www.instagram.com/reel/Dex9JGkIWmN/","https://www.linkedin.com/company/istaht-ouarzazate/home/"]}
   </script>
 </head>
 <body>
-  <div class="page-loader" aria-hidden="true"><img src="img/Log.jpeg" alt=""><span></span></div>
   <a class="skip-link" href="#main-content">Aller au contenu</a>
 
   <header class="site-header" id="top">
     <div class="header-inner">
       <a class="brand" href="#accueil" aria-label="ISTAHT Ouarzazate — accueil">
-        <img src="img/Log.jpeg" alt="Logo officiel ISTAHT">
+        <img src="/img/opt/logo-128.webp" alt="Logo officiel ISTAHT" width="46" height="46">
         <span><strong>ISTAHT</strong><small>Ouarzazate · Hôtellerie & Tourisme</small></span>
       </a>
-
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
 
       <nav class="main-nav" id="main-nav" aria-label="Navigation principale">
         <a class="active" href="#accueil">Accueil</a>
@@ -45,34 +44,42 @@
         <a href="#concours">Concours 2026–2027</a>
         <a href="#actualites">Actualités</a>
         <a href="#contact">Contact</a>
-        <a class="nav-inscription" href="https://concours-formation.tourisme.gov.ma" target="_blank" rel="noopener noreferrer" aria-label="INSCRIPTION EN LIGNE — ouvre la plateforme officielle">INSCRIPTION EN LIGNE</a>
+        <a class="nav-inscription" href="https://concours-formation.tourisme.gov.ma" target="_blank" rel="noopener noreferrer" aria-label="S’inscrire en ligne — ouvre la plateforme officielle">S’INSCRIRE EN LIGNE</a>
       </nav>
 
-      <div class="language-switcher" aria-label="Choisir la langue">
+      <button class="lang-toggle" type="button" aria-expanded="false" aria-controls="langSwitcher" aria-label="Choisir la langue">FR ▾</button>
+      <div class="language-switcher" id="langSwitcher" aria-label="Choisir la langue">
         <button type="button" data-lang="ar" aria-label="العربية">AR</button>
         <button type="button" data-lang="en" aria-label="English">EN</button>
         <button class="active" type="button" data-lang="fr" aria-label="Français">FR</button>
         <button type="button" data-lang="de" aria-label="Deutsch">DE</button>
       </div>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
     </div>
   </header>
 
   <main id="main-content">
     <section class="hero" id="accueil" aria-labelledby="hero-title">
-      <div class="hero-media" role="img" aria-label="Façade et entrée de l’ISTAHT Ouarzazate"></div>
+      <div class="hero-media">
+        <picture>
+          <source type="image/webp" srcset="/img/opt/hero-480.webp 480w, /img/opt/hero-800.webp 800w" sizes="100vw">
+          <img src="img/IMG1.jpeg" alt="Façade et entrée de l’ISTAHT Ouarzazate" width="800" height="600" fetchpriority="high" decoding="sync">
+        </picture>
+      </div>
       <div class="hero-overlay" aria-hidden="true"></div>
       <div class="hero-content">
         <p class="eyebrow light" id="hero-eyebrow">Institut spécialisé · Ouarzazate</p>
         <h1 id="hero-title">Former les professionnels<br><em>de l’hospitalité</em></h1>
-        <p class="hero-lead" id="hero-lead">Une formation pratique aux métiers de l’hôtellerie, de la restauration et du tourisme, au cœur de la région de Ouarzazate.</p>
+        <p class="hero-lead" id="hero-lead">Formez-vous aux métiers de l’hôtellerie, de la restauration et du tourisme grâce à un apprentissage pratique à Ouarzazate.</p>
         <div class="hero-actions">
           <a class="button button-light" href="#formations"><span id="programs-label">Découvrir les formations</span><b>↗</b></a>
-          <a class="button button-ghost" href="#institut"><span>Explorer l’Institut</span><b>↘</b></a>
+          <a class="button button-ghost" href="#institut"><span>Découvrir l’Institut</span><b>↘</b></a>
           <a class="button button-ghost" href="/circuit"><span data-i18n="homeCircuit">Explorer le circuit touristique</span><b>↗</b></a>
         </div>
         <div class="hero-secondary-actions">
-          <a class="hero-enroll" href="https://concours-formation.tourisme.gov.ma" target="_blank" rel="noopener noreferrer">INSCRIPTION EN LIGNE <span>↗</span></a>
-          <button class="video-trigger" type="button" data-video="Video/في إطار انفتاح المعهد المتخصص للتكنولوجيا التطبيقية الفندقية والسياحية بورزازات على محيطه الاجتم.mp4"><span class="play">▶</span><span id="video-label">Présentation en vidéo</span></button>
+          <a class="hero-enroll" href="https://concours-formation.tourisme.gov.ma" target="_blank" rel="noopener noreferrer">S’inscrire en ligne <span>↗</span></a>
+          <button class="video-trigger" type="button" data-video="Video/في إطار انفتاح المعهد المتخصص للتكنولوجيا التطبيقية الفندقية والسياحية بورزازات على محيطه الاجتم.mp4"><span class="play">▶</span><span id="video-label">Voir la vidéo de présentation</span></button>
         </div>
       </div>
       <a class="scroll-cue" href="#institut" aria-label="Continuer vers la présentation">01 <span></span> Présentation</a>
@@ -82,28 +89,31 @@
       <div class="section-shell intro-grid">
         <div class="section-copy reveal">
           <p class="eyebrow" id="about-eyebrow">À propos de l’Institut</p>
-          <h2 id="intro-title">Une formation professionnelle ancrée dans la pratique</h2>
-          <p id="intro-text">L’ISTAHT Ouarzazate prépare les étudiants aux métiers de l’hôtellerie, de la restauration et du tourisme. Les enseignements articulent les connaissances professionnelles, les ateliers pratiques et les situations de travail.</p>
-          <div class="intro-actions"><a class="text-link" href="#formations">Consulter les formations <span>→</span></a><a class="text-link muted-link" href="#vie">Découvrir la vie à l’Institut <span>→</span></a></div>
+          <h2 id="intro-title">Une formation professionnelle tournée vers la pratique</h2>
+          <p id="intro-text">L’ISTAHT Ouarzazate prépare les étudiants aux métiers de l’hôtellerie, de la restauration et du tourisme. La formation associe cours professionnels, ateliers pratiques et mises en situation réelles.</p>
+          <div class="intro-actions"><a class="text-link" href="#formations">Voir les formations <span>→</span></a><a class="text-link muted-link" href="#vie">Découvrir la vie à l’Institut <span>→</span></a></div>
         </div>
         <figure class="intro-figure reveal">
-          <img src="img/cooking-presentation.jpeg" alt="Étudiants en tenue de cuisine lors d’un atelier de présentation">
+          <picture>
+            <source type="image/webp" srcset="/img/opt/cooking-presentation-480.webp 480w, /img/opt/cooking-presentation-960.webp 960w" sizes="(max-width: 760px) 100vw, 50vw">
+            <img src="img/cooking-presentation.jpeg" alt="Étudiants en tenue de cuisine lors d’un atelier de présentation" width="960" height="640" loading="lazy" decoding="async">
+          </picture>
           <figcaption><span>Ouarzazate</span><small>Région Drâa-Tafilalet</small></figcaption>
         </figure>
       </div>
 
       <div class="section-shell identity-grid reveal">
-        <article><span class="identity-number">01</span><div><p class="eyebrow">Mission</p><h3>Former pour les métiers</h3><p>Développer les compétences professionnelles nécessaires à l’accueil, aux services et aux activités touristiques.</p></div></article>
-        <article><span class="identity-number">02</span><div><p class="eyebrow">Approche</p><h3>Apprendre par la pratique</h3><p>Associer les enseignements théoriques aux ateliers, démonstrations et mises en situation professionnelle.</p></div></article>
-        <article><span class="identity-number">03</span><div><p class="eyebrow">Perspective</p><h3>Préparer l’insertion</h3><p>Accompagner les étudiants vers les métiers de l’hôtellerie, de la restauration et du tourisme.</p></div></article>
+        <article><span class="identity-number">01</span><div><p class="eyebrow">Mission</p><h3>Former aux métiers</h3><p>Développer les compétences utiles à l’accueil, au service et aux activités touristiques.</p></div></article>
+        <article><span class="identity-number">02</span><div><p class="eyebrow">Approche</p><h3>Apprendre en pratiquant</h3><p>Allier théorie, ateliers et mises en situation professionnelle.</p></div></article>
+        <article><span class="identity-number">03</span><div><p class="eyebrow">Perspective</p><h3>Préparer l’avenir</h3><p>Accompagner chaque étudiant vers une insertion professionnelle dans le secteur du tourisme.</p></div></article>
       </div>
     </section>
 
     <section class="formations section" id="formations" aria-labelledby="formations-title">
       <div class="section-shell">
         <div class="section-heading formation-heading reveal">
-          <div><p class="eyebrow">Portail professionnel des formations</p><h2 id="formations-title">Découvrez nos formations</h2></div>
-          <p>Explorez les spécialités proposées et consultez les informations actuellement disponibles. Chaque filière ouvre une fiche dédiée.</p>
+          <div><p class="eyebrow">Nos formations</p><h2 id="formations-title">Choisissez votre parcours</h2></div>
+          <p>Découvrez les spécialités proposées à l’ISTAHT. Chaque filière dispose d’une fiche dédiée avec les informations disponibles.</p>
         </div>
 
         <div class="catalog-tools reveal" role="search">
@@ -123,52 +133,81 @@
       </div>
 
       <aside class="inscription-banner reveal" aria-label="Informations d’inscription">
-          <div><span class="campaign-status">Dates de candidature à confirmer</span><h3>Inscription aux concours</h3><p>Consultez les conditions d'accès et déposez votre candidature sur la plateforme officielle du concours.</p></div>
-          <a class="button button-inscription" href="https://concours-formation.tourisme.gov.ma" target="_blank" rel="noopener noreferrer">S'inscrire <span>↗</span></a>
-        </aside>
+        <div><span class="campaign-status">Dates de candidature à confirmer</span><h3>Inscription aux concours</h3><p>Consultez les conditions d’accès et déposez votre candidature sur la plateforme officielle.</p></div>
+        <a class="button button-inscription" href="https://concours-formation.tourisme.gov.ma" target="_blank" rel="noopener noreferrer">S’inscrire en ligne <span>↗</span></a>
+      </aside>
     </section>
 
     <section class="approach section" aria-labelledby="approach-title">
       <div class="section-shell approach-grid">
-        <div class="approach-copy reveal"><p class="eyebrow light">Approche pédagogique</p><h2 id="approach-title">Acquérir les gestes professionnels</h2><p>La pratique accompagne les enseignements afin que les étudiants apprennent à organiser leur travail, respecter les exigences du secteur et développer les compétences attendues en situation professionnelle.</p></div>
+        <div class="approach-copy reveal"><p class="eyebrow light">Approche pédagogique</p><h2 id="approach-title">Apprendre les bons gestes dès la formation</h2><p>Les étudiants apprennent par la pratique. Ils développent des compétences techniques, le sens de l’organisation et les bonnes habitudes du métier.</p></div>
         <div class="approach-list reveal">
-          <article><span>01</span><div><h3>Ateliers pratiques</h3><p>Mises en situation et exercices techniques encadrés.</p></div></article>
-          <article><span>02</span><div><h3>Travail en équipe</h3><p>Organisation collective et communication professionnelle.</p></div></article>
-          <article><span>03</span><div><h3>Contexte professionnel</h3><p>Apprentissage des usages propres à l’hôtellerie et au tourisme.</p></div></article>
+          <article><span>01</span><div><h3>Ateliers pratiques</h3><p>Des exercices concrets, encadrés par des formateurs.</p></div></article>
+          <article><span>02</span><div><h3>Travail en équipe</h3><p>Une organisation claire et une communication professionnelle.</p></div></article>
+          <article><span>03</span><div><h3>Esprit professionnel</h3><p>Les règles et les usages de l’hôtellerie et du tourisme.</p></div></article>
         </div>
       </div>
     </section>
 
     <section class="life section" id="vie" aria-labelledby="life-title">
-      <div class="section-shell"><div class="section-heading reveal"><div><p class="eyebrow">Vie à l’Institut</p><h2 id="life-title">La formation en images</h2></div><p>Photographies authentiques fournies par l’établissement et ses étudiants.</p></div></div>
+      <div class="section-shell"><div class="section-heading reveal"><div><p class="eyebrow">Vie à l’Institut</p><h2 id="life-title">La formation en images</h2></div><p>Découvrez des moments réels de formation, partagés par l’établissement et ses étudiants.</p></div></div>
       <div class="life-grid">
-        <figure class="life-card reveal"><img src="img/cooking-presentation.jpeg" alt="Étudiants présentant des préparations en cuisine" loading="lazy"><figcaption><span>Cuisine professionnelle</span><small>Gestes & présentation</small></figcaption></figure>
-        <figure class="life-card reveal"><img src="img/cuisine-training.jpeg" alt="Apprentissage des métiers de cuisine" loading="lazy"><figcaption><span>Ateliers métiers</span><small>Apprentissage pratique</small></figcaption></figure>
-        <figure class="life-card reveal"><img src="img/restaurant-service.jpeg" alt="Préparation d’une salle de restaurant" loading="lazy"><figcaption><span>Service en salle</span><small>Accueil & service client</small></figcaption></figure>
-        <figure class="life-card reveal"><img src="img/practical-learning.jpeg" alt="Préparation collective d’un plat" loading="lazy"><figcaption><span>Travail en équipe</span><small>Pratique collective</small></figcaption></figure>
+        <figure class="life-card reveal">
+          <picture>
+            <source type="image/webp" srcset="/img/opt/cooking-presentation-480.webp 480w, /img/opt/cooking-presentation-960.webp 960w" sizes="(max-width: 460px) 100vw, (max-width: 1120px) 50vw, 30vw">
+            <img src="img/cooking-presentation.jpeg" alt="Étudiants présentant des préparations en cuisine" width="960" height="640" loading="lazy" decoding="async">
+          </picture>
+          <figcaption><span>Cuisine professionnelle</span><small>Gestes & présentation</small></figcaption>
+        </figure>
+        <figure class="life-card reveal">
+          <picture>
+            <source type="image/webp" srcset="/img/opt/cuisine-training-480.webp 480w, /img/opt/cuisine-training-960.webp 960w" sizes="(max-width: 460px) 100vw, (max-width: 1120px) 50vw, 25vw">
+            <img src="img/cuisine-training.jpeg" alt="Apprentissage des métiers de cuisine" width="960" height="540" loading="lazy" decoding="async">
+          </picture>
+          <figcaption><span>Ateliers métiers</span><small>Apprentissage pratique</small></figcaption>
+        </figure>
+        <figure class="life-card reveal">
+          <picture>
+            <source type="image/webp" srcset="/img/opt/restaurant-service-480.webp 480w, /img/opt/restaurant-service-600.webp 600w" sizes="(max-width: 460px) 100vw, (max-width: 1120px) 50vw, 25vw">
+            <img src="img/restaurant-service.jpeg" alt="Préparation d’une salle de restaurant" width="600" height="660" loading="lazy" decoding="async">
+          </picture>
+          <figcaption><span>Service en salle</span><small>Accueil & service client</small></figcaption>
+        </figure>
+        <figure class="life-card reveal">
+          <picture>
+            <source type="image/webp" srcset="/img/opt/practical-learning-480.webp 480w, /img/opt/practical-learning-960.webp 960w" sizes="(max-width: 460px) 100vw, (max-width: 1120px) 50vw, 25vw">
+            <img src="img/practical-learning.jpeg" alt="Préparation collective d’un plat" width="960" height="640" loading="lazy" decoding="async">
+          </picture>
+          <figcaption><span>Travail en équipe</span><small>Pratique collective</small></figcaption>
+        </figure>
       </div>
     </section>
 
     <section class="tourism section" id="tourisme" aria-labelledby="tourism-title">
-      <div class="tourism-image"><img src="img/identity-heritage.jpeg" alt="Savoir-faire traditionnel et patrimoine marocain" loading="lazy"></div>
-        <div class="tourism-copy reveal"><p class="eyebrow light">Cadre régional</p><h2 id="tourism-title">Étudier au cœur du patrimoine de Ouarzazate</h2><p>Ouarzazate se trouve dans une région riche en paysages, traditions et activités touristiques. Cet environnement constitue un contexte pertinent pour découvrir les métiers du tourisme et de l’accueil.</p><a class="button button-outline" href="#destinations">Découvrir des destinations <span>→</span></a><a class="button button-outline" href="/guides" data-i18n="learningGuides">Guides pédagogiques</a></div>
+      <div class="tourism-image">
+        <picture>
+          <source type="image/webp" srcset="/img/opt/identity-heritage-480.webp 480w, /img/opt/identity-heritage-960.webp 960w" sizes="(max-width: 760px) 100vw, 55vw">
+          <img src="img/identity-heritage.jpeg" alt="Savoir-faire traditionnel et patrimoine marocain" width="960" height="640" loading="lazy" decoding="async">
+        </picture>
+      </div>
+      <div class="tourism-copy reveal"><p class="eyebrow light">Cadre régional</p><h2 id="tourism-title">Apprendre au cœur d’Ouarzazate</h2><p>Ouarzazate offre un cadre unique : patrimoine, paysages et forte activité touristique. Un environnement idéal pour se former aux métiers de l’accueil et du tourisme.</p><a class="button button-outline" href="#destinations">Découvrir les destinations <span>→</span></a><a class="button button-outline" href="/guides" data-i18n="learningGuides">Guides pédagogiques</a></div>
     </section>
 
     <section class="destinations section" id="destinations" aria-labelledby="destinations-title">
       <div class="section-shell">
-        <div class="section-heading reveal"><div><p class="eyebrow">Découvrir Drâa-Tafilalet</p><h2 id="destinations-title">Quelques repères de la région</h2></div><p>Explorez les fiches destination et le circuit de trois jours dans la province de Ouarzazate. Les images du circuit sont créditées et publiées sous licence documentée.</p></div>
-        <a class="button button-light circuit-home-cta" href="/circuit">Découvrir le circuit interactif <span>↗</span></a>
+        <div class="section-heading reveal"><div><p class="eyebrow">Découvrir Drâa-Tafilalet</p><h2 id="destinations-title">Des lieux à découvrir dans la région</h2></div><p>Explorez les fiches destination et le circuit de trois jours dans la province de Ouarzazate. Les images du circuit sont créditées et publiées sous licence documentée.</p></div>
+        <a class="button button-light circuit-home-cta" href="/circuit">Voir le circuit interactif <span>↗</span></a>
         <div class="destination-grid">
-          <article class="destination-card"><a class="destination-card-photo-link" href="/destinations/kasbah-taourirt/"><img class="destination-photo" src="/img/destinations/contributed/kasbah-taourirt/homepage-card.webp" alt="Détail des murs et de l’architecture en terre de la Kasbah Taourirt." fetchpriority="high"></a><small class="photo-credit">Photo fournie · auteur et autorisation de publication à confirmer</small><span class="destination-meta">Kasbah · Ouarzazate</span><h3><a href="/destinations/kasbah-taourirt/">Kasbah Taourirt</a></h3><p>Au cœur de Ouarzazate, Taourirt est un repère majeur de l’architecture de terre et de l’histoire urbaine locale.</p><b><a href="/destinations/kasbah-taourirt/">Lire la fiche ↗</a></b></article>
-          <article class="destination-card"><a class="destination-card-photo-link" href="/destinations/musee-du-cinema/"><img class="destination-photo" src="/img/destinations/contributed/musee-du-cinema/homepage-card.webp" alt="Projecteur de cinéma ancien exposé au Musée du Cinéma." fetchpriority="high"></a><small class="photo-credit">Photo fournie · auteur et autorisation de publication à confirmer</small><span class="destination-meta">Cinéma · Ouarzazate</span><h3><a href="/destinations/musee-du-cinema/">Musée du Cinéma</a></h3><p>Le musée présente des objets et éléments de décor associés à l’histoire du cinéma à Ouarzazate.</p><b><a href="/destinations/musee-du-cinema/">Lire la fiche ↗</a></b></article>
-          <article class="destination-card"><a class="destination-card-photo-link" href="/destinations/atlas-studios/"><img class="destination-photo" src="/img/destinations/contributed/atlas-studios/homepage-card.webp" alt="Enseigne Atlas Studios devant un décor de cinéma." loading="lazy"></a><small class="photo-credit">Photo fournie · auteur et autorisation de publication à confirmer</small><span class="destination-meta">Cinéma · Ouarzazate</span><h3><a href="/destinations/atlas-studios/">Atlas Studios</a></h3><p>Les studios témoignent de l’activité de production audiovisuelle associée à Ouarzazate.</p><b><a href="/destinations/atlas-studios/">Lire la fiche ↗</a></b></article>
-          <article class="destination-card"><a class="destination-card-photo-link" href="/destinations/kasbah-tifoultoute/"><img class="destination-photo" src="/img/destinations/tifoultoute.webp" alt="Kasbah Tifoultoute" loading="lazy"></a><small class="photo-credit"><a href="https://commons.wikimedia.org/wiki/File:Morocco,_Souss-Massa-Draa_Region,_Ouarzazate_Province,_Kasbah_Tifoultoute.JPG" target="_blank" rel="noopener noreferrer">© Vincent van Zeijst</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a></small><span class="destination-meta">Kasbah · Province de Ouarzazate</span><h3><a href="/destinations/kasbah-tifoultoute/">Kasbah Tifoultoute</a></h3><p>La kasbah se trouve à l’ouest de la ville de Ouarzazate.</p><b><a href="/destinations/kasbah-tifoultoute/">Lire la fiche ↗</a></b></article>
-          <article class="destination-card"><a class="destination-card-photo-link" href="/destinations/ait-ben-haddou/"><img class="destination-photo" src="/img/destinations/contributed/ait-ben-haddou/homepage-card.webp" alt="Ksar Aït-Ben-Haddou, vue des toits et des constructions en terre." loading="lazy"></a><small class="photo-credit">Photo fournie · auteur et autorisation de publication à confirmer</small><span class="destination-meta">Patrimoine mondial · UNESCO</span><h3><a href="/destinations/ait-ben-haddou/">Ksar Aït-Ben-Haddou</a></h3><p>Le ksar d’Aït-Ben-Haddou, dans la province de Ouarzazate, est inscrit sur la Liste du patrimoine mondial depuis 1987.</p><b><a href="/destinations/ait-ben-haddou/">Lire la fiche ↗</a></b></article>
-          <article class="destination-card"><a class="destination-card-photo-link" href="/destinations/vallee-ounila/"><img class="destination-photo" src="/img/destinations/ounila.webp" alt="Vallée de l’Ounila" loading="lazy"></a><small class="photo-credit"><a href="https://commons.wikimedia.org/wiki/File:Valley_Ounila_near_Ait_Ou_Mazir.JPG" target="_blank" rel="noopener noreferrer">© Aegithalia</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></small><span class="destination-meta">Paysage · Province de Ouarzazate</span><h3><a href="/destinations/vallee-ounila/">Vallée de l’Ounila</a></h3><p>La vallée de l’Ounila relie les paysages autour d’Aït-Ben-Haddou à ceux de Telouet.</p><b><a href="/destinations/vallee-ounila/">Lire la fiche ↗</a></b></article>
-          <article class="destination-card"><a class="destination-card-photo-link" href="/destinations/kasbah-telouet/"><img class="destination-photo" src="/img/destinations/telouet.webp" alt="Kasbah de Telouet" loading="lazy"></a><small class="photo-credit"><a href="https://commons.wikimedia.org/wiki/File:Casbah_de_Telouet.jpg" target="_blank" rel="noopener noreferrer">© Bzgru (Silverfox common)</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a></small><span class="destination-meta">Kasbah · Province de Ouarzazate</span><h3><a href="/destinations/kasbah-telouet/">Kasbah de Telouet</a></h3><p>Telouet se situe dans les montagnes du Haut Atlas, au nord de Aït-Ben-Haddou, sur l’axe de la vallée de l’Ounila.</p><b><a href="/destinations/kasbah-telouet/">Lire la fiche ↗</a></b></article>
-          <article class="destination-card"><a class="destination-card-photo-link" href="/destinations/oasis-de-fint/"><img class="destination-photo" src="/img/destinations/contributed/oasis-de-fint/homepage-card.webp" alt="Eau et végétation dans l’Oasis de Fint." loading="lazy"></a><small class="photo-credit">Photo fournie · auteur et autorisation de publication à confirmer</small><span class="destination-meta">Nature · Province de Ouarzazate</span><h3><a href="/destinations/oasis-de-fint/">Oasis de Fint</a></h3><p>L’oasis de Fint est mentionnée par l’ONMT parmi les espaces naturels de la région de Ouarzazate-Zagora-Tinghir.</p><b><a href="/destinations/oasis-de-fint/">Lire la fiche ↗</a></b></article>
-          <article class="destination-card"><a class="destination-card-photo-link" href="/destinations/skoura/"><img class="destination-photo" src="/img/destinations/skoura.webp" alt="Oasis de Skoura" loading="lazy"></a><small class="photo-credit"><a href="https://commons.wikimedia.org/wiki/File:Skoura,_Palmenoase.jpg" target="_blank" rel="noopener noreferrer">© ArnoldBetten</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener noreferrer">Domaine public (auteur)</a></small><span class="destination-meta">Oasis · Province de Ouarzazate</span><h3><a href="/destinations/skoura/">Oasis de Skoura</a></h3><p>La palmeraie de Skoura est un paysage agricole vivant où palmiers, parcelles cultivées, canaux et habitat traditionnel coexistent.</p><b><a href="/destinations/skoura/">Lire la fiche ↗</a></b></article>
-          <article class="destination-card"><a class="destination-card-photo-link" href="/destinations/kasbah-amridil/"><img class="destination-photo" src="/img/destinations/contributed/kasbah-amridil/homepage-card.webp" alt="Kasbah Amridil et palmeraie vues depuis les abords." loading="lazy"></a><small class="photo-credit">Photo fournie · auteur et autorisation de publication à confirmer</small><span class="destination-meta">Kasbah · Skoura</span><h3><a href="/destinations/kasbah-amridil/">Kasbah Amridil</a></h3><p>À Skoura, Amridil se distingue dans le paysage de la palmeraie par sa silhouette fortifiée et ses détails d’architecture en terre.</p><b><a href="/destinations/kasbah-amridil/">Lire la fiche ↗</a></b></article>
+          <article class="destination-card"><a class="destination-card-photo-link" href="/destinations/kasbah-taourirt/"><img class="destination-photo" src="/img/destinations/contributed/kasbah-taourirt/homepage-card.webp" alt="Détail des murs et de l’architecture en terre de la Kasbah Taourirt." loading="lazy" decoding="async"></a><small class="photo-credit">Photo fournie · auteur et autorisation de publication à confirmer</small><span class="destination-meta">Kasbah · Ouarzazate</span><h3><a href="/destinations/kasbah-taourirt/">Kasbah Taourirt</a></h3><p>Au cœur de Ouarzazate, la Kasbah Taourirt est un repère majeur de l’architecture de terre.</p><b><a href="/destinations/kasbah-taourirt/">Lire la fiche ↗</a></b></article>
+          <article class="destination-card"><a class="destination-card-photo-link" href="/destinations/musee-du-cinema/"><img class="destination-photo" src="/img/destinations/contributed/musee-du-cinema/homepage-card.webp" alt="Projecteur de cinéma ancien exposé au Musée du Cinéma." loading="lazy" decoding="async"></a><small class="photo-credit">Photo fournie · auteur et autorisation de publication à confirmer</small><span class="destination-meta">Cinéma · Ouarzazate</span><h3><a href="/destinations/musee-du-cinema/">Musée du Cinéma</a></h3><p>Découvrez des décors et objets liés à l’histoire du cinéma à Ouarzazate.</p><b><a href="/destinations/musee-du-cinema/">Lire la fiche ↗</a></b></article>
+          <article class="destination-card"><a class="destination-card-photo-link" href="/destinations/atlas-studios/"><img class="destination-photo" src="/img/destinations/contributed/atlas-studios/homepage-card.webp" alt="Enseigne Atlas Studios devant un décor de cinéma." loading="lazy" decoding="async"></a><small class="photo-credit">Photo fournie · auteur et autorisation de publication à confirmer</small><span class="destination-meta">Cinéma · Ouarzazate</span><h3><a href="/destinations/atlas-studios/">Atlas Studios</a></h3><p>Un lieu emblématique de la production cinématographique à Ouarzazate.</p><b><a href="/destinations/atlas-studios/">Lire la fiche ↗</a></b></article>
+          <article class="destination-card"><a class="destination-card-photo-link" href="/destinations/kasbah-tifoultoute/"><img class="destination-photo" src="/img/opt/tifoultoute-480.webp" srcset="/img/opt/tifoultoute-480.webp 480w, /img/opt/tifoultoute-960.webp 960w" sizes="(max-width: 460px) 100vw, (max-width: 1120px) 50vw, 25vw" alt="Kasbah Tifoultoute" loading="lazy" decoding="async"></a><small class="photo-credit"><a href="https://commons.wikimedia.org/wiki/File:Morocco,_Souss-Massa-Draa_Region,_Ouarzazate_Province,_Kasbah_Tifoultoute.JPG" target="_blank" rel="noopener noreferrer">© Vincent van Zeijst</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a></small><span class="destination-meta">Kasbah · Province de Ouarzazate</span><h3><a href="/destinations/kasbah-tifoultoute/">Kasbah Tifoultoute</a></h3><p>Une kasbah à l’ouest de Ouarzazate, avec une vue sur l’oued et les reliefs.</p><b><a href="/destinations/kasbah-tifoultoute/">Lire la fiche ↗</a></b></article>
+          <article class="destination-card"><a class="destination-card-photo-link" href="/destinations/ait-ben-haddou/"><img class="destination-photo" src="/img/opt/ait-card-480.webp" alt="Ksar Aït-Ben-Haddou, vue des toits et des constructions en terre." loading="lazy" decoding="async"></a><small class="photo-credit">Photo fournie · auteur et autorisation de publication à confirmer</small><span class="destination-meta">Patrimoine mondial · UNESCO</span><h3><a href="/destinations/ait-ben-haddou/">Ksar Aït-Ben-Haddou</a></h3><p>Un ksar classé au patrimoine mondial de l’UNESCO depuis 1987.</p><b><a href="/destinations/ait-ben-haddou/">Lire la fiche ↗</a></b></article>
+          <article class="destination-card"><a class="destination-card-photo-link" href="/destinations/vallee-ounila/"><img class="destination-photo" src="/img/opt/ounila-480.webp" srcset="/img/opt/ounila-480.webp 480w, /img/opt/ounila-960.webp 960w" sizes="(max-width: 460px) 100vw, (max-width: 1120px) 50vw, 25vw" alt="Vallée de l’Ounila" loading="lazy" decoding="async"></a><small class="photo-credit"><a href="https://commons.wikimedia.org/wiki/File:Valley_Ounila_near_Ait_Ou_Mazir.JPG" target="_blank" rel="noopener noreferrer">© Aegithalia</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></small><span class="destination-meta">Paysage · Province de Ouarzazate</span><h3><a href="/destinations/vallee-ounila/">Vallée de l’Ounila</a></h3><p>Une vallée de montagne qui relie Aït-Ben-Haddou à Telouet.</p><b><a href="/destinations/vallee-ounila/">Lire la fiche ↗</a></b></article>
+          <article class="destination-card"><a class="destination-card-photo-link" href="/destinations/kasbah-telouet/"><img class="destination-photo" src="/img/opt/telouet-480.webp" srcset="/img/opt/telouet-480.webp 480w, /img/opt/telouet-960.webp 960w" sizes="(max-width: 460px) 100vw, (max-width: 1120px) 50vw, 25vw" alt="Kasbah de Telouet" loading="lazy" decoding="async"></a><small class="photo-credit"><a href="https://commons.wikimedia.org/wiki/File:Casbah_de_Telouet.jpg" target="_blank" rel="noopener noreferrer">© Bzgru (Silverfox common)</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a></small><span class="destination-meta">Kasbah · Province de Ouarzazate</span><h3><a href="/destinations/kasbah-telouet/">Kasbah de Telouet</a></h3><p>Une kasbah historique du Haut Atlas, sur l’axe de la vallée de l’Ounila.</p><b><a href="/destinations/kasbah-telouet/">Lire la fiche ↗</a></b></article>
+          <article class="destination-card"><a class="destination-card-photo-link" href="/destinations/oasis-de-fint/"><img class="destination-photo" src="/img/destinations/contributed/oasis-de-fint/homepage-card.webp" alt="Eau et végétation dans l’Oasis de Fint." loading="lazy" decoding="async"></a><small class="photo-credit">Photo fournie · auteur et autorisation de publication à confirmer</small><span class="destination-meta">Nature · Province de Ouarzazate</span><h3><a href="/destinations/oasis-de-fint/">Oasis de Fint</a></h3><p>Une oasis vivante, citée par l’ONMT parmi les espaces naturels de la région.</p><b><a href="/destinations/oasis-de-fint/">Lire la fiche ↗</a></b></article>
+          <article class="destination-card"><a class="destination-card-photo-link" href="/destinations/skoura/"><img class="destination-photo" src="/img/opt/skoura-480.webp" srcset="/img/opt/skoura-480.webp 480w, /img/opt/skoura-960.webp 960w" sizes="(max-width: 460px) 100vw, (max-width: 1120px) 50vw, 25vw" alt="Oasis de Skoura" loading="lazy" decoding="async"></a><small class="photo-credit"><a href="https://commons.wikimedia.org/wiki/File:Skoura,_Palmenoase.jpg" target="_blank" rel="noopener noreferrer">© ArnoldBetten</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener noreferrer">Domaine public (auteur)</a></small><span class="destination-meta">Oasis · Province de Ouarzazate</span><h3><a href="/destinations/skoura/">Oasis de Skoura</a></h3><p>Une palmeraie vivante où cultures, canaux et habitat traditionnel se rencontrent.</p><b><a href="/destinations/skoura/">Lire la fiche ↗</a></b></article>
+          <article class="destination-card"><a class="destination-card-photo-link" href="/destinations/kasbah-amridil/"><img class="destination-photo" src="/img/opt/amridil-card-480.webp" alt="Kasbah Amridil et palmeraie vues depuis les abords." loading="lazy" decoding="async"></a><small class="photo-credit">Photo fournie · auteur et autorisation de publication à confirmer</small><span class="destination-meta">Kasbah · Skoura</span><h3><a href="/destinations/kasbah-amridil/">Kasbah Amridil</a></h3><p>Une kasbah emblématique de Skoura, au cœur de la palmeraie.</p><b><a href="/destinations/kasbah-amridil/">Lire la fiche ↗</a></b></article>
         </div>
         <p class="destination-source">Sources : <a href="https://whc.unesco.org/fr/list/444/" target="_blank" rel="noopener noreferrer">UNESCO · Ksar d’Aït-Ben-Haddou</a> · <a href="https://www.visitmorocco.com/fr/voyage/ouarzazate-zagora-tinguir/nature" target="_blank" rel="noopener noreferrer">Office National Marocain du Tourisme · nature à Ouarzazate-Zagora-Tinghir</a></p>
       </div>
@@ -176,7 +215,7 @@
 
     <section class="competition section" id="concours" aria-labelledby="competition-title">
       <div class="section-shell">
-        <div class="section-heading reveal"><div><p class="eyebrow light">Concours officiel · 2026–2027</p><h2 id="competition-title">CONCOURS DU MEILLEUR SPOT PROMOTIONNEL 2026–2027</h2></div><p>Un format court pour faire découvrir le tourisme, les savoir-faire et les formations de la région.</p></div>
+        <div class="section-heading reveal"><div><p class="eyebrow light">Concours officiel · 2026–2027</p><h2 id="competition-title">CONCOURS DU MEILLEUR SPOT PROMOTIONNEL 2026–2027</h2></div><p>Créez une vidéo courte pour valoriser le tourisme, les savoir-faire et les formations de la région.</p></div>
         <div class="competition-categories" aria-label="Six catégories du concours">
           <article><span>01</span><h3>Un site touristique de la région</h3></article>
           <article><span>02</span><h3>Un produit du terroir</h3></article>
@@ -186,21 +225,21 @@
           <article><span>06</span><h3>Présentation d’une filière de formation de l’ISTAHT</h3></article>
         </div>
         <div class="competition-details">
-          <div class="competition-specs"><p class="eyebrow light">Conditions de réalisation</p><h3>Un spot de 1 à 3 minutes</h3><ul><li>Format vidéo MP4 · ratio 16:9</li><li>Participation individuelle ou en équipe de trois personnes maximum</li><li>Une production par catégorie · plusieurs catégories possibles</li></ul><p class="copyright-note">Les modalités de cession et de réutilisation des droits sont à confirmer auprès des organisateurs. Pensez à indiquer les auteurs de la production.</p></div>
+          <div class="competition-specs"><p class="eyebrow light">Conditions de participation</p><h3>Un spot de 1 à 3 minutes</h3><ul><li><strong>Format :</strong> vidéo MP4, ratio 16:9</li><li><strong>Participation :</strong> individuelle ou en équipe (3 personnes maximum)</li><li><strong>Nombre :</strong> une production par catégorie, plusieurs catégories possibles</li></ul><p class="copyright-note">Les modalités de cession et de réutilisation des droits sont à confirmer auprès des organisateurs. Pensez à indiquer les auteurs de la production.</p></div>
           <div class="competition-score"><p class="eyebrow">Critères d’évaluation · 100 points</p><div class="score-row"><span>Créativité et originalité</span><b>25</b><i style="--score:25%"></i></div><div class="score-row"><span>Qualité et exactitude du contenu</span><b>25</b><i style="--score:25%"></i></div><div class="score-row"><span>Pertinence du message promotionnel</span><b>20</b><i style="--score:20%"></i></div><div class="score-row"><span>Qualité technique et montage</span><b>20</b><i style="--score:20%"></i></div><div class="score-row"><span>Respect du format et de la durée</span><b>10</b><i style="--score:10%"></i></div></div>
         </div>
         <div class="competition-timeline" aria-label="Calendrier du concours"><article><span>01 décembre 2026</span><b>Lancement</b></article><article><span>15 mars 2027</span><b>Date limite de remise</b></article><article><span>20 mars 2027</span><b>Délibération du jury</b></article><article><span>Avril 2027</span><b>Résultats et cérémonie de remise des prix</b></article></div>
-        <div class="competition-submit"><div><p class="eyebrow light">Soumettre une production</p><p>Envoyez votre spot à l’adresse officielle du concours ou remettez-le directement à la Direction des études.</p></div><a class="button button-light" href="mailto:istahto@gmail.com?subject=Concours%20du%20meilleur%20spot%20promotionnel%202026-2027">istahto@gmail.com <span>↗</span></a></div>
+        <div class="competition-submit"><div><p class="eyebrow light">Envoyer votre production</p><p>Envoyez votre vidéo à l’adresse officielle du concours ou remettez-la directement à la Direction des études.</p></div><a class="button button-light" href="mailto:istahto@gmail.com?subject=Concours%20du%20meilleur%20spot%20promotionnel%202026-2027">Envoyer par e-mail <span>↗</span></a></div>
       </div>
     </section>
 
     <section class="news section" id="actualites" aria-labelledby="news-title">
       <div class="section-shell">
-        <div class="section-heading reveal"><div><p class="eyebrow">Actualités</p><h2 id="news-title">Informations institutionnelles</h2></div></div>
+        <div class="section-heading reveal"><div><p class="eyebrow">Actualités</p><h2 id="news-title">Informations utiles</h2></div></div>
         <div class="news-grid reveal">
-          <article><span>Institut</span><h3>Présentation générale</h3><p>Parcours de formation, enseignements professionnels et actualités mises à jour par l’administration.</p><a href="#institut">Consulter la présentation →</a></article>
-          <article><span>Formations</span><h3>Offres pédagogiques</h3><p>Les informations officielles relatives aux formations sont centralisées sur cette page dès leur validation.</p><a href="#formations">Voir les formations →</a></article>
-          <article><span>Administration</span><h3>Informations à confirmer</h3><p>Adresse, téléphone, courriel, calendrier universitaire et procédures d’inscription restent à confirmer auprès de l’Institut.</p><a href="#contact">Accéder au contact →</a></article>
+          <article><span>Institut</span><h3>Présentation de l’ISTAHT</h3><p>Découvrez la mission de l’Institut, son approche pédagogique et son environnement de formation.</p><a href="#institut">Voir la présentation →</a></article>
+          <article><span>Formations</span><h3>Parcours disponibles</h3><p>Les informations officielles sur les formations sont publiées ici dès leur validation.</p><a href="#formations">Voir les formations →</a></article>
+          <article><span>Administration</span><h3>Informations à confirmer</h3><p><strong>Adresse, téléphone, e-mail, calendrier et procédures d’inscription</strong> : à confirmer auprès de l’Institut.</p><a href="#contact">Nous contacter →</a></article>
         </div>
       </div>
     </section>
@@ -209,49 +248,78 @@
       <div class="section-shell">
         <div class="section-heading reveal"><div><p class="eyebrow">Médiathèque</p><h2 id="media-title">Galerie ISTAHT</h2></div><div class="gallery-filter" role="group" aria-label="Filtrer les médias"><button class="active" type="button" data-filter="all" aria-pressed="true">Tout</button><button type="button" data-filter="photo" aria-pressed="false">Photos</button><button type="button" data-filter="video" aria-pressed="false">Vidéos</button></div></div>
         <div class="gallery-grid">
-          <button class="gallery-item photo reveal" type="button" data-full="img/As tour guides, our job is to show the beauty of Morocco, but also to teach tourists how we resp (1).jpg"><img src="img/As tour guides, our job is to show the beauty of Morocco, but also to teach tourists how we resp (1).jpg" alt="Activité professionnelle ISTAHT" loading="lazy"><span>Voir l’image</span></button>
-          <button class="gallery-item photo reveal" type="button" data-full="img/Fin de chapitre🎓الح3 تتم الصالحات. 💐After two years of intensive practical tr.jpg"><img src="img/Fin de chapitre🎓الح3 تتم الصالحات. 💐After two years of intensive practical tr.jpg" alt="Cérémonie de fin de formation" loading="lazy"><span>Voir l’image</span></button>
-          <button class="gallery-item video reveal" type="button" data-video="Video/في إطار انفتاح المعهد المتخصص للتكنولوجيا التطبيقية الفندقية والسياحية بورزازات على محيطه الاجتم.mp4"><img src="img/Log.jpeg" alt="Vidéo institutionnelle ISTAHT" loading="lazy"><span class="gallery-play">▶</span><b>Vidéo institutionnelle</b></button>
-          <button class="gallery-item photo reveal" type="button" data-full="img/As tour guides, our job is to show the beauty of 1Morocco, but also to teach tourists how we resp.jpg"><img src="img/As tour guides, our job is to show the beauty of 1Morocco, but also to teach tourists how we resp.jpg" alt="Découverte touristique" loading="lazy"><span>Voir l’image</span></button>
-          <button class="gallery-item video reveal" type="button" data-video="Video/Le guidage touristique n’est pas un travail pour moi, c’est un rêve d’enfance qui devient enfin .mp4"><img src="img/Fin de chapitre. 💐After two years of intensive practical tr.jpg" alt="Portrait professionnel" loading="lazy"><span class="gallery-play">▶</span><b>Portrait professionnel</b></button>
-          <button class="gallery-item video reveal" type="button" data-video="Video/Conférence de presse - Lancement officiel de la 14ème édition du Festival National des Arts d’Ah (1).mp4"><img src="img/IMG1.jpeg" alt="Conférence de presse" loading="lazy"><span class="gallery-play">▶</span><b>Conférence de presse</b></button>
-          <button class="gallery-item video reveal" type="button" data-video="Video/Lart dAhwach au service du rayonnement touristique ! _Le Festival National des Arts dAhwach à.mp4"><img src="img/As tour guides, our job is to show the beauty of Morocco, but also to teach tourists how we resp.jpg" alt="Arts d’Ahwach" loading="lazy"><span class="gallery-play">▶</span><b>Arts d’Ahwach</b></button>
-          <button class="gallery-item video reveal" type="button" data-video="Video/Les guides des espaces naturels ,toujours a lavant garde du tourisme durable.Engagez vous dans .mp4"><img src="img/As tour guides, our job is to show the 45 of Morocco, but also to teach tourists how we resp.jpg" alt="Guides des espaces naturels" loading="lazy"><span class="gallery-play">▶</span><b>Guides des espaces naturels</b></button>
-          <button class="gallery-item video reveal" type="button" data-video="Video/Soyons toujours - A l’avant-garde du tourisme durable.%23visitmorocco🇲🇦 %23yallahmorocco %23tourisme.mp4"><img src="img/As tour guides, the beauty of Morocco, but also to teach tourists how we resp.jpg" alt="Tourisme durable" loading="lazy"><span class="gallery-play">▶</span><b>Tourisme durable</b></button>
-          <button class="gallery-item video reveal" type="button" data-video="Video/🌟 Abla OUMIDOUCH ; Trainee Female Tour Guide! Let’s Discover in my video how women are shaping .mp4"><img src="img/As tour guides, our job is to show the beauty Morocco, but also to teach tourists how we resp.jpg" alt="Portrait de guide touristique" loading="lazy"><span class="gallery-play">▶</span><b>Portrait de guide</b></button>
-          <button class="gallery-item video reveal" type="button" data-video="Video/كنز مغربي يجب إستثماره و المحافظة عليه .Une richesses 100%25 marocaine....By - @morocco_plants ....mp4"><img src="img/Fin de chapitre🎓الحمد لله الذي بنعمته تتم الصالحات. 💐After two years of intensive practical tr.jpg" alt="Patrimoine naturel" loading="lazy"><span class="gallery-play">▶</span><b>Patrimoine naturel</b></button>
-          <button class="gallery-item photo reveal" type="button" data-full="img/Fin de chapitre🎓1تتم الصالحات. 💐After two years of intensive practical tr.jpg"><img src="img/Fin de chapitre🎓1تتم الصالحات. 💐After two years of intensive practical tr.jpg" alt="Cérémonie de remise de fin de formation" loading="lazy"><span>Voir l’image</span></button>
-          <button class="gallery-item photo reveal" type="button" data-full="img/cuisine-training.jpeg"><img src="img/cuisine-training.jpeg" alt="Formation professionnelle en cuisine" loading="lazy"><span>Voir l’image</span></button>
-          <button class="gallery-item photo reveal" type="button" data-full="img/identity-heritage.jpeg"><img src="img/identity-heritage.jpeg" alt="Patrimoine marocain et identité culturelle" loading="lazy"><span>Voir l’image</span></button>
-          <button class="gallery-item photo reveal" type="button" data-full="img/restaurant-dining.jpeg"><img src="img/restaurant-dining.jpeg" alt="Préparation du service en salle" loading="lazy"><span>Voir l’image</span></button>
-          <button class="gallery-item photo reveal" type="button" data-full="img/restaurant-service.jpeg"><img src="img/restaurant-service.jpeg" alt="Formation aux arts du service en restaurant" loading="lazy"><span>Voir l’image</span></button>
-          <button class="gallery-item photo reveal" type="button" data-full="img/future-message.jpeg"><img src="img/future-message.jpeg" alt="Étudiants et avenir professionnel" loading="lazy"><span>Voir l’image</span></button>
+          <button class="gallery-item photo reveal" type="button" data-full="/img/opt/guide-morocco-1-960.webp"><picture><source type="image/webp" srcset="/img/opt/guide-morocco-1-480.webp 480w, /img/opt/guide-morocco-1-960.webp 960w" sizes="(max-width: 460px) 100vw, (max-width: 760px) 50vw, 25vw"><img src="img/As tour guides, our job is to show the beauty of Morocco, but also to teach tourists how we resp (1).jpg" alt="Activité professionnelle ISTAHT" width="480" height="640" loading="lazy" decoding="async"></picture><span>Voir l’image</span></button>
+          <button class="gallery-item photo reveal" type="button" data-full="/img/opt/grad-ceremony-1-960.webp"><picture><source type="image/webp" srcset="/img/opt/grad-ceremony-1-480.webp 480w, /img/opt/grad-ceremony-1-960.webp 960w" sizes="(max-width: 460px) 100vw, (max-width: 760px) 50vw, 25vw"><img src="img/Fin de chapitre🎓الح3 تتم الصالحات. 💐After two years of intensive practical tr.jpg" alt="Cérémonie de fin de formation" width="480" height="278" loading="lazy" decoding="async"></picture><span>Voir l’image</span></button>
+          <button class="gallery-item video reveal" type="button" data-video="Video/في إطار انفتاح المعهد المتخصص للتكنولوجيا التطبيقية الفندقية والسياحية بورزازات على محيطه الاجتم.mp4"><picture><source type="image/webp" srcset="/img/opt/logo-128.webp"><img src="img/Log.jpeg" alt="Vidéo institutionnelle ISTAHT" width="128" height="128" loading="lazy" decoding="async"></picture><span class="gallery-play">▶</span><b>Vidéo institutionnelle</b></button>
+          <button class="gallery-item photo reveal" type="button" data-full="/img/opt/guide-morocco-2-720.webp"><picture><source type="image/webp" srcset="/img/opt/guide-morocco-2-480.webp 480w, /img/opt/guide-morocco-2-720.webp 720w" sizes="(max-width: 460px) 100vw, (max-width: 760px) 100vw, 50vw"><img src="img/As tour guides, our job is to show the beauty of 1Morocco, but also to teach tourists how we resp.jpg" alt="Découverte touristique" width="480" height="640" loading="lazy" decoding="async"></picture><span>Voir l’image</span></button>
+          <button class="gallery-item video reveal" type="button" data-video="Video/Le guidage touristique n’est pas un travail pour moi, c’est un rêve d’enfance qui devient enfin .mp4"><picture><source type="image/webp" srcset="/img/opt/grad-ceremony-2-480.webp 480w, /img/opt/grad-ceremony-2-960.webp 960w" sizes="(max-width: 460px) 100vw, (max-width: 760px) 50vw, 25vw"><img src="img/Fin de chapitre. 💐After two years of intensive practical tr.jpg" alt="Portrait professionnel" width="480" height="278" loading="lazy" decoding="async"></picture><span class="gallery-play">▶</span><b>Portrait professionnel</b></button>
+          <button class="gallery-item video reveal" type="button" data-video="Video/Conférence de presse - Lancement officiel de la 14ème édition du Festival National des Arts d’Ah (1).mp4"><picture><source type="image/webp" srcset="/img/opt/hero-480.webp 480w, /img/opt/hero-800.webp 800w" sizes="(max-width: 460px) 100vw, (max-width: 760px) 50vw, 25vw"><img src="img/IMG1.jpeg" alt="Conférence de presse" width="480" height="360" loading="lazy" decoding="async"></picture><span class="gallery-play">▶</span><b>Conférence de presse</b></button>
+          <button class="gallery-item video reveal" type="button" data-video="Video/Lart dAhwach au service du rayonnement touristique ! _Le Festival National des Arts dAhwach à.mp4"><picture><source type="image/webp" srcset="/img/opt/guide-morocco-3-480.webp 480w, /img/opt/guide-morocco-3-960.webp 960w" sizes="(max-width: 460px) 100vw, (max-width: 760px) 50vw, 25vw"><img src="img/As tour guides, our job is to show the beauty of Morocco, but also to teach tourists how we resp.jpg" alt="Arts d’Ahwach" width="480" height="640" loading="lazy" decoding="async"></picture><span class="gallery-play">▶</span><b>Arts d’Ahwach</b></button>
+          <button class="gallery-item video reveal" type="button" data-video="Video/Les guides des espaces naturels ,toujours a lavant garde du tourisme durable.Engagez vous dans .mp4"><picture><source type="image/webp" srcset="/img/opt/guide-nature-480.webp 480w, /img/opt/guide-nature-720.webp 720w" sizes="(max-width: 460px) 100vw, (max-width: 760px) 50vw, 25vw"><img src="img/As tour guides, our job is to show the 45 of Morocco, but also to teach tourists how we resp.jpg" alt="Guides des espaces naturels" width="480" height="640" loading="lazy" decoding="async"></picture><span class="gallery-play">▶</span><b>Guides des espaces naturels</b></button>
+          <button class="gallery-item video reveal" type="button" data-video="Video/Soyons toujours - A l’avant-garde du tourisme durable.%23visitmorocco🇲🇦 %23yallahmorocco %23tourisme.mp4"><picture><source type="image/webp" srcset="/img/opt/guide-sustainable-480.webp 480w, /img/opt/guide-sustainable-720.webp 720w" sizes="(max-width: 460px) 100vw, (max-width: 760px) 50vw, 25vw"><img src="img/As tour guides, the beauty of Morocco, but also to teach tourists how we resp.jpg" alt="Tourisme durable" width="480" height="640" loading="lazy" decoding="async"></picture><span class="gallery-play">▶</span><b>Tourisme durable</b></button>
+          <button class="gallery-item video reveal" type="button" data-video="Video/🌟 Abla OUMIDOUCH ; Trainee Female Tour Guide! Let’s Discover in my video how women are shaping .mp4"><picture><source type="image/webp" srcset="/img/opt/guide-portrait-480.webp 480w, /img/opt/guide-portrait-900.webp 900w" sizes="(max-width: 460px) 100vw, (max-width: 760px) 50vw, 25vw"><img src="img/As tour guides, our job is to show the beauty Morocco, but also to teach tourists how we resp.jpg" alt="Portrait de guide touristique" width="480" height="640" loading="lazy" decoding="async"></picture><span class="gallery-play">▶</span><b>Portrait de guide</b></button>
+          <button class="gallery-item video reveal" type="button" data-video="Video/كنز مغربي يجب إستثماره و المحافظة عليه .Une richesses 100%25 marocaine....By - @morocco_plants ....mp4"><picture><source type="image/webp" srcset="/img/opt/grad-ceremony-3-480.webp 480w, /img/opt/grad-ceremony-3-960.webp 960w" sizes="(max-width: 460px) 100vw, (max-width: 760px) 100vw, 50vw"><img src="img/Fin de chapitre🎓الحمد لله الذي بنعمته تتم الصالحات. 💐After two years of intensive practical tr.jpg" alt="Patrimoine naturel" width="480" height="277" loading="lazy" decoding="async"></picture><span class="gallery-play">▶</span><b>Patrimoine naturel</b></button>
+          <button class="gallery-item photo reveal" type="button" data-full="/img/opt/grad-ceremony-4-960.webp"><picture><source type="image/webp" srcset="/img/opt/grad-ceremony-4-480.webp 480w, /img/opt/grad-ceremony-4-960.webp 960w" sizes="(max-width: 460px) 100vw, (max-width: 760px) 50vw, 25vw"><img src="img/Fin de chapitre🎓1تتم الصالحات. 💐After two years of intensive practical tr.jpg" alt="Cérémonie de remise de fin de formation" width="480" height="277" loading="lazy" decoding="async"></picture><span>Voir l’image</span></button>
+          <button class="gallery-item photo reveal" type="button" data-full="/img/opt/cuisine-training-960.webp"><picture><source type="image/webp" srcset="/img/opt/cuisine-training-480.webp 480w, /img/opt/cuisine-training-960.webp 960w" sizes="(max-width: 460px) 100vw, (max-width: 760px) 50vw, 25vw"><img src="img/cuisine-training.jpeg" alt="Formation professionnelle en cuisine" width="480" height="270" loading="lazy" decoding="async"></picture><span>Voir l’image</span></button>
+          <button class="gallery-item photo reveal" type="button" data-full="/img/opt/identity-heritage-960.webp"><picture><source type="image/webp" srcset="/img/opt/identity-heritage-480.webp 480w, /img/opt/identity-heritage-960.webp 960w" sizes="(max-width: 460px) 100vw, (max-width: 760px) 50vw, 25vw"><img src="img/identity-heritage.jpeg" alt="Patrimoine marocain et identité culturelle" width="480" height="320" loading="lazy" decoding="async"></picture><span>Voir l’image</span></button>
+          <button class="gallery-item photo reveal" type="button" data-full="/img/opt/restaurant-dining-960.webp"><picture><source type="image/webp" srcset="/img/opt/restaurant-dining-480.webp 480w, /img/opt/restaurant-dining-960.webp 960w" sizes="(max-width: 460px) 100vw, (max-width: 760px) 50vw, 25vw"><img src="img/restaurant-dining.jpeg" alt="Préparation du service en salle" width="480" height="360" loading="lazy" decoding="async"></picture><span>Voir l’image</span></button>
+          <button class="gallery-item photo reveal" type="button" data-full="/img/opt/restaurant-service-600.webp"><picture><source type="image/webp" srcset="/img/opt/restaurant-service-480.webp 480w, /img/opt/restaurant-service-600.webp 600w" sizes="(max-width: 460px) 100vw, (max-width: 760px) 50vw, 25vw"><img src="img/restaurant-service.jpeg" alt="Formation aux arts du service en restaurant" width="480" height="528" loading="lazy" decoding="async"></picture><span>Voir l’image</span></button>
+          <button class="gallery-item photo reveal" type="button" data-full="/img/opt/future-message-800.webp"><picture><source type="image/webp" srcset="/img/opt/future-message-480.webp 480w, /img/opt/future-message-800.webp 800w" sizes="(max-width: 460px) 100vw, (max-width: 760px) 50vw, 25vw"><img src="img/future-message.jpeg" alt="Étudiants et avenir professionnel" width="480" height="368" loading="lazy" decoding="async"></picture><span>Voir l’image</span></button>
         </div>
       </div>
     </section>
 
     <section class="contact section" id="contact" aria-labelledby="contact-title">
       <div class="section-shell contact-grid">
-        <div class="contact-copy reveal"><p class="eyebrow light">Contact</p><h2 id="contact-title">Contacter l’Institut</h2><p>Pour toute demande relative aux formations, à l’inscription ou aux activités de l’établissement.</p>
-          <div class="contact-details"><div><span>Adresse</span><strong>Ouarzazate, Maroc — adresse précise à confirmer</strong></div><div><span>Téléphone</span><strong>À confirmer auprès de l’administration</strong></div><div><span>Courriel du concours</span><strong><a href="mailto:istahto@gmail.com">istahto@gmail.com</a></strong></div></div>
+        <div class="contact-copy reveal"><p class="eyebrow light">Contact</p><h2 id="contact-title">Contactez l’Institut</h2><p>Une question sur les formations, l’inscription ou la vie de l’établissement ? Écrivez-nous.</p>
+          <div class="contact-details"><div><span>Adresse</span><strong>Ouarzazate, Maroc — <em>adresse précise à confirmer</em></strong></div><div><span>Téléphone</span><strong><em>À confirmer auprès de l’administration</em></strong></div><div><span>E-mail du concours</span><strong><a href="mailto:istahto@gmail.com">istahto@gmail.com</a></strong></div></div>
           <div class="social-links"><a href="https://www.instagram.com/reel/Dex9JGkIWmN/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://www.linkedin.com/company/istaht-ouarzazate/home/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
-          <div class="contact-actions"><a class="button button-inscription" href="https://concours-formation.tourisme.gov.ma" target="_blank" rel="noopener noreferrer">INSCRIPTION EN LIGNE <span>↗</span></a></div>
-          <p class="campaign-copy">Consultez les conditions d'accès et déposez votre candidature sur la plateforme officielle du concours. Dates de candidature à confirmer.</p>
+          <div class="contact-actions"><a class="button button-inscription" href="https://concours-formation.tourisme.gov.ma" target="_blank" rel="noopener noreferrer">S’inscrire en ligne <span>↗</span></a></div>
+          <p class="campaign-copy">Consultez les conditions d’accès et déposez votre candidature sur la plateforme officielle. <strong>Dates de candidature à confirmer.</strong></p>
         </div>
-        <form class="contact-form reveal" id="contactForm"><label>Nom complet<input type="text" name="name" autocomplete="name" required></label><label>Adresse électronique<input type="email" name="email" autocomplete="email" required></label><label>Téléphone<input type="tel" name="phone" autocomplete="tel"></label><label>Objet<select name="subject" required><option value="">Sélectionner une demande</option><option>Informations sur les formations</option><option>Conditions d’admission</option><option>Modalités d’inscription</option><option>Demande générale</option></select></label><label>Message<textarea name="message" rows="4" required></textarea></label><button class="button button-light" type="submit">Envoyer la demande <span>→</span></button><p class="form-status" role="status"></p></form>
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <label for="contactName"><span>Nom complet</span>
+            <input id="contactName" type="text" name="name" autocomplete="name" enterkeyhint="next" required aria-describedby="err-name">
+            <span class="field-error" id="err-name" aria-live="polite"></span>
+          </label>
+          <label for="contactEmail"><span>Adresse électronique</span>
+            <input id="contactEmail" type="email" name="email" autocomplete="email" inputmode="email" autocapitalize="off" enterkeyhint="next" required aria-describedby="err-email">
+            <span class="field-error" id="err-email" aria-live="polite"></span>
+          </label>
+          <label for="contactPhone"><span>Téléphone <span class="optional-tag">(optionnel)</span></span>
+            <input id="contactPhone" type="tel" name="phone" autocomplete="tel" inputmode="tel" enterkeyhint="next">
+          </label>
+          <label for="contactSubject"><span>Objet</span>
+            <select id="contactSubject" name="subject" required aria-describedby="err-subject">
+              <option value="">Sélectionner une demande</option>
+              <option>Informations sur les formations</option>
+              <option>Conditions d’admission</option>
+              <option>Modalités d’inscription</option>
+              <option>Demande générale</option>
+            </select>
+            <span class="field-error" id="err-subject" aria-live="polite"></span>
+          </label>
+          <label for="contactMessage"><span>Message</span>
+            <textarea id="contactMessage" name="message" rows="4" enterkeyhint="send" required aria-describedby="err-message"></textarea>
+            <span class="field-error" id="err-message" aria-live="polite"></span>
+          </label>
+          <button class="button button-light" type="submit">Envoyer le message <span>→</span></button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
         <div class="contact-map reveal"><iframe title="Carte d’Ouarzazate" src="https://maps.google.com/maps?q=Ouarzazate%20Morocco&t=&z=13&ie=UTF8&iwloc=&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
       </div>
     </section>
   </main>
 
   <footer class="footer">
-    <div class="section-shell footer-main"><div class="footer-brand"><img src="img/Log.jpeg" alt="Logo ISTAHT"><p>Institut spécialisé de Ouarzazate pour les métiers de l’hôtellerie, de la restauration et du tourisme.</p><div class="footer-inscription"><p>Dates de candidature à confirmer.</p><a class="button button-inscription" href="https://concours-formation.tourisme.gov.ma" target="_blank" rel="noopener noreferrer">INSCRIPTION EN LIGNE <span>↗</span></a></div></div><nav aria-label="Navigation de pied de page"><h3>Institut</h3><a href="#institut">Présentation</a><a href="#formations">Formations</a><a href="#vie">Vie à l’Institut</a></nav><nav aria-label="Découvrir"><h3>Découvrir</h3><a href="#tourisme">Ouarzazate</a><a href="/guides" data-i18n="learningGuides">Guides pédagogiques</a><a href="#actualites">Actualités</a><a href="#galerie">Galerie</a></nav><nav aria-label="Contact"><h3>Contact</h3><a href="#contact">Nous contacter</a><a href="https://www.instagram.com/reel/Dex9JGkIWmN/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://www.linkedin.com/company/istaht-ouarzazate/home/" target="_blank" rel="noopener noreferrer">LinkedIn</a></nav></div>
+    <div class="section-shell footer-main"><div class="footer-brand"><img src="/img/opt/logo-128.webp" alt="Logo ISTAHT" width="64" height="64" loading="lazy"><p>Institut spécialisé à Ouarzazate pour les métiers de l’hôtellerie, de la restauration et du tourisme.</p><div class="footer-inscription"><p><strong>Dates de candidature à confirmer.</strong></p><a class="button button-inscription" href="https://concours-formation.tourisme.gov.ma" target="_blank" rel="noopener noreferrer">S’inscrire en ligne <span>↗</span></a></div></div><nav aria-label="Navigation de pied de page"><h3>Institut</h3><a href="#institut">Présentation</a><a href="#formations">Formations</a><a href="#vie">Vie à l’Institut</a></nav><nav aria-label="Découvrir"><h3>Découvrir</h3><a href="#tourisme">Ouarzazate</a><a href="/guides" data-i18n="learningGuides">Guides pédagogiques</a><a href="#actualites">Actualités</a><a href="#galerie">Galerie</a></nav><nav aria-label="Contact"><h3>Contact</h3><a href="#contact">Nous contacter</a><a href="https://www.instagram.com/reel/Dex9JGkIWmN/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://www.linkedin.com/company/istaht-ouarzazate/home/" target="_blank" rel="noopener noreferrer">LinkedIn</a></nav></div>
     <div class="section-shell footer-bottom"><span>© 2026 ISTAHT Ouarzazate</span><a href="#top">Retour en haut ↑</a></div>
   </footer>
 
   <div class="modal" id="mediaModal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Visionneuse"><button class="modal-close" type="button" aria-label="Fermer">×</button><div class="modal-content"></div></div>
-  <script src="/data/circuit-data.js"></script>
-  <script src="/data/destination-photos.js"></script>
-  <script src="script.js"></script>
+  <script src="/data/circuit-data.js" defer></script>
+  <script src="/data/destination-photos.js" defer></script>
+  <script src="/mobile-nav.js" defer></script>
+  <script src="script.js" defer></script>
 </body>
 </html>
